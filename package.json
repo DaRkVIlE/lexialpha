@@ -14,7 +14,9 @@
     "cap:sync": "astro build && cap sync",
     "design:lint": "impeccable detect src",
     "lint": "eslint src/practice --ext .js,.ts",
-    "lint:fix": "eslint src/practice --ext .js,.ts --fix"
+    "lint:fix": "eslint src/practice --ext .js,.ts --fix",
+    "check:content": "node scripts/check-content.mjs",
+    "build:prod": "astro build && NODE_ENV=production node scripts/check-content.mjs"
   },
   "dependencies": {
     "@capacitor/core": "^7.0.1",
