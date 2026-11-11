@@ -1358,7 +1358,7 @@
 
     .science_card-tag {
       font-family: var(--lq-font-mono);
-      font-size: 11px;
+      font-size: 12px;
       color: var(--lq-brand);
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -1395,7 +1395,7 @@
 
     .science_metric_chip {
       font-family: var(--lq-font-mono);
-      font-size: 11px;
+      font-size: 12px;
       padding: 4px 8px;
       border-radius: var(--lq-radius-sm);
       background: rgba(88, 242, 127, 0.08);
@@ -1484,22 +1484,115 @@
         grid-template-columns: 1fr;
       }
     }
+
+    /* ═══════════════════════════════════════════════
+       WP9 — Acessibilidade, Reduced Motion e Performance
+       ═══════════════════════════════════════════════ */
+
+    /* Skip to content link (WCAG 2.4.1) */
+    .skip-to-content {
+      position: absolute;
+      top: -120px;
+      left: 16px;
+      z-index: 99999;
+      background: var(--lq-brand);
+      color: var(--lq-brand-ink);
+      padding: 12px 20px;
+      font-family: var(--lq-font-sans);
+      font-weight: 700;
+      font-size: 14px;
+      border-radius: var(--lq-radius-md);
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+      transition: top 0.2s ease;
+    }
+    .skip-to-content:focus {
+      top: 16px;
+      outline: 2px solid #ffffff;
+      outline-offset: 3px;
+    }
+
+    /* Conteúdo visível por padrão (sem depender de script de scroll) */
+    [fade-in-200ms],
+    [fade-in-300ms],
+    [fade-in-400ms] {
+      opacity: 1 !important;
+      visibility: visible !important;
+      transform: none !important;
+    }
+
+    /* Foco acessível em accordions e detalhes (WCAG 2.4.7) */
+    .faq-accordion-summary:focus-visible,
+    .science_accordion-summary:focus-visible {
+      outline: 2px solid var(--lq-brand) !important;
+      outline-offset: 3px !important;
+      border-radius: var(--lq-radius-sm) !important;
+    }
+
+    /* Respeito rigoroso a prefers-reduced-motion: reduce */
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+
+      .hero_game-status-dot,
+      .header_stats-dot,
+      .footer_nav-card-dot,
+      .portal_node-ring,
+      .pulse-ring,
+      .pulse-dot {
+        animation: none !important;
+        box-shadow: none !important;
+      }
+
+      .spark-flow-line,
+      .wave-bar,
+      .dash-pulse,
+      .wave-bounce {
+        animation: none !important;
+      }
+
+      .header_nav-menu.is-active {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .quiz-option-btn,
+      .button,
+      .science_card,
+      .quest_card {
+        transition: none !important;
+        transform: none !important;
+      }
+
+      .xp_bar-fill {
+        transition: none !important;
+      }
+    }
   </style>
 </head>
 <body class="body">
+  <!-- WCAG 2.4.1 Skip to content -->
+  <a href="#main-content" class="skip-to-content">Pular para o conteúdo principal</a>
+
   <div class="page_wrapper">
     
     <!-- 1. HEADER SECTION (NAVBAR & STATS BAR) -->
-    <section fade-in-200ms="" class="header_section">
-      <div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="header_navbar-container w-nav">
+    <header class="header_section" role="banner">
+      <div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" class="header_navbar-container w-nav">
         <div class="header_navbar">
           <!-- Logo -->
-          <a href="/" class="logo_container w-inline-block" style="text-decoration: none; display: flex; align-items: center; transition: opacity 0.2s;">
-            <img src="/synthetic/images/lexiquest_logo_white.png" alt="LexiQuest Official Logo" style="height: 32px; width: auto; display: block; filter: drop-shadow(0 0 12px rgba(88,242,127,0.2));">
+          <a href="/" class="logo_container w-inline-block" style="text-decoration: none; display: flex; align-items: center; transition: opacity 0.2s;" aria-label="Página inicial LexiQuest">
+            <img src="/synthetic/images/lexiquest_logo_white.png" alt="LexiQuest · Estúdio de Mentoria e Conversação em Inglês" width="140" height="32" loading="eager" style="height: 32px; width: auto; display: block; filter: drop-shadow(0 0 12px rgba(88,242,127,0.2));">
           </a>
 
           <!-- Nav Menu -->
-          <nav role="navigation" class="header_nav-menu w-nav-menu">
+          <nav role="navigation" id="header-nav-menu" aria-label="Navegação principal" class="header_nav-menu w-nav-menu">
             <a href="#sistema" class="header_nav-link w-nav-link">Como funciona</a>
             <a href="#portal0" class="header_nav-link w-nav-link" style="color: var(--lq-brand); font-weight: 600;">Portal 0 grátis</a>
             <a href="#oferta" class="header_nav-link w-nav-link">Preço</a>
@@ -1512,8 +1605,8 @@
               <div class="button_text">Fazer Quiz de Nível &rarr;</div>
               <div class="button_circle" style="background-color: var(--lq-brand);"></div>
             </a>
-            <button class="header_menu-button w-nav-button" aria-label="Abrir Menu de Navegação" aria-expanded="false" type="button">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <button class="header_menu-button w-nav-button" aria-label="Abrir Menu de Navegação" aria-expanded="false" aria-controls="header-nav-menu" type="button">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="3" y1="6" x2="21" y2="6"></line>
                 <line x1="3" y1="12" x2="21" y2="12"></line>
                 <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -1544,7 +1637,10 @@
           </div>
         </div>
       </div>
-    </section>
+    </header>
+
+    <!-- MAIN CONTENT LANDMARK -->
+    <main id="main-content">
 
     <!-- 2. HERO SECTION -->
     <section class="hero_section">
@@ -1751,7 +1847,7 @@
           <div fade-in-200ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/message-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/message-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">O inglês some na hora</h3>
               <div class="modalities_card-footer"><div>Trava motora oral</div><div class="modalities_card-dot"></div><div>Tela preta ao vivo</div></div>
@@ -1761,7 +1857,7 @@
           <div fade-in-300ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/users-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/users-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Tradução mental constante</h3>
               <div class="modalities_card-footer"><div>Gargalo cognitivo</div><div class="modalities_card-dot"></div><div>Timing perdido</div></div>
@@ -1771,7 +1867,7 @@
           <div fade-in-400ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/brackets-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/brackets-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Estudou muito, falou pouco</h3>
               <div class="modalities_card-footer"><div>Exercício de gramática</div><div class="modalities_card-dot"></div><div>Zero fala real</div></div>
@@ -1781,7 +1877,7 @@
           <div fade-in-500ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/tag-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/tag-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">A esquiva silenciosa</h3>
               <div class="modalities_card-footer"><div>Medo do julgamento</div><div class="modalities_card-dot"></div><div>Ficar mudo na call</div></div>
@@ -1791,7 +1887,7 @@
           <div fade-in-200ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/text-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/text-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 0 · O Prólogo</h3>
               <div class="modalities_card-footer"><div>Degustação aberta</div><div class="modalities_card-dot"></div><div>15 min sem cadastro</div></div>
@@ -1801,7 +1897,7 @@
           <div fade-in-300ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/branch-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/branch-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 1 · Jordan</h3>
               <div class="modalities_card-footer"><div>Nível A1 &rarr; A2</div><div class="modalities_card-dot"></div><div>Boss Raid JFK</div></div>
@@ -1811,7 +1907,7 @@
           <div fade-in-400ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/code-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/code-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 2 · Miles</h3>
               <div class="modalities_card-footer"><div>Nível A2 &rarr; B1</div><div class="modalities_card-dot"></div><div>Boss Raid Check-in</div></div>
@@ -1821,7 +1917,7 @@
           <div fade-in-500ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/search-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/search-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 3 · Zack</h3>
               <div class="modalities_card-footer"><div>Nível B1 &rarr; B2</div><div class="modalities_card-dot"></div><div>Boss Raid Pub Talk</div></div>
@@ -1831,7 +1927,7 @@
           <div fade-in-200ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/branch-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/branch-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 4 · Alexandra</h3>
               <div class="modalities_card-footer"><div>Nível B2 &rarr; C1</div><div class="modalities_card-dot"></div><div>Boss Raid Pitch</div></div>
@@ -1841,7 +1937,7 @@
           <div fade-in-300ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/message-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/message-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">AIDA Companion</h3>
               <div class="modalities_card-footer"><div>Prática diária de voz</div><div class="modalities_card-dot"></div><div>Zero julgamento</div></div>
@@ -1851,7 +1947,7 @@
           <div fade-in-400ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/brackets-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/brackets-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">3x / semana com Gabe</h3>
               <div class="modalities_card-footer"><div>Sessões ao vivo</div><div class="modalities_card-dot"></div><div>Feedback cirúrgico</div></div>
@@ -1861,7 +1957,7 @@
           <div fade-in-500ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/users-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/users-icon.svg" loading="lazy" width="16" height="16" alt="" aria-hidden="true" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Arena Moodle LMS</h3>
               <div class="modalities_card-footer"><div>Trilha gamificada</div><div class="modalities_card-dot"></div><div>Boss Raids</div></div>
@@ -1925,7 +2021,7 @@
           </div>
 
           <!-- VISUAL SPEC COMPONENT 2: THE SPARK KINETIC LOOP & NEURAL COGNITION -->
-            <div style="margin-bottom: 16px; border-radius: 8px; overflow: hidden; border: 1px solid var(--_globals---colors--color-600); box-shadow: 0 10px 30px rgba(0,0,0,0.4);"><img src="/synthetic/images/cap2_metodo.jpg" alt="Mapeamento Neural Método SPARK" style="width: 100%; height: auto; display: block;"></div>
+            <div style="margin-bottom: 16px; border-radius: 8px; overflow: hidden; border: 1px solid var(--_globals---colors--color-600); box-shadow: 0 10px 30px rgba(0,0,0,0.4);"><img src="/synthetic/images/cap2_metodo.jpg" alt="Visualização esquemática do Método SPARK e treino de fala ativa" width="600" height="338" loading="lazy" style="width: 100%; height: auto; display: block;"></div>
           <div fade-in-300ms="" style="background: rgba(15, 19, 21, 0.9); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 28px; box-shadow: 0 20px 50px rgba(0,0,0,0.5); position: relative;">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 12px;">
               <div style="display: flex; align-items: center; gap: 8px;">
@@ -2010,7 +2106,7 @@
       <div class="w-layout-blockcontainer container w-container">
         <div class="w-layout-grid grid-2 spacing-2xlarge" style="align-items: center;">
           <div fade-in-200ms="">
-            <div style="border-radius: 8px; overflow: hidden; margin-bottom: 20px; border: 1px solid rgba(88,242,127,0.3); max-height: 180px;"><img src="/synthetic/images/portal_opening.jpg" alt="Portal 0 - A Entrada dos Portais" style="width: 100%; height: 180px; object-fit: cover; display: block;"></div>
+            <div style="border-radius: 8px; overflow: hidden; margin-bottom: 20px; border: 1px solid rgba(88,242,127,0.3); max-height: 180px;"><img src="/synthetic/images/portal_opening.jpg" alt="Cena do Portal 0: Abertura dos Portais na Arena Moodle" width="600" height="180" loading="lazy" style="width: 100%; height: 180px; object-fit: cover; display: block;"></div>
             <div class="display-subtitle" style="color: var(--lq-brand);">Portal 0 · O Prólogo</div>
             <h2 class="display-6" style="margin-top: 8px; margin-bottom: 16px;">Experimente o método em 15 minutos, sem cadastro</h2>
             <p class="paragraph-small" style="color: var(--lq-text-2); line-height: 1.6; margin-bottom: 24px;">
@@ -2217,7 +2313,7 @@
               <div class="guardian_card">
                 <div class="guardian_card-stripe" style="background: var(--lq-portal-0);"></div>
                 <div class="guardian_card-image-wrap">
-                  <img src="/synthetic/images/portal_opening.jpg" alt="Portal 0 - O Prólogo" class="guardian_card-image" loading="lazy">
+                  <img src="/synthetic/images/portal_opening.jpg" alt="Portal 0: O Prólogo · Ponto de partida aberto a todos" width="400" height="180" class="guardian_card-image" loading="lazy">
                   <div class="guardian_card-image-overlay"></div>
                 </div>
                 <div class="guardian_card-body">
@@ -2246,7 +2342,7 @@
               <div class="guardian_card" style="border-color: rgba(56, 189, 248, 0.4); box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);">
                 <div class="guardian_card-stripe" style="background: var(--lq-portal-1);"></div>
                 <div class="guardian_card-image-wrap">
-                  <img src="/synthetic/images/bossraid_portal1.jpg" alt="Portal 1 - Guardião Jordan" class="guardian_card-image" loading="lazy">
+                  <img src="/synthetic/images/bossraid_portal1.jpg" alt="Portal 1: Guardião Jordan em Austin · Destravamento A1 para A2" width="400" height="180" class="guardian_card-image" loading="lazy">
                   <div class="guardian_card-image-overlay"></div>
                 </div>
                 <div class="guardian_card-body">
@@ -2276,7 +2372,7 @@
               <div class="guardian_card">
                 <div class="guardian_card-stripe" style="background: var(--lq-portal-2);"></div>
                 <div class="guardian_card-image-wrap">
-                  <img src="/synthetic/images/cap1_cafeteria.jpg" alt="Portal 2 - Guardião Miles" class="guardian_card-image" loading="lazy">
+                  <img src="/synthetic/images/cap1_cafeteria.jpg" alt="Portal 2: Guardião Miles na cafeteria · Travessia A2 para B1" width="400" height="180" class="guardian_card-image" loading="lazy">
                   <div class="guardian_card-image-overlay"></div>
                 </div>
                 <div class="guardian_card-body">
@@ -2306,7 +2402,7 @@
               <div class="guardian_card">
                 <div class="guardian_card-stripe" style="background: var(--lq-portal-3);"></div>
                 <div class="guardian_card-image-wrap">
-                  <img src="/synthetic/images/bossraid_portal3.jpg" alt="Portal 3 - Guardião Zack" class="guardian_card-image" loading="lazy">
+                  <img src="/synthetic/images/bossraid_portal3.jpg" alt="Portal 3: Guardião Zack em San Jose · Território B1 para B2" width="400" height="180" class="guardian_card-image" loading="lazy">
                   <div class="guardian_card-image-overlay"></div>
                 </div>
                 <div class="guardian_card-body">
@@ -2336,7 +2432,7 @@
               <div class="guardian_card">
                 <div class="guardian_card-stripe" style="background: var(--lq-portal-4);"></div>
                 <div class="guardian_card-image-wrap">
-                  <img src="/synthetic/images/bossraid_portal4.jpg" alt="Portal 4 - Guardiã Alexandra" class="guardian_card-image" loading="lazy">
+                  <img src="/synthetic/images/bossraid_portal4.jpg" alt="Portal 4: Guardiã Alexandra em Chicago · Domínio B2 para C1" width="400" height="180" class="guardian_card-image" loading="lazy">
                   <div class="guardian_card-image-overlay"></div>
                 </div>
                 <div class="guardian_card-body">
@@ -2374,7 +2470,7 @@
         <div class="w-layout-grid grid-3 spacing-large">
           <div fade-in-200ms="" class="plans_card is-popular" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase;">PEÇA 1 · DE SEGUNDA A SEXTA · 15 MIN</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase;">PEÇA 1 · DE SEGUNDA A SEXTA · 15 MIN</div>
               <h3 style="font-size: 20px; color: var(--lq-text-1); margin-bottom: 10px;">AIDA Companion (IA)</h3>
               <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
                 Prática diária de voz no fone ou celular. Você treina sem vergonha no carro, no almoço ou no intervalo, com respostas instantâneas e recasting inteligente.
@@ -2388,7 +2484,7 @@
 
           <div fade-in-300ms="" class="plans_card is-popular" style="border: 1px solid var(--lq-brand); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 28px; box-shadow: 0 0 30px rgba(88,242,127,0.15); display: flex; flex-direction: column; justify-content: space-between;">
             <div>
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase;">PEÇA 2 · 3X POR SEMANA · 60 MIN</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase;">PEÇA 2 · 3X POR SEMANA · 60 MIN</div>
               <h3 style="font-size: 20px; color: var(--lq-text-1); margin-bottom: 10px;">Sessões ao Vivo com Gabe</h3>
               <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
                 Encontros práticos via Google Meet em turmas de até 15 pessoas. Você coloca em prática com humanos o que treinou com a IA, eliminando vícios e a trava da fala.
@@ -2402,7 +2498,7 @@
 
           <div fade-in-400ms="" class="plans_card is-popular" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase;">PEÇA 3 · CONTÍNUO & FIM DE SEMANA</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase;">PEÇA 3 · CONTÍNUO & FIM DE SEMANA</div>
               <h3 style="font-size: 20px; color: var(--lq-text-1); margin-bottom: 10px;">Arena Moodle LMS & Raids</h3>
               <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
                 Trilha gamificada estruturada nos 4 Portais. Áudios gravados, transcrições completas, repetição espaçada (SRS) e os desafios práticos de encerramento de nível.
@@ -2444,7 +2540,7 @@
           </div>
 
           <div fade-in-300ms="" style="border-radius: 12px; overflow: hidden; border: 1px solid var(--_globals---colors--color-600); box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
-            <img src="/synthetic/images/cap3_reuniao.jpg" alt="Sessões de Voz e Acompanhamento Gabe" style="width: 100%; height: auto; display: block;">
+            <img src="/synthetic/images/cap3_reuniao.jpg" alt="Demonstração da parceira de fala AIDA em simulação conversacional" width="560" height="373" loading="lazy" style="width: 100%; height: auto; display: block;">
           </div>
         </div>
       </div>
@@ -2571,10 +2667,10 @@
         <div fade-in-200ms="" style="margin-bottom: 32px; background: rgba(15, 19, 21, 0.85); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 24px; box-shadow: 0 16px 40px rgba(0,0,0,0.4);">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 12px;">
             <div>
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Experimento Neurocognitivo · Retenção Mnemônica</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Experimento Neurocognitivo · Retenção Mnemônica</div>
               <div style="font-size: 16px; font-weight: 600; color: var(--lq-text-1); margin-top: 4px;">Curva de Esquecimento (Ebbinghaus) vs. Prática Ativa LexiQuest</div>
             </div>
-            <div style="display: flex; gap: 14px; font-family: var(--font-mono); font-size: 11px;">
+            <div style="display: flex; gap: 14px; font-family: var(--font-mono); font-size: 12px;">
               <span style="color: var(--lq-danger); display: flex; align-items: center; gap: 6px;">
                 <span style="width: 10px; height: 2px; background: var(--lq-danger); display: inline-block;"></span> Sem Repetição Ativa: queda acentuada
               </span>
@@ -2617,7 +2713,7 @@
               <text x="660" y="22" text-anchor="middle" fill="#58f27f" font-family="var(--font-mono)" font-size="10" font-weight="700">Ilustração: Curva de Ebbinghaus</text>
             </svg>
           </div>
-          <p style="font-size: 11px; color: var(--lq-text-3); font-family: var(--font-mono); text-align: center; margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.05);">Ilustração qualitativa baseada na Curva do Esquecimento de Ebbinghaus (1885). Resultados individuais variam.</p>
+          <p style="font-size: 12px; color: var(--lq-text-3); font-family: var(--font-mono); text-align: center; margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.05);">Ilustração qualitativa baseada na Curva do Esquecimento de Ebbinghaus (1885). Resultados individuais variam.</p>
         </div>
 
         <!-- 3 Core Science Studies (Grid sem marquee) -->
@@ -2718,7 +2814,7 @@
 
         <div class="w-layout-grid grid-3 spacing-large">
           <div fade-in-200ms="" class="blog_featured-card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); overflow: hidden;">
-            <img src="/synthetic/images/passo1_quiz.jpg" alt="Passo 1 Quiz Diagnóstico" style="width: 100%; height: 200px; object-fit: cover;">
+            <img src="/synthetic/images/passo1_quiz.jpg" alt="Passo 1: Faça o Quiz Diagnóstico de 3 minutos para mapear seu nível" width="380" height="200" loading="lazy" style="width: 100%; height: 200px; object-fit: cover;">
             <div style="padding: 24px;">
               <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 6px;">PASSO 1 · 3 MINUTOS</div>
               <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 8px;">Faça o Quiz Diagnóstico</h3>
@@ -2729,7 +2825,7 @@
           </div>
 
           <div fade-in-300ms="" class="blog_featured-card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); overflow: hidden;">
-            <img src="/synthetic/images/passo2_mentoria.jpg" alt="Passo 2 Conversa com Gabe" style="width: 100%; height: 200px; object-fit: cover;">
+            <img src="/synthetic/images/passo2_mentoria.jpg" alt="Passo 2: Conversa individual com o mentor Gabe via WhatsApp" width="380" height="200" loading="lazy" style="width: 100%; height: 200px; object-fit: cover;">
             <div style="padding: 24px;">
               <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 6px;">PASSO 2 · WHATSAPP</div>
               <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 8px;">Converse com o Gabe</h3>
@@ -2740,7 +2836,7 @@
           </div>
 
           <div fade-in-400ms="" class="blog_featured-card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); overflow: hidden;">
-            <img src="/synthetic/images/passo3_reuniao.jpg" alt="Passo 3 Acesso à Arena" style="width: 100%; height: 200px; object-fit: cover;">
+            <img src="/synthetic/images/passo3_reuniao.jpg" alt="Passo 3: Acesso liberado à Arena Moodle e à parceira AIDA" width="380" height="200" loading="lazy" style="width: 100%; height: 200px; object-fit: cover;">
             <div style="padding: 24px;">
               <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 6px;">PASSO 3 · CONFIRMAÇÃO</div>
               <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 8px;">Receba seu Acesso à Arena</h3>
@@ -2819,7 +2915,7 @@
               
               <div id="result-level-card" class="quiz-level-card">
                 <div class="quiz-level-portrait-wrap">
-                  <img id="result-guardian-img" src="/synthetic/images/bossraid_portal1.jpg" alt="Retrato do Guardião" class="quiz-level-portrait">
+                  <img id="result-guardian-img" src="/synthetic/images/bossraid_portal1.jpg" alt="Retrato do Guardião Conquistado" width="110" height="110" loading="lazy" class="quiz-level-portrait">
                 </div>
                 <div style="margin-bottom: 8px;">
                   <span id="result-level-chip" class="level_chip">LV 1 · PORTAL 1</span>
@@ -3097,15 +3193,17 @@
       </div>
     </section>
 
+    </main>
+
     <!-- 14. FOOTER SECTION -->
-    <footer class="footer_section">
+    <footer class="footer_section" role="contentinfo">
       <div class="w-layout-blockcontainer container w-container">
         <div class="footer_top-container">
           <div class="w-layout-grid footer_nav-card-list">
             <div fade-in-200ms="" class="footer_nav-card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="footer_nav-card-dot"></div>
               <div style="margin-bottom: 12px;">
-                <img src="/synthetic/images/lexiquest_logo_white.png" alt="LexiQuest" style="height: 26px; width: auto; display: block;">
+                <img src="/synthetic/images/lexiquest_logo_white.png" alt="LexiQuest · Estúdio de Mentoria e Conversação em Inglês" width="114" height="26" loading="lazy" style="height: 26px; width: auto; display: block;">
               </div>
               <div style="font-family: var(--font-mono); font-size: 13px; font-weight: 600; color: var(--lq-brand); margin-bottom: 8px;">TURMA ALPHA // PILOTO 2026</div>
               <p style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5;">
@@ -4192,7 +4290,7 @@
       window.open('https://wa.me/5511967239791?text=' + waMsg, '_blank', 'noopener,noreferrer');
     });
 
-    // ── WP0: Mobile Navigation Toggle ──────────────────────────────────────
+    // ── WP0 & WP9: Mobile Navigation Toggle & Keyboard Accessibility ──────────
     const menuBtn = document.querySelector('.header_menu-button');
     const navMenu = document.querySelector('.header_nav-menu');
     if (menuBtn && navMenu) {
@@ -4205,6 +4303,14 @@
         if (!navMenu.contains(e.target) && !menuBtn.contains(e.target)) {
           navMenu.classList.remove('is-active');
           menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+      // Acessibilidade por teclado: fechar no Escape
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navMenu.classList.contains('is-active')) {
+          navMenu.classList.remove('is-active');
+          menuBtn.setAttribute('aria-expanded', 'false');
+          menuBtn.focus();
         }
       });
       navMenu.querySelectorAll('.header_nav-link').forEach(link => {
