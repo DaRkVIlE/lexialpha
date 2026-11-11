@@ -670,28 +670,44 @@
       margin-top: 24px;
     }
     
+    /* ═══════════════════════════════════════════════
+       WP7 — Quiz Gamificado (XP Bar, Seleção & Level-Up)
+       ═══════════════════════════════════════════════ */
     .quiz-option-btn {
       width: 100%;
       text-align: left;
       padding: 16px 20px;
-      border: 1px solid var(--_globals---colors--color-600);
-      border-radius: 6px;
-      background: rgba(255,255,255,0.02);
-      color: var(--_globals---colors--color-100);
-      font-family: var(--font-sans);
+      border: 1px solid var(--lq-border);
+      border-radius: var(--lq-radius-sm);
+      background: rgba(15, 19, 21, 0.7);
+      color: var(--lq-text-1);
+      font-family: var(--lq-font-sans);
       font-size: 15px;
       margin-bottom: 12px;
       cursor: pointer;
       display: flex;
       align-items: center;
       gap: 14px;
-      transition: all 0.2s ease;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
     }
     
     .quiz-option-btn:hover {
-      border-color: #58f27f;
-      background: rgba(88, 242, 127, 0.05);
+      border-color: var(--lq-brand);
+      background: rgba(88, 242, 127, 0.06);
       transform: translateX(4px);
+    }
+
+    .quiz-option-btn.is-selected {
+      border-color: var(--lq-brand) !important;
+      background: rgba(88, 242, 127, 0.18) !important;
+      box-shadow: 0 0 16px var(--lq-brand-glow);
+      transform: scale(1.015);
+    }
+
+    .quiz-option-btn.is-selected .quiz-option-letter {
+      background: var(--lq-brand) !important;
+      color: var(--lq-brand-ink) !important;
+      font-weight: 700;
     }
     
     .quiz-option-letter {
@@ -701,12 +717,42 @@
       align-items: center;
       justify-content: center;
       border-radius: 4px;
-      background: rgba(255,255,255,0.06);
-      font-family: var(--font-mono);
+      background: rgba(255, 255, 255, 0.06);
+      font-family: var(--lq-font-mono);
       font-weight: 600;
-      color: #58f27f;
+      color: var(--lq-brand);
       font-size: 13px;
       flex-shrink: 0;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    /* Result Level-Up Celebration Card */
+    .quiz-level-card {
+      background: rgba(15, 19, 21, 0.95);
+      border: 1px solid var(--result-portal-color, var(--lq-brand));
+      border-radius: var(--lq-radius-md);
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 0 24px rgba(88, 242, 127, 0.15);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .quiz-level-portrait-wrap {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin: 0 auto 14px;
+      border: 3px solid var(--result-portal-color, var(--lq-brand));
+      box-shadow: 0 0 18px rgba(88, 242, 127, 0.25);
+    }
+
+    .quiz-level-portrait {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
     
     .quiz-input {
@@ -2636,14 +2682,20 @@
               </noscript>
             </div>
 
-            <!-- Questions Step -->
+            <!-- Questions Step (Com XP Bar C1) -->
             <div id="quiz-step-questions" style="display: none;">
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-                <span id="quiz-progress-text" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand);">PERGUNTA 1 DE 8</span>
-                <span id="quiz-block-badge" style="font-family: var(--font-mono); font-size: 12px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: var(--lq-brand);">BLOCO A1 &rarr; A2</span>
-              </div>
-              <div role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="1" aria-label="Progresso do quiz" style="width: 100%; height: 4px; background: rgba(255,255,255,0.06); border-radius: 2px; margin-bottom: 24px; overflow: hidden;">
-                <div id="quiz-progress-bar" style="width: 12.5%; height: 100%; background: var(--lq-brand); transition: width 0.3s ease;"></div>
+              <!-- C1 · XP Bar no Quiz -->
+              <div class="xp_bar-container" style="margin-bottom: 20px;">
+                <div class="xp_bar-header">
+                  <span id="quiz-progress-text" style="font-family: var(--lq-font-mono); font-size: 12px; color: var(--lq-text-2);">XP ACUMULADO · DIAGNÓSTICO</span>
+                  <div style="display: flex; align-items: center; gap: 8px;">
+                    <span id="quiz-block-badge" class="level_chip" style="--chip-color: var(--lq-brand);">BLOCO A1 &rarr; A2</span>
+                    <span id="quiz-xp-text" style="font-family: var(--lq-font-mono); font-size: 12px; color: var(--lq-xp); font-weight: 700;">+50 XP (1/8)</span>
+                  </div>
+                </div>
+                <div class="xp_bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="1" aria-label="Progresso do quiz em XP">
+                  <div id="quiz-progress-bar" class="xp_bar-fill" style="width: 12.5%;"></div>
+                </div>
               </div>
 
               <fieldset style="border: none; padding: 0; margin: 0;">
@@ -2655,17 +2707,27 @@
               </fieldset>
 
               <div style="display: flex; justify-content: flex-start; margin-top: 8px;">
-                <button type="button" id="btn-quiz-back" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); background: none; border: none; cursor: pointer; padding: 8px 0;" aria-label="Voltar à pergunta anterior">← Voltar</button>
+                <button type="button" id="btn-quiz-back" style="font-family: var(--lq-font-mono); font-size: 12px; color: var(--lq-text-3); background: none; border: none; cursor: pointer; padding: 8px 0;" aria-label="Voltar à pergunta anterior">← Voltar</button>
               </div>
             </div>
 
-            <!-- Result Step (mostrado ANTES da captura) -->
+            <!-- Result Step: Level-Up Celebration (C4 / C2 Gamificado) -->
             <div id="quiz-step-result" style="display: none; text-align: center;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">DIAGNÓSTICO CONCLUÍDO</div>
-              <div id="result-badge" style="display: inline-block; padding: 6px 14px; border-radius: 6px; background: rgba(88,242,127,0.15); color: var(--lq-brand); font-family: var(--font-mono); font-size: 13px; font-weight: 700; margin-bottom: 16px;">Portal 1 · O Descongelamento</div>
-              <h3 id="result-title" style="font-size: 28px; color: var(--lq-text-1); margin-bottom: 12px;">Seu ponto de partida ideal</h3>
-              <p id="result-plan" style="font-size: 15px; color: var(--lq-text-2); line-height: 1.6; margin-bottom: 28px; max-width: 50ch; margin-left: auto; margin-right: auto;"><!-- preenchido por JS --></p>
-              <p style="font-size: 14px; color: var(--lq-text-1); margin-bottom: 24px;">Para confirmar sua vaga e seu Portal, o Gabe precisa de algumas informações:</p>
+              <div style="font-family: var(--lq-font-mono); font-size: 12px; color: var(--lq-xp); font-weight: 700; letter-spacing: 0.08em; margin-bottom: 12px;">🏆 SUBIDA DE NÍVEL · PORTAL CONQUISTADO</div>
+              
+              <div id="result-level-card" class="quiz-level-card">
+                <div class="quiz-level-portrait-wrap">
+                  <img id="result-guardian-img" src="/synthetic/images/bossraid_portal1.jpg" alt="Retrato do Guardião" class="quiz-level-portrait">
+                </div>
+                <div style="margin-bottom: 8px;">
+                  <span id="result-level-chip" class="level_chip">LV 1 · PORTAL 1</span>
+                </div>
+                <h3 id="result-title" style="font-size: 24px; color: var(--lq-text-1); margin-bottom: 6px;">Portal 1 · O Descongelamento</h3>
+                <div id="result-badge" style="font-family: var(--lq-font-mono); font-size: 13px; color: var(--lq-brand); font-weight: 600; margin-bottom: 12px;">Guardião: Jordan · Nível A1 &rarr; A2</div>
+                <p id="result-plan" style="font-size: 14px; color: var(--lq-text-2); line-height: 1.6; margin: 0 auto; max-width: 48ch;"><!-- preenchido por JS --></p>
+              </div>
+
+              <p style="font-size: 14px; color: var(--lq-text-1); margin-bottom: 20px;">Para confirmar sua vaga e seu Portal, preencha seus dados a seguir para falar com o Gabe:</p>
             </div>
 
             <!-- Lead Capture Step (movido para DEPOIS do resultado) -->
@@ -2718,13 +2780,17 @@
               <p style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); margin-top: 14px;">Mensagem pré-formatada com seu resultado. Basta enviar.</p>
             </div>
 
-            <!-- Barrier C1 Step -->
-            <div id="quiz-step-barrier" style="display: none; text-align: center;">
-              <div style="font-size: 40px; margin-bottom: 12px;">🎯</div>
-              <h3 id="barrier-title" style="font-size: 24px; color: var(--lq-text-1); margin-bottom: 12px;">Você já está no nível avançado</h3>
-              <p id="barrier-desc" style="font-size: 15px; color: var(--lq-text-2); line-height: 1.6; margin-bottom: 24px;">A Turma Alpha é desenhada para destravar a fala entre o A2 e o B2. Seu nível já foi além — a mentoria individual pode ser mais adequada para você.</p>
-              <a href="https://wa.me/5511967239791?text=Ol%C3%A1%20Gabe!%20Fiz%20o%20quiz%20da%20LexiQuest%20e%20o%20resultado%20indicou%20n%C3%ADvel%20C1.%20Podemos%20conversar%20sobre%20mentoria%3F" target="_blank" rel="noopener noreferrer" class="button is-secondary" style="text-decoration: none; padding: 16px 28px;">
-                <span class="button_text">Conversar com Gabe sobre Mentoria &rarr;</span>
+            <!-- Barrier C1 Step (Tom positivo: você está além do piloto) -->
+            <div id="quiz-step-barrier" style="display: none; text-align: center; padding: 20px 0;">
+              <div style="font-size: 44px; margin-bottom: 12px;">🚀</div>
+              <div style="font-family: var(--lq-font-mono); font-size: 12px; color: var(--lq-brand); font-weight: 700; margin-bottom: 8px;">NÍVEL AVANÇADO CONQUISTADO</div>
+              <h3 id="barrier-title" style="font-size: 26px; color: var(--lq-text-1); margin-bottom: 12px;">Você está além do piloto!</h3>
+              <p id="barrier-desc" style="font-size: 15px; color: var(--lq-text-2); line-height: 1.6; margin-bottom: 28px; max-width: 52ch; margin-left: auto; margin-right: auto;">
+                Parabéns: suas respostas indicam alto domínio e autonomia. A Turma Alpha foi pensada para destravar a fala entre o A1 e o B2. Para o seu momento avançado, uma mentoria individual ou projeto executivo com o Gabe é o caminho ideal para lapidar nuance e fluência C2.
+              </p>
+              <a href="https://wa.me/5511967239791?text=Ol%C3%A1%20Gabe!%20Fiz%20o%20quiz%20da%20LexiQuest%20e%20o%20resultado%20indicou%20que%20estou%20al%C3%A9m%20do%20piloto%20(C1).%20Podemos%20conversar%20sobre%20mentoria%20individual%3F" target="_blank" rel="noopener noreferrer" class="button is-primary" style="text-decoration: none; padding: 16px 28px; display: inline-block;">
+                <span class="button_text">Conversar com Gabe sobre Mentoria Executiva &rarr;</span>
+                <span class="button_circle" style="background-color: var(--lq-brand);"></span>
               </a>
             </div>
 
@@ -3743,9 +3809,12 @@
       const q = quizData[currentQ];
       const pBar = document.getElementById('quiz-progress-bar');
       const pText = document.getElementById('quiz-progress-text');
+      const pXpText = document.getElementById('quiz-xp-text');
       const pRole = pBar?.parentElement;
 
-      if (pText) pText.textContent = 'PERGUNTA ' + (currentQ + 1) + ' DE ' + quizData.length;
+      const currentXp = (currentQ + 1) * 50;
+      if (pText) pText.textContent = 'XP ACUMULADO · DIAGNÓSTICO';
+      if (pXpText) pXpText.textContent = '+' + currentXp + ' XP (' + (currentQ + 1) + '/' + quizData.length + ')';
       if (pBar) pBar.style.width = ((currentQ + 1) / quizData.length * 100) + '%';
       if (pRole) pRole.setAttribute('aria-valuenow', currentQ + 1);
 
@@ -3770,7 +3839,18 @@
         btn.innerHTML =
           '<span class="quiz-option-letter" aria-hidden="true">' + letters[idx] + '</span> ' +
           '<span>' + opt.text + '</span>';
-        btn.addEventListener('click', () => selectOption(opt.score, idx, currentQ));
+        
+        btn.addEventListener('click', () => {
+          if (btn.classList.contains('is-selected')) return;
+          const allBtns = container.querySelectorAll('.quiz-option-btn');
+          allBtns.forEach(b => b.classList.remove('is-selected'));
+          btn.classList.add('is-selected');
+
+          // Microanimação tátil de seleção (150ms)
+          setTimeout(() => {
+            selectOption(opt.score, idx, currentQ);
+          }, 150);
+        });
         container.appendChild(btn);
       });
 
@@ -3807,35 +3887,68 @@
 
       if (b3 >= 2) {
         quizResult = {
-          portalBadge: 'Portal 4 · Nível B2 → C1 · Guardiã: Alexandra',
+          portalBadge: 'Guardiã: Alexandra · Nível B2 → C1',
           portalName: 'Portal 4 · O Domínio',
           guardian: 'Alexandra',
-          planText: 'Você já fala bem e quer precisão executiva: conduzir reuniões, negociar sob pressão e responder com rapidez e elegância.'
+          planText: 'Você já fala bem e quer precisão executiva: conduzir reuniões, negociar sob pressão e responder com rapidez e elegância.',
+          color: 'var(--lq-portal-4)',
+          glow: 'rgba(244, 114, 182, 0.3)',
+          img: '/synthetic/images/bossraid_portal4.jpg',
+          levelChip: 'LV 4 · PORTAL 4'
         };
       } else if (b2 >= 2) {
         quizResult = {
-          portalBadge: 'Portal 3 · Nível B1 → B2 · Guia: Zack',
+          portalBadge: 'Guardião: Zack · Nível B1 → B2',
           portalName: 'Portal 3 · O Território',
           guardian: 'Zack',
-          planText: 'Você já conversa, mas com roteiro. O foco é argumentar, dar opiniões e participar de conversas profissionais sem precisar preparar tudo antes.'
+          planText: 'Você já conversa, mas com roteiro. O foco é argumentar, dar opiniões e participar de conversas profissionais sem precisar preparar tudo antes.',
+          color: 'var(--lq-portal-3)',
+          glow: 'rgba(192, 132, 252, 0.3)',
+          img: '/synthetic/images/bossraid_portal3.jpg',
+          levelChip: 'LV 3 · PORTAL 3'
         };
       } else if (b1 >= 2) {
         quizResult = {
-          portalBadge: 'Portal 2 · Nível A2 → B1 · Guia: Miles',
+          portalBadge: 'Guardião: Miles · Nível A2 → B1',
           portalName: 'Portal 2 · A Travessia',
           guardian: 'Miles',
-          planText: 'Você se vira em frases curtas, mas trava em imprevistos. O foco é sustentar pequenas conversas e resolver situações reais sem congelar.'
+          planText: 'Você se vira em frases curtas, mas trava em imprevistos. O foco é sustentar pequenas conversas e resolver situações reais sem congelar.',
+          color: 'var(--lq-portal-2)',
+          glow: 'rgba(129, 140, 248, 0.3)',
+          img: '/synthetic/images/cap1_cafeteria.jpg',
+          levelChip: 'LV 2 · PORTAL 2'
         };
       } else {
         quizResult = {
-          portalBadge: 'Portal 1 · Nível A1 → A2 · Guia: Jordan',
+          portalBadge: 'Guardião: Jordan · Nível A1 → A2',
           portalName: 'Portal 1 · O Descongelamento',
           guardian: 'Jordan',
-          planText: 'Você entende, mas a boca trava. O foco é destravar o reflexo oral e automatizar os blocos de fala básicos do dia a dia — sem decorar gramática.'
+          planText: 'Você entende, mas a boca trava. O foco é destravar o reflexo oral e automatizar os blocos de fala básicos do dia a dia — sem decorar gramática.',
+          color: 'var(--lq-portal-1)',
+          glow: 'rgba(56, 189, 248, 0.3)',
+          img: '/synthetic/images/bossraid_portal1.jpg',
+          levelChip: 'LV 1 · PORTAL 1'
         };
       }
 
       // Show result + fill data
+      const card = document.getElementById('result-level-card');
+      const img = document.getElementById('result-guardian-img');
+      const chip = document.getElementById('result-level-chip');
+
+      if (card) {
+        card.style.setProperty('--result-portal-color', quizResult.color);
+        card.style.setProperty('--result-portal-glow', quizResult.glow);
+      }
+      if (img) {
+        img.src = quizResult.img;
+        img.alt = 'Guardião ' + quizResult.guardian;
+      }
+      if (chip) {
+        chip.textContent = quizResult.levelChip;
+        chip.style.setProperty('--chip-color', quizResult.color);
+      }
+
       document.getElementById('result-badge').textContent = quizResult.portalBadge;
       document.getElementById('result-title').textContent = quizResult.portalName;
       document.getElementById('result-plan').textContent  = quizResult.planText;
@@ -3843,8 +3956,8 @@
 
       lexi_track('quiz_complete', { portal: quizResult.portalName });
 
-      // Auto-scroll to lead form after 1.5s
-      setTimeout(() => { showStep(stepLead); }, 1500);
+      // Transição automática para o formulário após celebração de subida de nível
+      setTimeout(() => { showStep(stepLead); }, 3000);
     }
 
     // ── Lead capture submit ───────────────────────────────────────────────
