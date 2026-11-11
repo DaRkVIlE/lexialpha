@@ -61,6 +61,61 @@
     }
 
     /* Motion Design & Interactions */
+
+    /* ═══════════════════════════════════════════════
+       WP3 — Tipografia Global (Design System LQ)
+       ═══════════════════════════════════════════════ */
+
+    /* Corpo de texto: sans-serif por padrão */
+    body,
+    p,
+    li,
+    td,
+    th,
+    .w-richtext p,
+    .w-richtext li,
+    .text-block,
+    .text-size-regular,
+    .text-size-medium,
+    .text-size-large {
+      font-family: var(--lq-font-sans) !important;
+    }
+
+    /* Mínimo de 12px em TODOS os textos visíveis */
+    * {
+      font-size: max(var(--computed-font-size, 1em), 0px); /* mantém herança */
+    }
+
+    /* Largura máxima de leitura confortável */
+    p,
+    .w-richtext p,
+    .text-block {
+      max-width: 65ch;
+    }
+
+    /* Rótulos técnicos, HUD, números: mantém mono */
+    .hud-label,
+    .xp-value,
+    .portal-id,
+    code,
+    pre,
+    .badge,
+    .tag,
+    [class*="mono"],
+    [style*="--font-mono"],
+    [style*="--lq-font-mono"] {
+      font-family: var(--lq-font-mono) !important;
+    }
+
+    /* Cor text-3 para elementos que ainda usam tons cinza antigos */
+    .text-color-gray,
+    .text-color-grey,
+    [style*="#51515f"],
+    [style*="#9898a6"] {
+      color: var(--lq-text-3) !important;
+    }
+
+    /* Motion Design & Interactions */
     .button {
       position: relative;
       overflow: hidden;
@@ -474,7 +529,7 @@
       border: 1px solid rgba(255, 255, 255, 0.08) !important;
       border-radius: 999px !important;
       font-family: var(--font-mono) !important;
-      font-size: 11px !important;
+      font-size: 12px !important;
       font-weight: 500 !important;
       letter-spacing: 0.04em !important;
       color: #a4b3bf !important;
@@ -815,14 +870,14 @@
         <div fade-in-200ms="" style="margin-top: 32px; margin-bottom: 48px; background: rgba(15, 19, 21, 0.85); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 28px; backdrop-filter: blur(12px); box-shadow: 0 16px 40px rgba(0,0,0,0.4);">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 16px;">
             <div>
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Mapeamento Cognitivo · SLA Neurociência</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Mapeamento Cognitivo · SLA Neurociência</div>
               <div style="font-size: 18px; font-weight: 600; color: var(--lq-text-1); margin-top: 4px;">Por que o método tradicional trava a fala (e como o SPARK resolve)</div>
             </div>
             <div style="display: flex; gap: 8px;">
-              <span style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 11px; padding: 4px 10px; border-radius: 4px; background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.3); color: var(--lq-danger);">
+              <span style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 12px; padding: 4px 10px; border-radius: 4px; background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.3); color: var(--lq-danger);">
                 <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--lq-danger);"></span> Circuito Tradicional: Gargalo
               </span>
-              <span style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 11px; padding: 4px 10px; border-radius: 4px; background: rgba(88, 242, 127, 0.1); border: 1px solid rgba(88, 242, 127, 0.3); color: var(--lq-brand);">
+              <span style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 12px; padding: 4px 10px; border-radius: 4px; background: rgba(88, 242, 127, 0.1); border: 1px solid rgba(88, 242, 127, 0.3); color: var(--lq-brand);">
                 <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--lq-brand);"></span> Circuito LexiQuest: Reflexo
               </span>
             </div>
@@ -836,20 +891,20 @@
               </div>
               <div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px;">
                 <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-2);">
-                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px;">1</div>
+                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px;">1</div>
                   <span>Input passivo: Aulas teóricas e exercícios de preencher lacuna</span>
                 </div>
-                <div style="padding-left: 12px; color: var(--lq-text-3); font-size: 11px;">↓ <em>Cria dependência crônica de tradução</em></div>
+                <div style="padding-left: 12px; color: var(--lq-text-3); font-size: 12px;">↓ <em>Cria dependência crônica de tradução</em></div>
                 <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-2);">
-                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px;">2</div>
+                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px;">2</div>
                   <span>Tradução mental interna: Português &rarr; Inglês palavra por palavra</span>
                 </div>
-                <div style="padding-left: 12px; color: var(--lq-text-3); font-size: 11px;">↓ <em>Sobrecarga do córtex pré-frontal e overthinking</em></div>
+                <div style="padding-left: 12px; color: var(--lq-text-3); font-size: 12px;">↓ <em>Sobrecarga do córtex pré-frontal e overthinking</em></div>
                 <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-2);">
-                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px;">3</div>
+                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px;">3</div>
                   <span>Filtro afetivo elevado: Medo de errar e vergonha na frente da turma</span>
                 </div>
-                <div style="padding-left: 12px; color: var(--lq-danger); font-size: 11px;">↓ <em>Gargalo motor paralisante</em></div>
+                <div style="padding-left: 12px; color: var(--lq-danger); font-size: 12px;">↓ <em>Gargalo motor paralisante</em></div>
                 <div style="background: rgba(239,68,68,0.1); border: 1px dashed rgba(239,68,68,0.4); border-radius: 6px; padding: 12px 14px; color: var(--lq-danger); font-weight: 500; display: flex; align-items: center; gap: 8px;">
                   <span>🚫</span> <strong>Resultado: "Tela Preta", gagueira e silêncio na hora H</strong>
                 </div>
@@ -863,20 +918,20 @@
               </div>
               <div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px;">
                 <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-1);">
-                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600;">1</div>
+                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px; font-weight: 600;">1</div>
                   <span>Chunks de alta frequência: Blocos prontos internalizados por inteiro</span>
                 </div>
-                <div style="padding-left: 12px; color: var(--lq-brand); font-size: 11px;">↓ <em>Simulação individual: você erra sem plateia, sem julgamento</em></div>
+                <div style="padding-left: 12px; color: var(--lq-brand); font-size: 12px;">↓ <em>Simulação individual: você erra sem plateia, sem julgamento</em></div>
                 <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-1);">
-                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600;">2</div>
+                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px; font-weight: 600;">2</div>
                   <span>Prática deliberada diária de 15 min com IA com áudio instantâneo</span>
                 </div>
-                <div style="padding-left: 12px; color: var(--lq-brand); font-size: 11px;">↓ <em>Recasting gentil e repetição espaçada ativa</em></div>
+                <div style="padding-left: 12px; color: var(--lq-brand); font-size: 12px;">↓ <em>Recasting gentil e repetição espaçada ativa</em></div>
                 <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-1);">
-                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600;">3</div>
+                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px; font-weight: 600;">3</div>
                   <span>Consolidação motora em 3 sessões ao vivo por semana com o Gabe</span>
                 </div>
-                <div style="padding-left: 12px; color: var(--lq-brand); font-size: 11px;">↓ <em>Prática que consolida a fala gradualmente</em></div>
+                <div style="padding-left: 12px; color: var(--lq-brand); font-size: 12px;">↓ <em>Prática que consolida a fala gradualmente</em></div>
                 <div style="background: rgba(88,242,127,0.12); border: 1px solid rgba(88,242,127,0.4); border-radius: 6px; padding: 12px 14px; color: var(--lq-brand); font-weight: 600; display: flex; align-items: center; gap: 8px;">
                   <span>⚡</span> <strong>Resultado: Fala fluida, instintiva e sem tradução mental</strong>
                 </div>
@@ -1070,7 +1125,7 @@
                 <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--lq-brand); box-shadow: 0 0 8px var(--lq-brand);"></div>
                 <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--lq-text-1);">SPARK // KINETIC FEEDBACK LOOP</span>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand);">LOOP ATIVO</span>
+              <span style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand);">LOOP ATIVO</span>
             </div>
 
             <!-- SVG Pentagram Loop Diagram -->
@@ -1200,20 +1255,20 @@
                 <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--lq-brand); box-shadow: 0 0 8px var(--lq-brand); animation: pulse-dot 1.5s infinite;"></div>
                 <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--lq-text-1);">LEXIQUEST // LIVE AUDIO SIMULATOR</span>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 11px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: var(--lq-brand); border: 1px solid rgba(88,242,127,0.3);">PORTAL 0 · PROLOGUE</span>
+              <span style="font-family: var(--font-mono); font-size: 12px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: var(--lq-brand); border: 1px solid rgba(88,242,127,0.3);">PORTAL 0 · PROLOGUE</span>
             </div>
 
             <!-- Scenario Box -->
             <div style="border: 1px solid rgba(88,242,127,0.25); border-radius: 8px; background: rgba(88,242,127,0.02); padding: 18px; margin-bottom: 16px;">
               <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
-                <span style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand);">MISSÃO 0.4 · DESAFIO DE FALA REAL</span>
-                <span style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-text-3);">Aeroporto de Heathrow</span>
+                <span style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand);">MISSÃO 0.4 · DESAFIO DE FALA REAL</span>
+                <span style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3);">Aeroporto de Heathrow</span>
               </div>
 
               <!-- AI Voice Bubble with Live Waveform -->
               <div style="background: rgba(0,0,0,0.4); border-radius: 8px; padding: 14px; margin-bottom: 14px;">
                 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
-                  <span style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-portal-1); font-weight: 600;">🎙️ Jordan (Oficial de Imigração):</span>
+                  <span style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-portal-1); font-weight: 600;">🎙️ Jordan (Oficial de Imigração):</span>
                   <!-- Animated Voice Waveform (14 bars) -->
                   <div style="display: flex; align-items: center; gap: 3px; height: 24px;">
                     <div class="wave-bar" style="animation-delay: 0.1s;"></div>
@@ -1237,7 +1292,7 @@
 
               <!-- User Response Simulation -->
               <div style="background: rgba(88,242,127,0.06); border: 1px solid rgba(88,242,127,0.2); border-radius: 8px; padding: 14px;">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 6px; font-weight: 600;">
+                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 6px; font-weight: 600;">
                   🟢 Sua Resposta (Speaking Ativo):
                 </div>
                 <div style="font-size: 14px; color: var(--lq-text-1); font-weight: 500;">
@@ -1259,7 +1314,7 @@
                 <span style="font-size: 20px;">🏆</span>
                 <div>
                   <div style="font-size: 13px; color: var(--lq-text-1); font-weight: 600;">Missão Concluída · Boss Raid Desbloqueada</div>
-                  <div style="font-size: 11px; color: var(--lq-text-3); font-family: var(--font-mono);">Sem login necessário no Moodle</div>
+                  <div style="font-size: 12px; color: var(--lq-text-3); font-family: var(--font-mono);">Sem login necessário no Moodle</div>
                 </div>
               </div>
               <span style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); font-weight: 700;">+25 XP</span>
@@ -1287,7 +1342,7 @@
           <div fade-in-200ms="">
             <div class="portal-rail-node"></div>
             <div data-wf--how-it-works-item--variant="variant" class="how_it_works_item w-variant-8fe28ea2-a73c-875c-7028-d1000ea9f4bf" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; padding: 24px; position: relative; overflow: hidden;">
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 1 · NÍVEL A1 &rarr; A2</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 1 · NÍVEL A1 &rarr; A2</div>
               <div style="border-radius: 6px; overflow: hidden; margin-bottom: 14px; border: 1px solid rgba(255,255,255,0.08);"><img src="/synthetic/images/bossraid_portal1.jpg" alt="Boss Raid Portal 1 - Aeroporto JFK" style="width: 100%; height: 130px; object-fit: cover; display: block;"></div>
               <h3 class="how_it_works_item-heading" style="font-size: 20px; color: var(--lq-text-1);">O Descongelamento</h3>
               <p class="how_it_works_item-summary" style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5; margin-top: 8px;">
@@ -1295,7 +1350,7 @@
               </p>
               
               <!-- Telemetry Metrics Bar -->
-              <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 11px; display: flex; flex-direction: column; gap: 4px;">
+              <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 12px; display: flex; flex-direction: column; gap: 4px;">
                 <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Nível:</span>
                   <span style="color: var(--lq-brand);">A1 · Iniciante</span>
@@ -1316,7 +1371,7 @@
           <div fade-in-300ms="">
             <div class="portal-rail-node"></div>
             <div data-wf--how-it-works-item--variant="variant" class="how_it_works_item w-variant-8fe28ea2-a73c-875c-7028-d1000ea9f4bf" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; padding: 24px; position: relative; overflow: hidden;">
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-portal-1); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 2 · NÍVEL A2 &rarr; B1</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-portal-1); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 2 · NÍVEL A2 &rarr; B1</div>
               <div style="border-radius: 6px; overflow: hidden; margin-bottom: 14px; border: 1px solid rgba(255,255,255,0.08);"><img src="/synthetic/images/cap1_cafeteria.jpg" alt="Boss Raid Portal 2 - Cafeteria & Viagens" style="width: 100%; height: 130px; object-fit: cover; display: block;"></div>
               <h3 class="how_it_works_item-heading" style="font-size: 20px; color: var(--lq-text-1);">A Travessia</h3>
               <p class="how_it_works_item-summary" style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5; margin-top: 8px;">
@@ -1324,7 +1379,7 @@
               </p>
 
               <!-- Telemetry Metrics Bar -->
-              <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 11px; display: flex; flex-direction: column; gap: 4px;">
+              <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 12px; display: flex; flex-direction: column; gap: 4px;">
                 <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Nível:</span>
                   <span style="color: var(--lq-portal-1);">A2 · Básico</span>
@@ -1345,7 +1400,7 @@
           <div fade-in-400ms="">
             <div class="portal-rail-node"></div>
             <div data-wf--how-it-works-item--variant="variant" class="how_it_works_item w-variant-8fe28ea2-a73c-875c-7028-d1000ea9f4bf" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; padding: 24px; position: relative; overflow: hidden;">
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-portal-2); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 3 · NÍVEL B1 &rarr; B2</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-portal-2); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 3 · NÍVEL B1 &rarr; B2</div>
               <div style="border-radius: 6px; overflow: hidden; margin-bottom: 14px; border: 1px solid rgba(255,255,255,0.08);"><img src="/synthetic/images/bossraid_portal3.jpg" alt="Boss Raid Portal 3 - Pub no Brooklyn" style="width: 100%; height: 130px; object-fit: cover; display: block;"></div>
               <h3 class="how_it_works_item-heading" style="font-size: 20px; color: var(--lq-text-1);">O Território</h3>
               <p class="how_it_works_item-summary" style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5; margin-top: 8px;">
@@ -1353,7 +1408,7 @@
               </p>
 
               <!-- Telemetry Metrics Bar -->
-              <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 11px; display: flex; flex-direction: column; gap: 4px;">
+              <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 12px; display: flex; flex-direction: column; gap: 4px;">
                 <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Nível:</span>
                   <span style="color: var(--lq-portal-2);">B1 · Intermediário</span>
@@ -1374,7 +1429,7 @@
           <div fade-in-500ms="">
             <div class="portal-rail-node"></div>
             <div data-wf--how-it-works-item--variant="variant" class="how_it_works_item w-variant-8fe28ea2-a73c-875c-7028-d1000ea9f4bf" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; padding: 24px; position: relative; overflow: hidden;">
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-portal-3); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 4 · NÍVEL B2 &rarr; C1</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-portal-3); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 4 · NÍVEL B2 &rarr; C1</div>
               <div style="border-radius: 6px; overflow: hidden; margin-bottom: 14px; border: 1px solid rgba(255,255,255,0.08);"><img src="/synthetic/images/bossraid_portal4.jpg" alt="Boss Raid Portal 4 - Pitch Executivo" style="width: 100%; height: 130px; object-fit: cover; display: block;"></div>
               <h3 class="how_it_works_item-heading" style="font-size: 20px; color: var(--lq-text-1);">O Domínio</h3>
               <p class="how_it_works_item-summary" style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5; margin-top: 8px;">
@@ -1382,7 +1437,7 @@
               </p>
 
               <!-- Telemetry Metrics Bar -->
-              <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 11px; display: flex; flex-direction: column; gap: 4px;">
+              <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 12px; display: flex; flex-direction: column; gap: 4px;">
                 <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Nível:</span>
                   <span style="color: var(--lq-portal-3);">B2 · Avançado</span>
@@ -1483,17 +1538,17 @@
           <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 32px; max-width: 65ch;">
             Não inventamos nada do zero. O método da LexiQuest foi construído sobre décadas de pesquisas em aquisição de segunda língua (SLA) e neurociência cognitiva da fala.
           </p>
-          <p style="font-size: 11px; color: var(--lq-text-3); font-family: var(--font-mono); margin-top: -20px; margin-bottom: 24px; max-width: 65ch; padding: 10px 14px; border-left: 2px solid rgba(88,242,127,0.3); background: rgba(88,242,127,0.04); border-radius: 0 4px 4px 0;">As citações abaixo são paráfrases das pesquisas originais, não transcrições literais. Resultados de aprendizagem individuais variam. As métricas nos cards são ilustrativas do conceito descrito, não dados de desempenho da LexiQuest.</p>
+          <p style="font-size: 12px; color: var(--lq-text-3); font-family: var(--font-mono); margin-top: -20px; margin-bottom: 24px; max-width: 65ch; padding: 10px 14px; border-left: 2px solid rgba(88,242,127,0.3); background: rgba(88,242,127,0.04); border-radius: 0 4px 4px 0;">As citações abaixo são paráfrases das pesquisas originais, não transcrições literais. Resultados de aprendizagem individuais variam. As métricas nos cards são ilustrativas do conceito descrito, não dados de desempenho da LexiQuest.</p>
         </div>
 
         <!-- VISUAL SPEC COMPONENT 5: EBBINGHAUS FORGETTING CURVE VS ACTIVE RECALL -->
         <div fade-in-200ms="" style="margin-bottom: 40px; background: rgba(15, 19, 21, 0.85); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 28px; box-shadow: 0 16px 40px rgba(0,0,0,0.4);">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 14px;">
             <div>
-              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Experimento Neurocognitivo · Retenção Mnemônica</div>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Experimento Neurocognitivo · Retenção Mnemônica</div>
               <div style="font-size: 17px; font-weight: 600; color: var(--lq-text-1); margin-top: 4px;">Curva de Esquecimento (Ebbinghaus) vs. Prática Ativa LexiQuest</div>
             </div>
-            <div style="display: flex; gap: 16px; font-family: var(--font-mono); font-size: 11px;">
+            <div style="display: flex; gap: 16px; font-family: var(--font-mono); font-size: 12px;">
               <span style="color: var(--lq-danger); display: flex; align-items: center; gap: 6px;">
                 <span style="width: 12px; height: 2px; background: var(--lq-danger); display: inline-block;"></span> Sem Repetição Ativa: queda acentuada
               </span>
@@ -1545,7 +1600,7 @@
               <text x="660" y="22" text-anchor="middle" fill="#58f27f" font-family="var(--font-mono)" font-size="10" font-weight="700">Ilustração: Curva de Ebbinghaus</text>
             </svg>
           </div>
-          <p style="font-size: 11px; color: var(--lq-text-3); font-family: var(--font-mono); text-align: center; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.05);">Ilustração baseada na Curva do Esquecimento de Ebbinghaus (1885). Os percentuais são representações qualitativas do modelo, não dados de desempenho da LexiQuest.</p>
+          <p style="font-size: 12px; color: var(--lq-text-3); font-family: var(--font-mono); text-align: center; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.05);">Ilustração baseada na Curva do Esquecimento de Ebbinghaus (1885). Os percentuais são representações qualitativas do modelo, não dados de desempenho da LexiQuest.</p>
         </div>
       </div>
 
@@ -1556,7 +1611,7 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">OUTPUT HYPOTHESIS · OISE TORONTO</div>
+                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">OUTPUT HYPOTHESIS · OISE TORONTO</div>
                 <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "Apenas ouvir e ler (input) não gera fala autônoma. O cérebro só reorganiza os circuitos da linguagem quando é forçado a produzir fala ativa (*pushed output*) sob pressão real."
                 </p>
@@ -1568,8 +1623,8 @@
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Output</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Fala Ativa &gt; Input Passivo</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Pushed</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Output em Tempo Real</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Output</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Fala Ativa &gt; Input Passivo</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Pushed</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Output em Tempo Real</div></div>
               </div>
             </div>
           </div>
@@ -1578,7 +1633,7 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">AFFECTIVE FILTER HYPOTHESIS · USC</div>
+                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">AFFECTIVE FILTER HYPOTHESIS · USC</div>
                 <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "A ansiedade de errar em público bloqueia a passagem do vocabulário para a fala ativa. A prática individual sem plateia (com IA) reduz o filtro afetivo a zero, destravando a articulação."
                 </p>
@@ -1590,8 +1645,8 @@
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Zero</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Filtro de Inibição Social</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">i + 1</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Zona Ideal de Aquisição</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Zero</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Filtro de Inibição Social</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">i + 1</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Zona Ideal de Aquisição</div></div>
               </div>
             </div>
           </div>
@@ -1600,7 +1655,7 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">INTERACTION & RECASTING · UNIV. OF HAWAII</div>
+                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">INTERACTION & RECASTING · UNIV. OF HAWAII</div>
                 <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "Interrupções punitivas aumentam a insegurança e o silêncio. A correção implícita (*recasting*) durante o diálogo em tempo real é a intervenção de maior eficácia comprovada para fluência."
                 </p>
@@ -1612,8 +1667,8 @@
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Correção Sem Punição</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Maior Engajamento Oral</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Correção Sem Punição</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Maior Engajamento Oral</div></div>
               </div>
             </div>
           </div>
@@ -1622,7 +1677,7 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">USAGE-BASED ACQUISITION · MICHIGAN</div>
+                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">USAGE-BASED ACQUISITION · MICHIGAN</div>
                 <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "A mente humana processa linguagem através de blocos prontos de alta frequência (*formulaic chunks*), e não combinando regras abstratas em tempo real na hora da conversa."
                 </p>
@@ -1634,8 +1689,8 @@
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Blocos Lexicais Prontos</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Acesso Automático à Fala</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Blocos Lexicais Prontos</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Acesso Automático à Fala</div></div>
               </div>
             </div>
           </div>
@@ -1644,7 +1699,7 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">SPACED REPETITION SYSTEM (SRS)</div>
+                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">SPACED REPETITION SYSTEM (SRS)</div>
                 <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "Sem repetição ativa espaçada, 80% do vocabulário aprendido desaparece em 48 horas. Revisões em intervalos matemáticos crescentes consolidam o conteúdo na memória de longo prazo."
                 </p>
@@ -1656,8 +1711,8 @@
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">SRS</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Esquecimento Revertido</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Longo Prazo</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Retenção com Revisão Ativa</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">SRS</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Esquecimento Revertido</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Longo Prazo</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Retenção com Revisão Ativa</div></div>
               </div>
             </div>
           </div>
@@ -1729,7 +1784,7 @@
         <div fade-in-200ms="" class="plans_card" style="border: 2px solid var(--lq-brand); border-radius: 12px; background: var(--lq-surface-1); padding: 48px 36px; max-width: 780px; margin: 0 auto; box-shadow: 0 0 50px rgba(88,242,127,0.12);">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 16px; margin-bottom: 24px;">
             <div>
-              <div style="display: inline-block; font-family: var(--font-mono); font-size: 11px; padding: 4px 10px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); font-weight: 700; margin-bottom: 8px;">
+              <div style="display: inline-block; font-family: var(--font-mono); font-size: 12px; padding: 4px 10px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); font-weight: 700; margin-bottom: 8px;">
                 CONDIÇÃO ESPECIAL DA TURMA ALPHA
               </div>
               <h3 style="font-size: 32px; color: var(--lq-text-1); font-weight: 700;">Acesso Completo LexiQuest</h3>
@@ -1904,7 +1959,7 @@
             <div id="quiz-step-questions" style="display: none;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
                 <span id="quiz-progress-text" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand);">PERGUNTA 1 DE 8</span>
-                <span id="quiz-block-badge" style="font-family: var(--font-mono); font-size: 11px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: var(--lq-brand);">BLOCO A1 &rarr; A2</span>
+                <span id="quiz-block-badge" style="font-family: var(--font-mono); font-size: 12px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: var(--lq-brand);">BLOCO A1 &rarr; A2</span>
               </div>
               <div role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="1" aria-label="Progresso do quiz" style="width: 100%; height: 4px; background: rgba(255,255,255,0.06); border-radius: 2px; margin-bottom: 24px; overflow: hidden;">
                 <div id="quiz-progress-bar" style="width: 12.5%; height: 100%; background: var(--lq-brand); transition: width 0.3s ease;"></div>
@@ -1979,7 +2034,7 @@
                 <span class="button_text">Abrir WhatsApp do Gabe &rarr;</span>
                 <span class="button_circle" style="background-color: var(--lq-brand);"></span>
               </a>
-              <p style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-text-3); margin-top: 14px;">Mensagem pré-formatada com seu resultado. Basta enviar.</p>
+              <p style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); margin-top: 14px;">Mensagem pré-formatada com seu resultado. Basta enviar.</p>
             </div>
 
             <!-- Barrier C1 Step -->
@@ -2028,7 +2083,7 @@
               <span class="button_text">Falar com o Gabe e Reservar &rarr;</span>
               <span class="button_circle" style="background-color: var(--lq-brand);"></span>
             </button>
-            <p style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-text-3); margin-top: 10px; text-align: center;">Sem pagamento agora. A vaga é confirmada na conversa.</p>
+            <p style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); margin-top: 10px; text-align: center;">Sem pagamento agora. A vaga é confirmada na conversa.</p>
           </div>
         </div>
       </div>
@@ -2230,7 +2285,7 @@
         </div>
 
         <div class="footer_bottom-container" style="border-top: 1px solid rgba(255,255,255,0.06); padding-top: 24px; margin-top: 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
-          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-text-3); line-height: 1.6;">
+          <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); line-height: 1.6;">
             &copy; 2026 LexiQuest.<br>
             [CONFIRMAR: Razão social e CNPJ] · <a href="mailto:[CONFIRMAR: e-mail de contato]" style="color: var(--lq-text-3);">[CONFIRMAR: e-mail]</a>
           </div>
