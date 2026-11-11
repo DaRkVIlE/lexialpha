@@ -69,7 +69,7 @@
     
     .button:hover {
       transform: translateY(-2px) scale(1.01);
-      box-shadow: 0 8px 24px rgba(88, 242, 127, 0.25);
+      box-shadow: 0 8px 24px var(--lq-brand-glow);
     }
     
     .button .button_circle {
@@ -96,7 +96,67 @@
     }
     
     .button.is-primary:hover .button_text {
-      color: #0b0d0e;
+      color: var(--lq-brand-ink);
+    }
+
+    /* ═══════════════════════════════════════════════
+       WP2 — Botões, Links e Foco (Design System LQ)
+       ═══════════════════════════════════════════════ */
+
+    /* Base: altura mínima, raio e token de fonte */
+    .button {
+      min-height: 48px;
+      border-radius: var(--lq-radius-md) !important;
+      font-family: var(--lq-font-sans) !important;
+    }
+
+    /* Primário: fundo brand, texto ink escuro */
+    .button.is-primary {
+      background-color: var(--lq-brand) !important;
+      color: var(--lq-brand-ink) !important;
+      border: none !important;
+    }
+
+    .button.is-primary:hover {
+      background-color: var(--lq-brand-strong) !important;
+      box-shadow: 0 8px 24px var(--lq-brand-glow) !important;
+    }
+
+    /* Secundário: outline sutil, hover borda brand */
+    .button.is-secondary {
+      background-color: transparent !important;
+      border: 1px solid var(--lq-border) !important;
+      color: var(--lq-text-1) !important;
+    }
+
+    .button.is-secondary:hover {
+      border-color: var(--lq-brand) !important;
+      color: var(--lq-brand) !important;
+      box-shadow: 0 4px 16px var(--lq-brand-glow) !important;
+    }
+
+    /* Foco visível — acessibilidade WCAG 2.4.7 */
+    .button:focus-visible,
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid var(--lq-brand) !important;
+      outline-offset: 3px !important;
+    }
+
+    /* Remoção do outline padrão nos não-teclado */
+    .button:focus:not(:focus-visible),
+    a:focus:not(:focus-visible),
+    button:focus:not(:focus-visible) {
+      outline: none;
+    }
+
+    /* Link hover brand (âncoras de texto) */
+    a:not(.button):not(.w-nav-link):not(.w-inline-block):hover {
+      color: var(--lq-brand);
+      text-decoration-color: var(--lq-brand);
     }
 
     /* Micro-interactions on Cards */
