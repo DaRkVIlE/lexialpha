@@ -1,0 +1,124 @@
+/**
+ * LexiQuest Canonical Design Tokens
+ * Namespace: --lq-*
+ * Baseado no Briefing de Refinamento do Design System (10/11/2026)
+ */
+
+:root {
+  /* ── 6.1 Cores Base (Tema Escuro Cyber-Zen) ─────────────────────────── */
+  --lq-bg: #0B0D0E;                    /* Fundo da página */
+  --lq-surface-1: #0F1315;             /* Cards e painéis */
+  --lq-surface-2: #1A1A1E;             /* Cards elevados, inputs */
+  --lq-border: #363640;                /* Bordas padrão */
+  --lq-text-1: #E5E9EC;                /* Texto principal (títulos e corpo) */
+  --lq-text-2: #A4B3BF;                /* Texto secundário (9.1:1 sobre fundo) */
+  --lq-text-3: #7F8A93;                /* Texto terciário e legendas (5.5:1; >= 12px) */
+
+  /* ── 6.2 Marca e Ação ──────────────────────────────────────────────── */
+  --lq-brand: #58F27F;                 /* CTAs, links, foco, destaque principal */
+  --lq-brand-ink: #0B0D0E;             /* Texto sobre fundo verde (13.4:1) */
+  --lq-brand-glow: rgba(88, 242, 127, 0.15); /* Brilho e hover */
+  --lq-brand-strong: #10B981;          /* Fim de gradientes, estados pressionados */
+
+  /* ── 6.3 Cores dos Portais (Uma por Guardião / Nível CEFR) ─────────── */
+  --lq-portal-0: #58F27F;              /* Portal 0 · O Prólogo (Todos - Porta de Entrada) */
+  --lq-portal-1: #38BDF8;              /* Portal 1 · Jordan (Austin/Descongelamento - A1->A2) */
+  --lq-portal-2: #818CF8;              /* Portal 2 · Miles (Nômade/Travessia - A2->B1) */
+  --lq-portal-3: #C084FC;              /* Portal 3 · Zack (San Jose/Território - B1->B2) */
+  --lq-portal-4: #F472B6;              /* Portal 4 · Alexandra (Chicago/Domínio - B2->C1) */
+
+  /* ── 6.4 Cores de Função ───────────────────────────────────────────── */
+  --lq-xp: #FFC400;                    /* XP, Boss Raid, recompensas, selos dourados */
+  --lq-danger: #F87171;                /* Texto de erro, "método tradicional" */
+  --lq-danger-bg: #EF4444;             /* Fundo/borda de erro e alerta */
+  --lq-success: #58F27F;               /* Confirmações e acertos */
+
+  /* ── 6.5 Tipografia & Escala (Máximo 8 Tamanhos, Mínimo 12px) ──────── */
+  --lq-font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --lq-font-mono: 'IBM Plex Mono', monospace;
+
+  --lq-text-caption: 12px;
+  --lq-text-caption-lh: 16px;
+  --lq-text-small: 14px;
+  --lq-text-small-lh: 20px;
+  --lq-text-body: 16px;
+  --lq-text-body-lh: 24px;
+  --lq-text-lead: 18px;
+  --lq-text-lead-lh: 28px;
+  --lq-text-h4: 20px;
+  --lq-text-h4-lh: 28px;
+  --lq-text-h3: 24px;
+  --lq-text-h3-lh: 32px;
+  --lq-text-h2: clamp(28px, 4vw, 40px);
+  --lq-text-h2-lh: 1.15;
+  --lq-text-h1: clamp(40px, 6vw, 64px);
+  --lq-text-h1-lh: 1.05;
+
+  /* ── 6.6 Raios de Borda (Escala Canônica) ───────────────────────────── */
+  --lq-radius-sm: 4px;                 /* Chips, tags, badges */
+  --lq-radius-md: 8px;                 /* Botões, inputs */
+  --lq-radius-lg: 16px;                /* Cards, painéis */
+  --lq-radius-pill: 999px;             /* Pílulas completas */
+
+  /* ── 6.7 Espaçamento (Base 4px) ────────────────────────────────────── */
+  --lq-space-1: 4px;
+  --lq-space-2: 8px;
+  --lq-space-3: 12px;
+  --lq-space-4: 16px;
+  --lq-space-6: 24px;
+  --lq-space-8: 32px;
+  --lq-space-12: 48px;
+  --lq-space-16: 64px;
+  --lq-space-24: 96px;
+
+  /* ── 6.8 Elevação & Sombras ────────────────────────────────────────── */
+  --lq-elev-1: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --lq-elev-2: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --lq-elev-3: 0 16px 40px rgba(0, 0, 0, 0.6);
+  --lq-glow-brand: 0 0 16px rgba(88, 242, 127, 0.35);
+  --lq-glow-xp: 0 0 14px rgba(255, 196, 0, 0.4);
+
+  /* ── 6.9 Movimento & Transições ────────────────────────────────────── */
+  --lq-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --lq-dur-fast: 150ms;
+  --lq-dur-base: 250ms;
+  --lq-dur-slow: 400ms;
+
+  /* ── Mapeamento De-Para & Aliases Temporários ───────────────────────── */
+  /* Mantidos temporariamente para retrocompatibilidade com o CSS Webflow */
+  --color-brand-cyan: var(--lq-brand);
+  --color-brand-glow: var(--lq-brand-glow);
+  --font-mono: var(--lq-font-mono);
+  --font-sans: var(--lq-font-sans);
+
+  /* Expurgando roxo residual (#7c3aed) remapeando tokens do template para verde */
+  --_colors---primary--primary-100: rgba(88, 242, 127, 0.15);
+  --_colors---primary--primary-200: #58f27f;
+  --_colors---primary--primary-300: #3ecf8e;
+  --_colors---primary--primary-400: #10b981;
+  --_colors---primary--primary-500: #059669;
+  --_globals---overlay--purple-1: rgba(88, 242, 127, 0.05);
+  --_globals---overlay--purple-2: rgba(88, 242, 127, 0.12);
+  --_globals---colors--color-accent: var(--lq-brand);
+}
+
+/* ── Classes Utilitárias Globais LexiQuest ────────────────────────────── */
+.lq-bg { background-color: var(--lq-bg) !important; }
+.lq-surface-1 { background-color: var(--lq-surface-1) !important; }
+.lq-surface-2 { background-color: var(--lq-surface-2) !important; }
+.lq-border { border-color: var(--lq-border) !important; }
+
+.lq-text-1 { color: var(--lq-text-1) !important; }
+.lq-text-2 { color: var(--lq-text-2) !important; }
+.lq-text-3 { color: var(--lq-text-3) !important; }
+.lq-text-brand { color: var(--lq-brand) !important; }
+.lq-text-xp { color: var(--lq-xp) !important; }
+.lq-text-danger { color: var(--lq-danger) !important; }
+
+.lq-font-sans { font-family: var(--lq-font-sans) !important; }
+.lq-font-mono { font-family: var(--lq-font-mono) !important; }
+
+.lq-radius-sm { border-radius: var(--lq-radius-sm) !important; }
+.lq-radius-md { border-radius: var(--lq-radius-md) !important; }
+.lq-radius-lg { border-radius: var(--lq-radius-lg) !important; }
+.lq-radius-pill { border-radius: var(--lq-radius-pill) !important; }

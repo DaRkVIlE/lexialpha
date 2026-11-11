@@ -2109,9 +2109,9 @@ textarea.w-input, textarea.w-select {
   --_colors---systems--red-400: #fe566b;
   --_colors---systems--red-100: #fff5f6;
   --spacings--spacing-tiny: .25rem;
-  --_colors---primary--primary-100: #7c3aed;
+  --_colors---primary--primary-100: #58f27f;
   --_globals---colors--color-transparent: #fff0;
-  --_globals---overlay--purple-10: #7c3aed1a;
+  --_globals---overlay--purple-10: rgba(88,242,127,0.1);
   --_globals---colors--color-green: #1ed760;
   --_globals---overlay--green-10: #1ed7601a;
   --border-radius--radius-0: 0rem;
@@ -2154,10 +2154,10 @@ textarea.w-input, textarea.w-select {
   --_colors---primary--primary-200: #54289e;
   --_typography---letter-spacing--letter-spacing-medium: .05em;
   --border-width--boder-medium: .09375rem;
-  --_globals---overlay--purple-30: #7c3aed4d;
+  --_globals---overlay--purple-30: rgba(88,242,127,0.3);
   --_globals---overlay--white-6: #ffffff0f;
   --_globals---overlay--white-8: #ffffff14;
-  --_globals---overlay--purple-12: #7c3aed1f;
+  --_globals---overlay--purple-12: rgba(88,242,127,0.12);
   --_globals---colors--color-700: var(--_colors---secondary--secondary-100);
   --_globals---overlay--white-48: #ffffff7a;
   --border-radius--radius-small: .75rem;

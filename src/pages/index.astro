@@ -24,21 +24,24 @@
   <!-- Fonts: IBM Plex (local only, no duplicate CDN load) -->
   <link rel="stylesheet" href="/synthetic/files/ibm-fonts.css">
   
+  <!-- LexiQuest Canonical Design Tokens -->
+  <link rel="stylesheet" href="/synthetic/files/tokens.css">
+
   <!-- Synthetic BRIX Webflow CSS -->
   <link rel="stylesheet" href="/synthetic/files/syntethictemplate.webflow.shared.fe2de660f.css" type="text/css">
   
   <style>
     :root {
-      --color-brand-cyan: #58f27f;
-      --color-brand-glow: rgba(88, 242, 127, 0.15);
-      --font-mono: 'IBM Plex Mono', monospace;
-      --font-sans: 'IBM Plex Sans', -apple-system, sans-serif;
+      --color-brand-cyan: var(--lq-brand, #58f27f);
+      --color-brand-glow: var(--lq-brand-glow, rgba(88, 242, 127, 0.15));
+      --font-mono: var(--lq-font-mono, 'IBM Plex Mono', monospace);
+      --font-sans: var(--lq-font-sans, 'IBM Plex Sans', -apple-system, sans-serif);
     }
     
     html {
       scroll-behavior: smooth;
-      background-color: #0b0d0e;
-      color: #e5e9ec;
+      background-color: var(--lq-bg, #0b0d0e);
+      color: var(--lq-text-1, #e5e9ec);
     }
     
     /* Glowing accents */
@@ -628,7 +631,7 @@
           <!-- Nav Menu -->
           <nav role="navigation" class="header_nav-menu w-nav-menu">
             <a href="#sistema" class="header_nav-link w-nav-link">Como funciona</a>
-            <a href="#portal0" class="header_nav-link w-nav-link" style="color: #58f27f; font-weight: 600;">Portal 0 grátis</a>
+            <a href="#portal0" class="header_nav-link w-nav-link" style="color: var(--lq-brand); font-weight: 600;">Portal 0 grátis</a>
             <a href="#oferta" class="header_nav-link w-nav-link">Preço</a>
             <a href="#faq" class="header_nav-link w-nav-link">FAQ</a>
           </nav>
@@ -637,7 +640,7 @@
           <div class="header_right-side">
             <a href="#quiz" class="button is-primary is-small w-inline-block" style="text-decoration: none;">
               <div class="button_text">Fazer Quiz de Nível &rarr;</div>
-              <div class="button_circle" style="background-color: #58f27f;"></div>
+              <div class="button_circle" style="background-color: var(--lq-brand);"></div>
             </a>
             <button class="header_menu-button w-nav-button" aria-label="Abrir Menu de Navegação" aria-expanded="false" type="button">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -678,49 +681,49 @@
       <div class="w-layout-blockcontainer container w-container">
         <div class="home_hero-layout">
           <div class="home_hero-content">
-            <div class="display-subtitle text-glow" style="color: #58f27f;">
+            <div class="display-subtitle text-glow" style="color: var(--lq-brand);">
               Turma Alpha · Piloto Exclusivo para 15 Alunos
             </div>
             
             <h1 class="display-9">
               Você entende inglês.<br>
-              <span style="color: #58f27f;">Agora é hora de falar.</span>
+              <span style="color: var(--lq-brand);">Agora é hora de falar.</span>
             </h1>
 
-            <p class="home_hero-summary" style="font-size: 18px; line-height: 1.6; color: #a4b3bf; margin-top: 16px; margin-bottom: 32px;">
+            <p class="home_hero-summary" style="font-size: 18px; line-height: 1.6; color: var(--lq-text-2); margin-top: 16px; margin-bottom: 32px;">
               90 dias de prática guiada: 15 minutos por dia de conversa por voz com uma IA que não julga, e 3 encontros por semana, ao vivo, em turma pequena com o Gabe. <strong>R$ 197/mês · R$ 591 no total</strong> · Garantia incondicional de 30 dias.
             </p>
 
             <div class="button-row" style="display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 40px;">
               <a href="#quiz" class="button is-primary w-inline-block" style="text-decoration: none;">
                 <div class="button_text">Descobrir Meu Nível no Quiz (3 min) &rarr;</div>
-                <div class="button_circle" style="background-color: #58f27f;"></div>
+                <div class="button_circle" style="background-color: var(--lq-brand);"></div>
               </a>
               <a href="#portal0" class="button is-secondary w-inline-block" style="text-decoration: none;">
                 <div class="button_text">Degustação: Entrar no Portal 0</div>
               </a>
             </div>
-            <p style="font-size: 13px; color: #7f8a93; font-family: var(--font-mono); margin-top: -24px; margin-bottom: 16px; line-height: 1.5;">Sem cartão agora. Depois do quiz, você conversa com o Gabe pelo WhatsApp para confirmar sua vaga e seu Portal.</p>
-            <p style="font-size: 13px; margin-bottom: 32px; line-height: 1.5; color: #a4b3bf;">Já conhece o método? <a href="#reserva-direta" style="color: #58f27f; font-weight: 600;">Reservar minha vaga direto →</a></p>
+            <p style="font-size: 13px; color: var(--lq-text-3); font-family: var(--font-mono); margin-top: -24px; margin-bottom: 16px; line-height: 1.5;">Sem cartão agora. Depois do quiz, você conversa com o Gabe pelo WhatsApp para confirmar sua vaga e seu Portal.</p>
+            <p style="font-size: 13px; margin-bottom: 32px; line-height: 1.5; color: var(--lq-text-2);">Já conhece o método? <a href="#reserva-direta" style="color: var(--lq-brand); font-weight: 600;">Reservar minha vaga direto →</a></p>
 
             <!-- Stats Grid Hero -->
             <div class="w-layout-grid header_card-list" style="margin-top: 24px;">
               <div class="header_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 20px;">
                 <div class="header_card-dot"></div>
-                <div class="header_card-text" style="font-family: var(--font-mono); font-size: 24px; font-weight: 700; color: #58f27f;"><span brix-counter="15">15</span> Vagas</div>
-                <p class="paragraph-small" style="color: #7f8a93; margin-top: 4px;">Acompanhamento próximo e individualizado de cada aluno</p>
+                <div class="header_card-text" style="font-family: var(--font-mono); font-size: 24px; font-weight: 700; color: var(--lq-brand);"><span brix-counter="15">15</span> Vagas</div>
+                <p class="paragraph-small" style="color: var(--lq-text-3); margin-top: 4px;">Acompanhamento próximo e individualizado de cada aluno</p>
               </div>
 
               <div class="header_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 20px;">
                 <div class="header_card-dot"></div>
-                <div class="header_card-text" style="font-family: var(--font-mono); font-size: 24px; font-weight: 700; color: #58f27f;"><span brix-counter="3">3</span>x / semana</div>
-                <p class="paragraph-small" style="color: #7f8a93; margin-top: 4px;">Encontros ao vivo com o Gabe para destravar a fala em grupo</p>
+                <div class="header_card-text" style="font-family: var(--font-mono); font-size: 24px; font-weight: 700; color: var(--lq-brand);"><span brix-counter="3">3</span>x / semana</div>
+                <p class="paragraph-small" style="color: var(--lq-text-3); margin-top: 4px;">Encontros ao vivo com o Gabe para destravar a fala em grupo</p>
               </div>
 
               <div class="header_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 20px;">
                 <div class="header_card-dot"></div>
-                <div class="header_card-text" style="font-family: var(--font-mono); font-size: 24px; font-weight: 700; color: #58f27f;"><span brix-counter="30">30</span> Dias</div>
-                <p class="paragraph-small" style="color: #7f8a93; margin-top: 4px;">Se não for para você, 100% de reembolso. Sem perguntas.</p>
+                <div class="header_card-text" style="font-family: var(--font-mono); font-size: 24px; font-weight: 700; color: var(--lq-brand);"><span brix-counter="30">30</span> Dias</div>
+                <p class="paragraph-small" style="color: var(--lq-text-3); margin-top: 4px;">Se não for para você, 100% de reembolso. Sem perguntas.</p>
               </div>
             </div>
           </div>
@@ -740,9 +743,9 @@
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="section_header is-bottom-aligned">
           <div>
-            <div class="display-subtitle" style="color: #58f27f;">O Desafio Real</div>
+            <div class="display-subtitle" style="color: var(--lq-brand);">O Desafio Real</div>
             <h2 class="display-6">Se isso soa familiar, o problema não é você.</h2>
-            <p class="paragraph-small mg-top-xsmall" style="max-width: 60ch; color: #a4b3bf;">
+            <p class="paragraph-small mg-top-xsmall" style="max-width: 60ch; color: var(--lq-text-2);">
               Você entende o que lê e o que ouve. Na hora de falar, o inglês some. A culpa não é da sua memória: adultos aprendem por reflexo motor oral e não por decoreba de gramática.
             </p>
           </div>
@@ -752,15 +755,15 @@
         <div fade-in-200ms="" style="margin-top: 32px; margin-bottom: 48px; background: rgba(15, 19, 21, 0.85); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 28px; backdrop-filter: blur(12px); box-shadow: 0 16px 40px rgba(0,0,0,0.4);">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 16px;">
             <div>
-              <div style="font-family: var(--font-mono); font-size: 11px; color: #58f27f; letter-spacing: 0.08em; text-transform: uppercase;">Mapeamento Cognitivo · SLA Neurociência</div>
-              <div style="font-size: 18px; font-weight: 600; color: #ffffff; margin-top: 4px;">Por que o método tradicional trava a fala (e como o SPARK resolve)</div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Mapeamento Cognitivo · SLA Neurociência</div>
+              <div style="font-size: 18px; font-weight: 600; color: var(--lq-text-1); margin-top: 4px;">Por que o método tradicional trava a fala (e como o SPARK resolve)</div>
             </div>
             <div style="display: flex; gap: 8px;">
-              <span style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 11px; padding: 4px 10px; border-radius: 4px; background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.3); color: #f87171;">
-                <span style="width: 6px; height: 6px; border-radius: 50%; background: #ef4444;"></span> Circuito Tradicional: Gargalo
+              <span style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 11px; padding: 4px 10px; border-radius: 4px; background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.3); color: var(--lq-danger);">
+                <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--lq-danger);"></span> Circuito Tradicional: Gargalo
               </span>
-              <span style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 11px; padding: 4px 10px; border-radius: 4px; background: rgba(88, 242, 127, 0.1); border: 1px solid rgba(88, 242, 127, 0.3); color: #58f27f;">
-                <span style="width: 6px; height: 6px; border-radius: 50%; background: #58f27f;"></span> Circuito LexiQuest: Reflexo
+              <span style="display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 11px; padding: 4px 10px; border-radius: 4px; background: rgba(88, 242, 127, 0.1); border: 1px solid rgba(88, 242, 127, 0.3); color: var(--lq-brand);">
+                <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--lq-brand);"></span> Circuito LexiQuest: Reflexo
               </span>
             </div>
           </div>
@@ -769,25 +772,25 @@
             <!-- Path 1: Tradicional -->
             <div style="background: rgba(0,0,0,0.4); border: 1px solid rgba(239,68,68,0.25); border-radius: 8px; padding: 22px;">
               <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
-                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: #f87171;">01. ESTUDO PASSIVO & REGRAS</span>
+                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--lq-danger);">01. ESTUDO PASSIVO & REGRAS</span>
               </div>
               <div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px;">
-                <div style="display: flex; align-items: center; gap: 10px; color: #a4b3bf;">
+                <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-2);">
                   <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px;">1</div>
                   <span>Input passivo: Aulas teóricas e exercícios de preencher lacuna</span>
                 </div>
-                <div style="padding-left: 12px; color: #7f8a93; font-size: 11px;">↓ <em>Cria dependência crônica de tradução</em></div>
-                <div style="display: flex; align-items: center; gap: 10px; color: #a4b3bf;">
+                <div style="padding-left: 12px; color: var(--lq-text-3); font-size: 11px;">↓ <em>Cria dependência crônica de tradução</em></div>
+                <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-2);">
                   <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px;">2</div>
                   <span>Tradução mental interna: Português &rarr; Inglês palavra por palavra</span>
                 </div>
-                <div style="padding-left: 12px; color: #7f8a93; font-size: 11px;">↓ <em>Sobrecarga do córtex pré-frontal e overthinking</em></div>
-                <div style="display: flex; align-items: center; gap: 10px; color: #a4b3bf;">
+                <div style="padding-left: 12px; color: var(--lq-text-3); font-size: 11px;">↓ <em>Sobrecarga do córtex pré-frontal e overthinking</em></div>
+                <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-2);">
                   <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px;">3</div>
                   <span>Filtro afetivo elevado: Medo de errar e vergonha na frente da turma</span>
                 </div>
-                <div style="padding-left: 12px; color: #ef4444; font-size: 11px;">↓ <em>Gargalo motor paralisante</em></div>
-                <div style="background: rgba(239,68,68,0.1); border: 1px dashed rgba(239,68,68,0.4); border-radius: 6px; padding: 12px 14px; color: #fca5a5; font-weight: 500; display: flex; align-items: center; gap: 8px;">
+                <div style="padding-left: 12px; color: var(--lq-danger); font-size: 11px;">↓ <em>Gargalo motor paralisante</em></div>
+                <div style="background: rgba(239,68,68,0.1); border: 1px dashed rgba(239,68,68,0.4); border-radius: 6px; padding: 12px 14px; color: var(--lq-danger); font-weight: 500; display: flex; align-items: center; gap: 8px;">
                   <span>🚫</span> <strong>Resultado: "Tela Preta", gagueira e silêncio na hora H</strong>
                 </div>
               </div>
@@ -796,25 +799,25 @@
             <!-- Path 2: LexiQuest -->
             <div style="background: rgba(88,242,127,0.02); border: 1px solid rgba(88,242,127,0.3); border-radius: 8px; padding: 22px; box-shadow: 0 0 24px rgba(88,242,127,0.06);">
               <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
-                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: #58f27f;">02. MÉTODO SPARK · FALA ATIVA</span>
+                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--lq-brand);">02. MÉTODO SPARK · FALA ATIVA</span>
               </div>
               <div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px;">
-                <div style="display: flex; align-items: center; gap: 10px; color: #e5e9ec;">
-                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: #58f27f; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600;">1</div>
+                <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-1);">
+                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600;">1</div>
                   <span>Chunks de alta frequência: Blocos prontos internalizados por inteiro</span>
                 </div>
-                <div style="padding-left: 12px; color: #58f27f; font-size: 11px;">↓ <em>Simulação individual: você erra sem plateia, sem julgamento</em></div>
-                <div style="display: flex; align-items: center; gap: 10px; color: #e5e9ec;">
-                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: #58f27f; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600;">2</div>
+                <div style="padding-left: 12px; color: var(--lq-brand); font-size: 11px;">↓ <em>Simulação individual: você erra sem plateia, sem julgamento</em></div>
+                <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-1);">
+                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600;">2</div>
                   <span>Prática deliberada diária de 15 min com IA com áudio instantâneo</span>
                 </div>
-                <div style="padding-left: 12px; color: #58f27f; font-size: 11px;">↓ <em>Recasting gentil e repetição espaçada ativa</em></div>
-                <div style="display: flex; align-items: center; gap: 10px; color: #e5e9ec;">
-                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: #58f27f; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600;">3</div>
+                <div style="padding-left: 12px; color: var(--lq-brand); font-size: 11px;">↓ <em>Recasting gentil e repetição espaçada ativa</em></div>
+                <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-1);">
+                  <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; font-weight: 600;">3</div>
                   <span>Consolidação motora em 3 sessões ao vivo por semana com o Gabe</span>
                 </div>
-                <div style="padding-left: 12px; color: #58f27f; font-size: 11px;">↓ <em>Prática que consolida a fala gradualmente</em></div>
-                <div style="background: rgba(88,242,127,0.12); border: 1px solid rgba(88,242,127,0.4); border-radius: 6px; padding: 12px 14px; color: #58f27f; font-weight: 600; display: flex; align-items: center; gap: 8px;">
+                <div style="padding-left: 12px; color: var(--lq-brand); font-size: 11px;">↓ <em>Prática que consolida a fala gradualmente</em></div>
+                <div style="background: rgba(88,242,127,0.12); border: 1px solid rgba(88,242,127,0.4); border-radius: 6px; padding: 12px 14px; color: var(--lq-brand); font-weight: 600; display: flex; align-items: center; gap: 8px;">
                   <span>⚡</span> <strong>Resultado: Fala fluida, instintiva e sem tradução mental</strong>
                 </div>
               </div>
@@ -827,7 +830,7 @@
           <div fade-in-200ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a0f6830cb723602b7a50e94_message-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/message-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">O inglês some na hora</h3>
               <div class="modalities_card-footer"><div>Trava motora oral</div><div class="modalities_card-dot"></div><div>Tela preta ao vivo</div></div>
@@ -837,7 +840,7 @@
           <div fade-in-300ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a1465bf1b395547a1d3fd19_users-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/users-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Tradução mental constante</h3>
               <div class="modalities_card-footer"><div>Gargalo cognitivo</div><div class="modalities_card-dot"></div><div>Timing perdido</div></div>
@@ -847,7 +850,7 @@
           <div fade-in-400ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a1465bf4fab9a12334b5e6e_brackets-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/brackets-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Estudou muito, falou pouco</h3>
               <div class="modalities_card-footer"><div>Exercício de gramática</div><div class="modalities_card-dot"></div><div>Zero fala real</div></div>
@@ -857,7 +860,7 @@
           <div fade-in-500ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a14799005430ea2c13f605b_tag-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/tag-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">A esquiva silenciosa</h3>
               <div class="modalities_card-footer"><div>Medo do julgamento</div><div class="modalities_card-dot"></div><div>Ficar mudo na call</div></div>
@@ -867,7 +870,7 @@
           <div fade-in-200ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a1465be5e0e52236c22a5c3_text-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/text-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 0 · O Prólogo</h3>
               <div class="modalities_card-footer"><div>Degustação aberta</div><div class="modalities_card-dot"></div><div>15 min sem cadastro</div></div>
@@ -877,7 +880,7 @@
           <div fade-in-300ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a1465be5e0e52236c22a5bd_branch-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/branch-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 1 · Jordan</h3>
               <div class="modalities_card-footer"><div>Nível A1 &rarr; A2</div><div class="modalities_card-dot"></div><div>Boss Raid JFK</div></div>
@@ -887,7 +890,7 @@
           <div fade-in-400ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a14798f498c36fe9f60f6db_terminal-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/code-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 2 · Miles</h3>
               <div class="modalities_card-footer"><div>Nível A2 &rarr; B1</div><div class="modalities_card-dot"></div><div>Boss Raid Check-in</div></div>
@@ -897,7 +900,7 @@
           <div fade-in-500ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a14798f0962354c4146e5ca_search-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/search-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 3 · Zack</h3>
               <div class="modalities_card-footer"><div>Nível B1 &rarr; B2</div><div class="modalities_card-dot"></div><div>Boss Raid Pub Talk</div></div>
@@ -907,7 +910,7 @@
           <div fade-in-200ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a14798fb12f458e390cbf17_settings-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/branch-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Portal 4 · Alexandra</h3>
               <div class="modalities_card-footer"><div>Nível B2 &rarr; C1</div><div class="modalities_card-dot"></div><div>Boss Raid Pitch</div></div>
@@ -917,7 +920,7 @@
           <div fade-in-300ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a14798fcf9d3e8e19c0b115_bell-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/message-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">AIDA Companion</h3>
               <div class="modalities_card-footer"><div>Prática diária de voz</div><div class="modalities_card-dot"></div><div>Zero julgamento</div></div>
@@ -927,7 +930,7 @@
           <div fade-in-400ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a1479901416bfb42ef0ce2a_layers-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/brackets-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">3x / semana com Gabe</h3>
               <div class="modalities_card-footer"><div>Sessões ao vivo</div><div class="modalities_card-dot"></div><div>Feedback cirúrgico</div></div>
@@ -937,7 +940,7 @@
           <div fade-in-500ms="" class="modalities_card-block is-small">
             <div class="modalities_card-line-horizontal"></div>
             <div class="modalities_card-line-vertical"></div>
-            <img src="/synthetic/files/6a147990d0b04bc5f2ba7c65_user-icon-syntethic-webflow-template.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
+            <img src="/synthetic/files/users-icon.svg" loading="lazy" width="16" height="16" alt="Icon" class="modalities_card-icon">
             <div>
               <h3 class="display-1">Arena Moodle LMS</h3>
               <div class="modalities_card-footer"><div>Trilha gamificada</div><div class="modalities_card-dot"></div><div>Boss Raids</div></div>
@@ -952,46 +955,46 @@
       <div class="w-layout-blockcontainer container w-container">
         <div class="w-layout-grid grid-2 spacing-2xlarge" style="align-items: center;">
           <div fade-in-200ms="" id="w-node-_260e5434-8714-d8f3-af88-7e5c1d92a4b9-1a7749de">
-            <div class="display-subtitle" style="color: #58f27f;">Fundamentação & Método</div>
+            <div class="display-subtitle" style="color: var(--lq-brand);">Fundamentação & Método</div>
             <h2 class="display-6">Três decisões do Método SPARK para você falar sem travar</h2>
-            <p class="paragraph-small mg-top-xsmall" style="color: #a4b3bf; line-height: 1.6;">
+            <p class="paragraph-small mg-top-xsmall" style="color: var(--lq-text-2); line-height: 1.6;">
               O Método SPARK parte de uma ideia simples: <strong>adultos aprendem uma língua falando</strong>, em situações reais, retomando o que viram em intervalos crescentes e com pouco medo de errar.
             </p>
             
             <div style="margin-top: 24px; display: flex; flex-direction: column; gap: 18px;">
               <div style="display: flex; gap: 14px; align-items: flex-start;">
-                <div style="color: #58f27f; font-family: var(--font-mono); font-weight: 700; font-size: 14px; padding-top: 2px;">01</div>
+                <div style="color: var(--lq-brand); font-family: var(--font-mono); font-weight: 700; font-size: 14px; padding-top: 2px;">01</div>
                 <div>
-                  <strong style="color: #ffffff; font-size: 16px;">Você fala primeiro. A regra vem depois.</strong>
-                  <p style="font-size: 14px; color: #a4b3bf; margin-top: 4px;">Criança aprende a falar antes de aprender análise sintática. No SPARK você ganha musculatura oral antes de dissecar gramática.</p>
+                  <strong style="color: var(--lq-text-1); font-size: 16px;">Você fala primeiro. A regra vem depois.</strong>
+                  <p style="font-size: 14px; color: var(--lq-text-2); margin-top: 4px;">Criança aprende a falar antes de aprender análise sintática. No SPARK você ganha musculatura oral antes de dissecar gramática.</p>
                 </div>
               </div>
 
               <div style="display: flex; gap: 14px; align-items: flex-start;">
-                <div style="color: #58f27f; font-family: var(--font-mono); font-weight: 700; font-size: 14px; padding-top: 2px;">02</div>
+                <div style="color: var(--lq-brand); font-family: var(--font-mono); font-weight: 700; font-size: 14px; padding-top: 2px;">02</div>
                 <div>
-                  <strong style="color: #ffffff; font-size: 16px;">Blocos inteiros (chunks), nunca palavras soltas.</strong>
-                  <p style="font-size: 14px; color: #a4b3bf; margin-top: 4px;">Você não traduz <em>"How's it going?"</em> palavra por palavra. Você internaliza a expressão inteira como um reflexo único.</p>
+                  <strong style="color: var(--lq-text-1); font-size: 16px;">Blocos inteiros (chunks), nunca palavras soltas.</strong>
+                  <p style="font-size: 14px; color: var(--lq-text-2); margin-top: 4px;">Você não traduz <em>"How's it going?"</em> palavra por palavra. Você internaliza a expressão inteira como um reflexo único.</p>
                 </div>
               </div>
 
               <div style="display: flex; gap: 14px; align-items: flex-start;">
-                <div style="color: #58f27f; font-family: var(--font-mono); font-weight: 700; font-size: 14px; padding-top: 2px;">03</div>
+                <div style="color: var(--lq-brand); font-family: var(--font-mono); font-weight: 700; font-size: 14px; padding-top: 2px;">03</div>
                 <div>
-                  <strong style="color: #ffffff; font-size: 16px;">Quando você erra, a conversa continua.</strong>
-                  <p style="font-size: 14px; color: #a4b3bf; margin-top: 4px;">Interrupções punitivas criam ansiedade e travamento. Usamos recasting: a AIDA e o Gabe respondem modelando a frase correta naturalmente.</p>
+                  <strong style="color: var(--lq-text-1); font-size: 16px;">Quando você erra, a conversa continua.</strong>
+                  <p style="font-size: 14px; color: var(--lq-text-2); margin-top: 4px;">Interrupções punitivas criam ansiedade e travamento. Usamos recasting: a AIDA e o Gabe respondem modelando a frase correta naturalmente.</p>
                 </div>
               </div>
             </div>
 
-            <p class="paragraph-small mg-top-default mg-bottom-default" style="font-size: 13px; color: #7f8a93; border-left: 2px solid #58f27f; padding-left: 12px;">
+            <p class="paragraph-small mg-top-default mg-bottom-default" style="font-size: 13px; color: var(--lq-text-3); border-left: 2px solid var(--lq-brand); padding-left: 12px;">
               Fundamentação baseada em Stephen Krashen (Input Compreensível), Merrill Swain (Hipótese do Output), Michael Long (Feedback Implícito), Lev Vygotsky (ZPD) e Jim Cummins (BICS vs CALP).
             </p>
 
             <div class="button-row" style="display: flex; gap: 16px; flex-wrap: wrap;">
               <a href="#portal0" class="button is-primary w-inline-block" style="text-decoration: none;">
                 <div class="button_text">Experimentar no Portal 0</div>
-                <div class="button_circle" style="background-color: #58f27f;"></div>
+                <div class="button_circle" style="background-color: var(--lq-brand);"></div>
               </a>
               <a href="#pesquisa" class="button is-secondary w-inline-block" style="text-decoration: none;">
                 <div class="button_text">Ver Artigos Científicos &rarr;</div>
@@ -1004,10 +1007,10 @@
           <div fade-in-300ms="" style="background: rgba(15, 19, 21, 0.9); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 28px; box-shadow: 0 20px 50px rgba(0,0,0,0.5); position: relative;">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 12px;">
               <div style="display: flex; align-items: center; gap: 8px;">
-                <div style="width: 8px; height: 8px; border-radius: 50%; background: #58f27f; box-shadow: 0 0 8px #58f27f;"></div>
-                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: #ffffff;">SPARK // KINETIC FEEDBACK LOOP</span>
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--lq-brand); box-shadow: 0 0 8px var(--lq-brand);"></div>
+                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--lq-text-1);">SPARK // KINETIC FEEDBACK LOOP</span>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 11px; color: #58f27f;">LOOP ATIVO</span>
+              <span style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand);">LOOP ATIVO</span>
             </div>
 
             <!-- SVG Pentagram Loop Diagram -->
@@ -1055,25 +1058,25 @@
 
             <!-- 5 Steps Breakdown Cards -->
             <div style="display: grid; grid-template-columns: 1fr; gap: 8px;">
-              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(88,242,127,0.05); border-left: 3px solid #58f27f; font-size: 12px; color: #e5e9ec; display: flex; justify-content: space-between;">
+              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(88,242,127,0.05); border-left: 3px solid var(--lq-brand); font-size: 12px; color: var(--lq-text-1); display: flex; justify-content: space-between;">
                 <span><strong>S</strong> · Simulação Imersiva</span>
-                <span style="font-family: var(--font-mono); color: #58f27f;">Cenários Reais</span>
+                <span style="font-family: var(--font-mono); color: var(--lq-brand);">Cenários Reais</span>
               </div>
-              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(56,189,248,0.05); border-left: 3px solid #38bdf8; font-size: 12px; color: #e5e9ec; display: flex; justify-content: space-between;">
+              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(56,189,248,0.05); border-left: 3px solid var(--lq-portal-1); font-size: 12px; color: var(--lq-text-1); display: flex; justify-content: space-between;">
                 <span><strong>P</strong> · Prática Deliberada</span>
-                <span style="font-family: var(--font-mono); color: #38bdf8;">15 min/dia Speaking</span>
+                <span style="font-family: var(--font-mono); color: var(--lq-portal-1);">15 min/dia Speaking</span>
               </div>
-              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(129,140,248,0.05); border-left: 3px solid #818cf8; font-size: 12px; color: #e5e9ec; display: flex; justify-content: space-between;">
+              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(129,140,248,0.05); border-left: 3px solid var(--lq-portal-2); font-size: 12px; color: var(--lq-text-1); display: flex; justify-content: space-between;">
                 <span><strong>A</strong> · Avaliação Imediata</span>
-                <span style="font-family: var(--font-mono); color: #818cf8;">Recasting Instantâneo</span>
+                <span style="font-family: var(--font-mono); color: var(--lq-portal-2);">Recasting Instantâneo</span>
               </div>
-              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(192,132,252,0.05); border-left: 3px solid #c084fc; font-size: 12px; color: #e5e9ec; display: flex; justify-content: space-between;">
+              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(192,132,252,0.05); border-left: 3px solid var(--lq-portal-3); font-size: 12px; color: var(--lq-text-1); display: flex; justify-content: space-between;">
                 <span><strong>R</strong> · Repetição Espaçada SRS</span>
-                <span style="font-family: var(--font-mono); color: #c084fc;">Retenção de Longo Prazo</span>
+                <span style="font-family: var(--font-mono); color: var(--lq-portal-3);">Retenção de Longo Prazo</span>
               </div>
-              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(244,114,182,0.05); border-left: 3px solid #f472b6; font-size: 12px; color: #e5e9ec; display: flex; justify-content: space-between;">
+              <div style="padding: 8px 12px; border-radius: 6px; background: rgba(244,114,182,0.05); border-left: 3px solid var(--lq-portal-4); font-size: 12px; color: var(--lq-text-1); display: flex; justify-content: space-between;">
                 <span><strong>K</strong> · Kinetismo Motor</span>
-                <span style="font-family: var(--font-mono); color: #f472b6;">Fala sem Tradução Mental</span>
+                <span style="font-family: var(--font-mono); color: var(--lq-portal-4);">Fala sem Tradução Mental</span>
               </div>
             </div>
           </div>
@@ -1087,33 +1090,33 @@
         <div class="w-layout-grid grid-2 spacing-2xlarge" style="align-items: center;">
           <div fade-in-200ms="">
             <div style="border-radius: 8px; overflow: hidden; margin-bottom: 20px; border: 1px solid rgba(88,242,127,0.3); max-height: 180px;"><img src="/synthetic/images/portal_opening.jpg" alt="Portal 0 - A Entrada dos Portais" style="width: 100%; height: 180px; object-fit: cover; display: block;"></div>
-            <div class="display-subtitle" style="color: #58f27f;">Portal 0 · O Prólogo</div>
+            <div class="display-subtitle" style="color: var(--lq-brand);">Portal 0 · O Prólogo</div>
             <h2 class="display-6" style="margin-top: 8px; margin-bottom: 16px;">Experimente o método em 15 minutos, sem cadastro</h2>
-            <p class="paragraph-small" style="color: #a4b3bf; line-height: 1.6; margin-bottom: 24px;">
+            <p class="paragraph-small" style="color: var(--lq-text-2); line-height: 1.6; margin-bottom: 24px;">
               O <strong>Portal 0, O Prólogo</strong>, é a porta de entrada da LexiQuest. Abre direto no nosso ambiente de estudo, sem login e sem cartão de crédito. Não é um nível: é um primeiro contato prático com o método, aberto a todos.
             </p>
 
             <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px; margin-bottom: 24px;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 12px;">CINCO MISSÕES CURTAS DISPONÍVEIS AGORA:</div>
-              <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: #e5e9ec;">
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 12px;">CINCO MISSÕES CURTAS DISPONÍVEIS AGORA:</div>
+              <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: var(--lq-text-1);">
                 <li style="display: flex; gap: 8px;">
-                  <span style="color: #58f27f; font-family: var(--font-mono);">0.1</span>
+                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.1</span>
                   <span><strong>O chamado:</strong> Por que quem entende inglês trava na hora de falar.</span>
                 </li>
                 <li style="display: flex; gap: 8px;">
-                  <span style="color: #58f27f; font-family: var(--font-mono);">0.2</span>
+                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.2</span>
                   <span><strong>Três blocos para usar hoje:</strong> <em>"Can I get a… please?"</em> · <em>"Do you take card?"</em> · <em>"Let me double-check."</em></span>
                 </li>
                 <li style="display: flex; gap: 8px;">
-                  <span style="color: #58f27f; font-family: var(--font-mono);">0.3</span>
+                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.3</span>
                   <span><strong>Um jogo curto:</strong> Toque no balão que soa como robô e veja a versão natural.</span>
                 </li>
                 <li style="display: flex; gap: 8px;">
-                  <span style="color: #58f27f; font-family: var(--font-mono);">0.4</span>
+                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.4</span>
                   <span><strong>Desafio dos 30 segundos:</strong> Grave uma frase no próprio navegador. Enviar ao Gabe é opcional.</span>
                 </li>
                 <li style="display: flex; gap: 8px;">
-                  <span style="color: #58f27f; font-family: var(--font-mono);">0.5</span>
+                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.5</span>
                   <span><strong>Os quatro Guardiões:</strong> Jordan, Miles, Zack e Alexandra, personas da AIDA.</span>
                 </li>
               </ul>
@@ -1122,35 +1125,35 @@
             <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
               <a href="https://lexi-moodle-docker-production.up.railway.app/course/view.php?id=7" target="_blank" rel="noopener noreferrer" class="button is-primary" style="text-decoration: none; padding: 16px 28px;">
                 <div class="button_text">Entrar no Portal 0 (Abre em outra aba) &rarr;</div>
-                <div class="button_circle" style="background-color: #58f27f;"></div>
+                <div class="button_circle" style="background-color: var(--lq-brand);"></div>
               </a>
-              <div style="font-family: var(--font-mono); font-size: 12px; color: #7f8a93; line-height: 1.4;">
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); line-height: 1.4;">
                 Sem cadastro e sem cartão. Para maiores de 18 anos. Quando terminar, volte aqui e faça o quiz de nível. O Portal 0 não define o seu Portal.
               </div>
             </div>
           </div>
 
           <!-- VISUAL SPEC COMPONENT 3: LIVE AUDIO SIMULATION & VOICE WAVEFORM WIDGET -->
-          <div fade-in-300ms="" style="background: #0f1315; border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 24px; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
+          <div fade-in-300ms="" style="background: var(--lq-surface-1); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 24px; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
             <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 14px; margin-bottom: 18px;">
               <div style="display: flex; align-items: center; gap: 8px;">
-                <div style="width: 8px; height: 8px; border-radius: 50%; background: #58f27f; box-shadow: 0 0 8px #58f27f; animation: pulse-dot 1.5s infinite;"></div>
-                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: #ffffff;">LEXIQUEST // LIVE AUDIO SIMULATOR</span>
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--lq-brand); box-shadow: 0 0 8px var(--lq-brand); animation: pulse-dot 1.5s infinite;"></div>
+                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--lq-text-1);">LEXIQUEST // LIVE AUDIO SIMULATOR</span>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 11px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: #58f27f; border: 1px solid rgba(88,242,127,0.3);">PORTAL 0 · PROLOGUE</span>
+              <span style="font-family: var(--font-mono); font-size: 11px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: var(--lq-brand); border: 1px solid rgba(88,242,127,0.3);">PORTAL 0 · PROLOGUE</span>
             </div>
 
             <!-- Scenario Box -->
             <div style="border: 1px solid rgba(88,242,127,0.25); border-radius: 8px; background: rgba(88,242,127,0.02); padding: 18px; margin-bottom: 16px;">
               <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
-                <span style="font-family: var(--font-mono); font-size: 11px; color: #58f27f;">MISSÃO 0.4 · DESAFIO DE FALA REAL</span>
-                <span style="font-family: var(--font-mono); font-size: 11px; color: #7f8a93;">Aeroporto de Heathrow</span>
+                <span style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand);">MISSÃO 0.4 · DESAFIO DE FALA REAL</span>
+                <span style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-text-3);">Aeroporto de Heathrow</span>
               </div>
 
               <!-- AI Voice Bubble with Live Waveform -->
               <div style="background: rgba(0,0,0,0.4); border-radius: 8px; padding: 14px; margin-bottom: 14px;">
                 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
-                  <span style="font-family: var(--font-mono); font-size: 11px; color: #38bdf8; font-weight: 600;">🎙️ Jordan (Oficial de Imigração):</span>
+                  <span style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-portal-1); font-weight: 600;">🎙️ Jordan (Oficial de Imigração):</span>
                   <!-- Animated Voice Waveform (14 bars) -->
                   <div style="display: flex; align-items: center; gap: 3px; height: 24px;">
                     <div class="wave-bar" style="animation-delay: 0.1s;"></div>
@@ -1167,17 +1170,17 @@
                     <div class="wave-bar" style="animation-delay: 0.2s;"></div>
                   </div>
                 </div>
-                <div style="font-size: 14px; color: #ffffff; font-style: italic;">
+                <div style="font-size: 14px; color: var(--lq-text-1); font-style: italic;">
                   "Good afternoon. What is the primary purpose of your visit to the UK?"
                 </div>
               </div>
 
               <!-- User Response Simulation -->
               <div style="background: rgba(88,242,127,0.06); border: 1px solid rgba(88,242,127,0.2); border-radius: 8px; padding: 14px;">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: #58f27f; margin-bottom: 6px; font-weight: 600;">
+                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 6px; font-weight: 600;">
                   🟢 Sua Resposta (Speaking Ativo):
                 </div>
-                <div style="font-size: 14px; color: #e5e9ec; font-weight: 500;">
+                <div style="font-size: 14px; color: var(--lq-text-1); font-weight: 500;">
                   "I'm here for a four-day technology conference in central London."
                 </div>
               </div>
@@ -1187,7 +1190,7 @@
             <div style="margin-bottom: 16px;">
               <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 6px; padding: 10px; display: flex; align-items: center; gap: 10px;">
                 <span style="font-size: 18px;">🎙️</span>
-                <div style="font-size: 13px; color: #a4b3bf; font-family: var(--font-sans);">Ilustração de uma prática de fala por voz — experimente no Portal 0 para sentir na prática.</div>
+                <div style="font-size: 13px; color: var(--lq-text-2); font-family: var(--font-sans);">Ilustração de uma prática de fala por voz — experimente no Portal 0 para sentir na prática.</div>
               </div>
             </div>
 
@@ -1195,11 +1198,11 @@
               <div style="display: flex; align-items: center; gap: 10px;">
                 <span style="font-size: 20px;">🏆</span>
                 <div>
-                  <div style="font-size: 13px; color: #ffffff; font-weight: 600;">Missão Concluída · Boss Raid Desbloqueada</div>
-                  <div style="font-size: 11px; color: #7f8a93; font-family: var(--font-mono);">Sem login necessário no Moodle</div>
+                  <div style="font-size: 13px; color: var(--lq-text-1); font-weight: 600;">Missão Concluída · Boss Raid Desbloqueada</div>
+                  <div style="font-size: 11px; color: var(--lq-text-3); font-family: var(--font-mono);">Sem login necessário no Moodle</div>
                 </div>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; font-weight: 700;">+25 XP</span>
+              <span style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); font-weight: 700;">+25 XP</span>
             </div>
           </div>
         </div>
@@ -1210,9 +1213,9 @@
     <section id="portais" class="section">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="inner-container_center max-w-55ch">
-          <div class="display-subtitle" style="color: #58f27f;">Trilha de Progressão</div>
+          <div class="display-subtitle" style="color: var(--lq-brand);">Trilha de Progressão</div>
           <h2 class="display-6 mg-bottom-large">Quatro Portais, do A2 ao B2: você começa onde está</h2>
-          <p class="paragraph-small" style="color: #a4b3bf; margin-top: -16px; margin-bottom: 32px;">
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 32px;">
             Cada Portal é uma etapa da trilha, com um Guardião especialista, missões práticas e uma Boss Raid final para validar o seu avanço. Você não começa do zero nem repete o que já domina.
           </p>
         </div>
@@ -1224,27 +1227,27 @@
           <div fade-in-200ms="">
             <div class="portal-rail-node"></div>
             <div data-wf--how-it-works-item--variant="variant" class="how_it_works_item w-variant-8fe28ea2-a73c-875c-7028-d1000ea9f4bf" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; padding: 24px; position: relative; overflow: hidden;">
-              <div style="font-family: var(--font-mono); font-size: 11px; color: #58f27f; margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 1 · NÍVEL A1 &rarr; A2</div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 1 · NÍVEL A1 &rarr; A2</div>
               <div style="border-radius: 6px; overflow: hidden; margin-bottom: 14px; border: 1px solid rgba(255,255,255,0.08);"><img src="/synthetic/images/bossraid_portal1.jpg" alt="Boss Raid Portal 1 - Aeroporto JFK" style="width: 100%; height: 130px; object-fit: cover; display: block;"></div>
-              <h3 class="how_it_works_item-heading" style="font-size: 20px; color: #ffffff;">O Descongelamento</h3>
-              <p class="how_it_works_item-summary" style="font-size: 13px; color: #a4b3bf; line-height: 1.5; margin-top: 8px;">
+              <h3 class="how_it_works_item-heading" style="font-size: 20px; color: var(--lq-text-1);">O Descongelamento</h3>
+              <p class="how_it_works_item-summary" style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5; margin-top: 8px;">
                 <strong>Guardião: Jordan.</strong> Destravar a boca e quebrar o pânico inicial. Automatizar chunks básicos do dia a dia sem gaguejar.
               </p>
               
               <!-- Telemetry Metrics Bar -->
               <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 11px; display: flex; flex-direction: column; gap: 4px;">
-                <div style="display: flex; justify-content: space-between; color: #7f8a93;">
+                <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Nível:</span>
-                  <span style="color: #58f27f;">A1 · Iniciante</span>
+                  <span style="color: var(--lq-brand);">A1 · Iniciante</span>
                 </div>
-                <div style="display: flex; justify-content: space-between; color: #7f8a93;">
+                <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Foco:</span>
-                  <span style="color: #58f27f;">Desbloqueio Oral</span>
+                  <span style="color: var(--lq-brand);">Desbloqueio Oral</span>
                 </div>
               </div>
 
-              <div style="margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); font-family: var(--font-mono); font-size: 12px; color: #e5e9ec;">
-                <span style="color: #ffc400; font-weight: 600;">Boss Raid:</span> Passar pela Imigração no JFK sem congelar.
+              <div style="margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-1);">
+                <span style="color: var(--lq-xp); font-weight: 600;">Boss Raid:</span> Passar pela Imigração no JFK sem congelar.
               </div>
             </div>
           </div>
@@ -1253,27 +1256,27 @@
           <div fade-in-300ms="">
             <div class="portal-rail-node"></div>
             <div data-wf--how-it-works-item--variant="variant" class="how_it_works_item w-variant-8fe28ea2-a73c-875c-7028-d1000ea9f4bf" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; padding: 24px; position: relative; overflow: hidden;">
-              <div style="font-family: var(--font-mono); font-size: 11px; color: #38bdf8; margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 2 · NÍVEL A2 &rarr; B1</div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-portal-1); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 2 · NÍVEL A2 &rarr; B1</div>
               <div style="border-radius: 6px; overflow: hidden; margin-bottom: 14px; border: 1px solid rgba(255,255,255,0.08);"><img src="/synthetic/images/cap1_cafeteria.jpg" alt="Boss Raid Portal 2 - Cafeteria & Viagens" style="width: 100%; height: 130px; object-fit: cover; display: block;"></div>
-              <h3 class="how_it_works_item-heading" style="font-size: 20px; color: #ffffff;">A Travessia</h3>
-              <p class="how_it_works_item-summary" style="font-size: 13px; color: #a4b3bf; line-height: 1.5; margin-top: 8px;">
+              <h3 class="how_it_works_item-heading" style="font-size: 20px; color: var(--lq-text-1);">A Travessia</h3>
+              <p class="how_it_works_item-summary" style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5; margin-top: 8px;">
                 <strong>Guardião: Miles.</strong> Sustentar pequenas conversas, fazer perguntas e resolver imprevistos práticos em viagens e no trabalho.
               </p>
 
               <!-- Telemetry Metrics Bar -->
               <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 11px; display: flex; flex-direction: column; gap: 4px;">
-                <div style="display: flex; justify-content: space-between; color: #7f8a93;">
+                <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Nível:</span>
-                  <span style="color: #38bdf8;">A2 · Básico</span>
+                  <span style="color: var(--lq-portal-1);">A2 · Básico</span>
                 </div>
-                <div style="display: flex; justify-content: space-between; color: #7f8a93;">
+                <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Foco:</span>
-                  <span style="color: #38bdf8;">Conversação Cotidiana</span>
+                  <span style="color: var(--lq-portal-1);">Conversação Cotidiana</span>
                 </div>
               </div>
 
-              <div style="margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); font-family: var(--font-mono); font-size: 12px; color: #e5e9ec;">
-                <span style="color: #ffc400; font-weight: 600;">Boss Raid:</span> Resolver problema no Check-in de Hotel.
+              <div style="margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-1);">
+                <span style="color: var(--lq-xp); font-weight: 600;">Boss Raid:</span> Resolver problema no Check-in de Hotel.
               </div>
             </div>
           </div>
@@ -1282,27 +1285,27 @@
           <div fade-in-400ms="">
             <div class="portal-rail-node"></div>
             <div data-wf--how-it-works-item--variant="variant" class="how_it_works_item w-variant-8fe28ea2-a73c-875c-7028-d1000ea9f4bf" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; padding: 24px; position: relative; overflow: hidden;">
-              <div style="font-family: var(--font-mono); font-size: 11px; color: #818cf8; margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 3 · NÍVEL B1 &rarr; B2</div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-portal-2); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 3 · NÍVEL B1 &rarr; B2</div>
               <div style="border-radius: 6px; overflow: hidden; margin-bottom: 14px; border: 1px solid rgba(255,255,255,0.08);"><img src="/synthetic/images/bossraid_portal3.jpg" alt="Boss Raid Portal 3 - Pub no Brooklyn" style="width: 100%; height: 130px; object-fit: cover; display: block;"></div>
-              <h3 class="how_it_works_item-heading" style="font-size: 20px; color: #ffffff;">O Território</h3>
-              <p class="how_it_works_item-summary" style="font-size: 13px; color: #a4b3bf; line-height: 1.5; margin-top: 8px;">
+              <h3 class="how_it_works_item-heading" style="font-size: 20px; color: var(--lq-text-1);">O Território</h3>
+              <p class="how_it_works_item-summary" style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5; margin-top: 8px;">
                 <strong>Guardião: Zack.</strong> Argumentar, expressar opinião com nuance, contar histórias e sustentar discussões profissionais sem roteiro prévio.
               </p>
 
               <!-- Telemetry Metrics Bar -->
               <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 11px; display: flex; flex-direction: column; gap: 4px;">
-                <div style="display: flex; justify-content: space-between; color: #7f8a93;">
+                <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Nível:</span>
-                  <span style="color: #818cf8;">B1 · Intermediário</span>
+                  <span style="color: var(--lq-portal-2);">B1 · Intermediário</span>
                 </div>
-                <div style="display: flex; justify-content: space-between; color: #7f8a93;">
+                <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Foco:</span>
-                  <span style="color: #818cf8;">Argumentação Espontânea</span>
+                  <span style="color: var(--lq-portal-2);">Argumentação Espontânea</span>
                 </div>
               </div>
 
-              <div style="margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); font-family: var(--font-mono); font-size: 12px; color: #e5e9ec;">
-                <span style="color: #ffc400; font-weight: 600;">Boss Raid:</span> Bate-papo informal em um Pub no Brooklyn.
+              <div style="margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-1);">
+                <span style="color: var(--lq-xp); font-weight: 600;">Boss Raid:</span> Bate-papo informal em um Pub no Brooklyn.
               </div>
             </div>
           </div>
@@ -1311,27 +1314,27 @@
           <div fade-in-500ms="">
             <div class="portal-rail-node"></div>
             <div data-wf--how-it-works-item--variant="variant" class="how_it_works_item w-variant-8fe28ea2-a73c-875c-7028-d1000ea9f4bf" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; padding: 24px; position: relative; overflow: hidden;">
-              <div style="font-family: var(--font-mono); font-size: 11px; color: #c084fc; margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 4 · NÍVEL B2 &rarr; C1</div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-portal-3); margin-bottom: 6px; letter-spacing: 0.05em;">PORTAL 4 · NÍVEL B2 &rarr; C1</div>
               <div style="border-radius: 6px; overflow: hidden; margin-bottom: 14px; border: 1px solid rgba(255,255,255,0.08);"><img src="/synthetic/images/bossraid_portal4.jpg" alt="Boss Raid Portal 4 - Pitch Executivo" style="width: 100%; height: 130px; object-fit: cover; display: block;"></div>
-              <h3 class="how_it_works_item-heading" style="font-size: 20px; color: #ffffff;">O Domínio</h3>
-              <p class="how_it_works_item-summary" style="font-size: 13px; color: #a4b3bf; line-height: 1.5; margin-top: 8px;">
+              <h3 class="how_it_works_item-heading" style="font-size: 20px; color: var(--lq-text-1);">O Domínio</h3>
+              <p class="how_it_works_item-summary" style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5; margin-top: 8px;">
                 <strong>Guardiã: Alexandra.</strong> Refinamento executivo, sutileza em reuniões de liderança, humor, precisão e velocidade de resposta sem sotaque paralisante.
               </p>
 
               <!-- Telemetry Metrics Bar -->
               <div style="margin-top: 14px; background: rgba(0,0,0,0.3); border-radius: 6px; padding: 10px; font-family: var(--font-mono); font-size: 11px; display: flex; flex-direction: column; gap: 4px;">
-                <div style="display: flex; justify-content: space-between; color: #7f8a93;">
+                <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Nível:</span>
-                  <span style="color: #c084fc;">B2 · Avançado</span>
+                  <span style="color: var(--lq-portal-3);">B2 · Avançado</span>
                 </div>
-                <div style="display: flex; justify-content: space-between; color: #7f8a93;">
+                <div style="display: flex; justify-content: space-between; color: var(--lq-text-3);">
                   <span>Foco:</span>
-                  <span style="color: #c084fc;">Precisão Executiva</span>
+                  <span style="color: var(--lq-portal-3);">Precisão Executiva</span>
                 </div>
               </div>
 
-              <div style="margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); font-family: var(--font-mono); font-size: 12px; color: #e5e9ec;">
-                <span style="color: #ffc400; font-weight: 600;">Boss Raid:</span> Pitch Executivo e negociação de proposta.
+              <div style="margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-1);">
+                <span style="color: var(--lq-xp); font-weight: 600;">Boss Raid:</span> Pitch Executivo e negociação de proposta.
               </div>
             </div>
           </div>
@@ -1343,34 +1346,34 @@
     <section id="sistema" class="section is-bg-secondary">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="inner-container_center max-w-55ch">
-          <div class="display-subtitle" style="color: #58f27f;">O Ecossistema Completo</div>
+          <div class="display-subtitle" style="color: var(--lq-brand);">O Ecossistema Completo</div>
           <h2 class="display-6 mg-bottom-large">As 3 peças que garantem que você não vai desistir</h2>
-          <p class="paragraph-small" style="color: #a4b3bf; margin-top: -16px; margin-bottom: 32px;">
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 32px;">
             A maioria dos alunos para no meio do caminho porque estuda sozinho com um app impessoal ou faz aulas tradicionais sem prática diária. Na LexiQuest você tem o tripé perfeito.
           </p>
         </div>
 
         <div class="w-layout-grid grid-3 spacing-large">
           <div fade-in-200ms="" class="plans_card is-popular" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 32px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 8px;">PEÇA 1 · DIÁRIA</div>
-            <h3 style="font-size: 22px; color: #ffffff; margin-bottom: 12px;">AIDA Companion</h3>
-            <p style="font-size: 14px; color: #a4b3bf; line-height: 1.6;">
+            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">PEÇA 1 · DIÁRIA</div>
+            <h3 style="font-size: 22px; color: var(--lq-text-1); margin-bottom: 12px;">AIDA Companion</h3>
+            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.6;">
               IA conversacional por voz. Você treina falar 15 minutos por dia direto no celular ou computador. Ela não julga, tem paciência infinita e aplica recasting inteligente.
             </p>
           </div>
 
-          <div fade-in-300ms="" class="plans_card is-popular" style="border: 1px solid #58f27f; border-radius: 8px; background: var(--_globals---colors--color-500); padding: 32px; box-shadow: 0 0 30px rgba(88,242,127,0.15);">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 8px;">PEÇA 2 · SEMANAL</div>
-            <h3 style="font-size: 22px; color: #ffffff; margin-bottom: 12px;">3x / Semana com Gabe</h3>
-            <p style="font-size: 14px; color: #a4b3bf; line-height: 1.6;">
+          <div fade-in-300ms="" class="plans_card is-popular" style="border: 1px solid var(--lq-brand); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 32px; box-shadow: 0 0 30px rgba(88,242,127,0.15);">
+            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">PEÇA 2 · SEMANAL</div>
+            <h3 style="font-size: 22px; color: var(--lq-text-1); margin-bottom: 12px;">3x / Semana com Gabe</h3>
+            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.6;">
               Encontros ao vivo pelo Google Meet em grupos pequenos. Você coloca em prática com humanos o que treinou com a IA. O Gabe ajusta sua pronúncia, quebra vícios e destrói o medo.
             </p>
           </div>
 
           <div fade-in-400ms="" class="plans_card is-popular" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 32px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 8px;">PEÇA 3 · CONTÍNUA</div>
-            <h3 style="font-size: 22px; color: #ffffff; margin-bottom: 12px;">Arena Moodle LMS</h3>
-            <p style="font-size: 14px; color: #a4b3bf; line-height: 1.6;">
+            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">PEÇA 3 · CONTÍNUA</div>
+            <h3 style="font-size: 22px; color: var(--lq-text-1); margin-bottom: 12px;">Arena Moodle LMS</h3>
+            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.6;">
               Trilha gamificada estruturada em 4 Portais. Áudios gravados, transcrições, decks Anki com repetição espaçada (SRS), métricas de progresso e as temidas Boss Raids de cada nível.
             </p>
           </div>
@@ -1383,23 +1386,23 @@
       <div class="w-layout-blockcontainer container w-container">
         <div class="w-layout-grid grid-2 spacing-2xlarge" style="align-items: center;">
           <div fade-in-200ms="">
-            <div class="display-subtitle" style="color: #58f27f;">Tecnologia com Alma Humana</div>
+            <div class="display-subtitle" style="color: var(--lq-brand);">Tecnologia com Alma Humana</div>
             <h2 class="display-6">Conheça a AIDA: sua parceira de fala que nunca dorme</h2>
-            <p class="paragraph-small mg-top-xsmall" style="color: #a4b3bf; line-height: 1.6;">
+            <p class="paragraph-small mg-top-xsmall" style="color: var(--lq-text-2); line-height: 1.6;">
               AIDA (Artificial Intelligence Dialogue Assistant) é o motor de voz da LexiQuest. Com latência quase humana e modulação de voz emocional, ela assume as quatro personas dos Guardiões da trilha.
             </p>
             <div style="margin-top: 24px; display: flex; flex-direction: column; gap: 14px;">
               <div style="display: flex; gap: 12px; align-items: center;">
-                <div style="width: 8px; height: 8px; border-radius: 50%; background: #58f27f;"></div>
-                <div style="color: #ffffff; font-size: 15px;">Zero vergonha: fale quantas vezes precisar sem medo do ridículo</div>
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--lq-brand);"></div>
+                <div style="color: var(--lq-text-1); font-size: 15px;">Zero vergonha: fale quantas vezes precisar sem medo do ridículo</div>
               </div>
               <div style="display: flex; gap: 12px; align-items: center;">
-                <div style="width: 8px; height: 8px; border-radius: 50%; background: #58f27f;"></div>
-                <div style="color: #ffffff; font-size: 15px;">Recasting invisível: ela repete o correto sem interromper o fluxo do seu raciocínio</div>
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--lq-brand);"></div>
+                <div style="color: var(--lq-text-1); font-size: 15px;">Recasting invisível: ela repete o correto sem interromper o fluxo do seu raciocínio</div>
               </div>
               <div style="display: flex; gap: 12px; align-items: center;">
-                <div style="width: 8px; height: 8px; border-radius: 50%; background: #58f27f;"></div>
-                <div style="color: #ffffff; font-size: 15px;">Diferentes personas de conversa para simular contextos variados</div>
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--lq-brand);"></div>
+                <div style="color: var(--lq-text-1); font-size: 15px;">Diferentes personas de conversa para simular contextos variados</div>
               </div>
             </div>
           </div>
@@ -1415,27 +1418,27 @@
     <section id="pesquisa" class="section spacing-top-0">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="inner-container_center">
-          <div class="display-subtitle" style="color: #58f27f;">Fundamentação & Pesquisas</div>
+          <div class="display-subtitle" style="color: var(--lq-brand);">Fundamentação & Pesquisas</div>
           <h2 class="display-6 mg-bottom-large">Estudos que comprovam a ciência do Método SPARK</h2>
-          <p class="paragraph-small" style="color: #a4b3bf; margin-top: -16px; margin-bottom: 32px; max-width: 65ch;">
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 32px; max-width: 65ch;">
             Não inventamos nada do zero. O método da LexiQuest foi construído sobre décadas de pesquisas em aquisição de segunda língua (SLA) e neurociência cognitiva da fala.
           </p>
-          <p style="font-size: 11px; color: #7f8a93; font-family: var(--font-mono); margin-top: -20px; margin-bottom: 24px; max-width: 65ch; padding: 10px 14px; border-left: 2px solid rgba(88,242,127,0.3); background: rgba(88,242,127,0.04); border-radius: 0 4px 4px 0;">As citações abaixo são paráfrases das pesquisas originais, não transcrições literais. Resultados de aprendizagem individuais variam. As métricas nos cards são ilustrativas do conceito descrito, não dados de desempenho da LexiQuest.</p>
+          <p style="font-size: 11px; color: var(--lq-text-3); font-family: var(--font-mono); margin-top: -20px; margin-bottom: 24px; max-width: 65ch; padding: 10px 14px; border-left: 2px solid rgba(88,242,127,0.3); background: rgba(88,242,127,0.04); border-radius: 0 4px 4px 0;">As citações abaixo são paráfrases das pesquisas originais, não transcrições literais. Resultados de aprendizagem individuais variam. As métricas nos cards são ilustrativas do conceito descrito, não dados de desempenho da LexiQuest.</p>
         </div>
 
         <!-- VISUAL SPEC COMPONENT 5: EBBINGHAUS FORGETTING CURVE VS ACTIVE RECALL -->
         <div fade-in-200ms="" style="margin-bottom: 40px; background: rgba(15, 19, 21, 0.85); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 28px; box-shadow: 0 16px 40px rgba(0,0,0,0.4);">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 14px;">
             <div>
-              <div style="font-family: var(--font-mono); font-size: 11px; color: #58f27f; letter-spacing: 0.08em; text-transform: uppercase;">Experimento Neurocognitivo · Retenção Mnemônica</div>
-              <div style="font-size: 17px; font-weight: 600; color: #ffffff; margin-top: 4px;">Curva de Esquecimento (Ebbinghaus) vs. Prática Ativa LexiQuest</div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Experimento Neurocognitivo · Retenção Mnemônica</div>
+              <div style="font-size: 17px; font-weight: 600; color: var(--lq-text-1); margin-top: 4px;">Curva de Esquecimento (Ebbinghaus) vs. Prática Ativa LexiQuest</div>
             </div>
             <div style="display: flex; gap: 16px; font-family: var(--font-mono); font-size: 11px;">
-              <span style="color: #f87171; display: flex; align-items: center; gap: 6px;">
-                <span style="width: 12px; height: 2px; background: #ef4444; display: inline-block;"></span> Sem Repetição Ativa: queda acentuada
+              <span style="color: var(--lq-danger); display: flex; align-items: center; gap: 6px;">
+                <span style="width: 12px; height: 2px; background: var(--lq-danger); display: inline-block;"></span> Sem Repetição Ativa: queda acentuada
               </span>
-              <span style="color: #58f27f; display: flex; align-items: center; gap: 6px;">
-                <span style="width: 12px; height: 2px; background: #58f27f; display: inline-block;"></span> LexiQuest SRS + Fala Ativa: retenção elevada
+              <span style="color: var(--lq-brand); display: flex; align-items: center; gap: 6px;">
+                <span style="width: 12px; height: 2px; background: var(--lq-brand); display: inline-block;"></span> LexiQuest SRS + Fala Ativa: retenção elevada
               </span>
             </div>
           </div>
@@ -1482,7 +1485,7 @@
               <text x="660" y="22" text-anchor="middle" fill="#58f27f" font-family="var(--font-mono)" font-size="10" font-weight="700">Ilustração: Curva de Ebbinghaus</text>
             </svg>
           </div>
-          <p style="font-size: 11px; color: #7f8a93; font-family: var(--font-mono); text-align: center; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.05);">Ilustração baseada na Curva do Esquecimento de Ebbinghaus (1885). Os percentuais são representações qualitativas do modelo, não dados de desempenho da LexiQuest.</p>
+          <p style="font-size: 11px; color: var(--lq-text-3); font-family: var(--font-mono); text-align: center; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.05);">Ilustração baseada na Curva do Esquecimento de Ebbinghaus (1885). Os percentuais são representações qualitativas do modelo, não dados de desempenho da LexiQuest.</p>
         </div>
       </div>
 
@@ -1493,20 +1496,20 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: #58f27f; margin-bottom: 8px;">OUTPUT HYPOTHESIS · OISE TORONTO</div>
-                <p class="story_card-summary" style="font-size: 14px; color: #e5e9ec; line-height: 1.55;">
+                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">OUTPUT HYPOTHESIS · OISE TORONTO</div>
+                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "Apenas ouvir e ler (input) não gera fala autônoma. O cérebro só reorganiza os circuitos da linguagem quando é forçado a produzir fala ativa (*pushed output*) sob pressão real."
                 </p>
                 <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
                   <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: #ffffff;">Dra. Merrill Swain</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: #7f8a93;">Universidade de Toronto (1985, 1995)</div>
+                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Dra. Merrill Swain</div>
+                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">Universidade de Toronto (1985, 1995)</div>
                   </div>
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">Output</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Fala Ativa &gt; Input Passivo</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">Pushed</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Output em Tempo Real</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Output</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Fala Ativa &gt; Input Passivo</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Pushed</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Output em Tempo Real</div></div>
               </div>
             </div>
           </div>
@@ -1515,20 +1518,20 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: #58f27f; margin-bottom: 8px;">AFFECTIVE FILTER HYPOTHESIS · USC</div>
-                <p class="story_card-summary" style="font-size: 14px; color: #e5e9ec; line-height: 1.55;">
+                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">AFFECTIVE FILTER HYPOTHESIS · USC</div>
+                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "A ansiedade de errar em público bloqueia a passagem do vocabulário para a fala ativa. A prática individual sem plateia (com IA) reduz o filtro afetivo a zero, destravando a articulação."
                 </p>
                 <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
                   <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: #ffffff;">Dr. Stephen Krashen</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: #7f8a93;">University of Southern California (1982)</div>
+                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Dr. Stephen Krashen</div>
+                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">University of Southern California (1982)</div>
                   </div>
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">Zero</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Filtro de Inibição Social</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">i + 1</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Zona Ideal de Aquisição</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Zero</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Filtro de Inibição Social</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">i + 1</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Zona Ideal de Aquisição</div></div>
               </div>
             </div>
           </div>
@@ -1537,20 +1540,20 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: #58f27f; margin-bottom: 8px;">INTERACTION & RECASTING · UNIV. OF HAWAII</div>
-                <p class="story_card-summary" style="font-size: 14px; color: #e5e9ec; line-height: 1.55;">
+                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">INTERACTION & RECASTING · UNIV. OF HAWAII</div>
+                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "Interrupções punitivas aumentam a insegurança e o silêncio. A correção implícita (*recasting*) durante o diálogo em tempo real é a intervenção de maior eficácia comprovada para fluência."
                 </p>
                 <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
                   <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: #ffffff;">Dr. Michael Long</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: #7f8a93;">University of Maryland / Hawaii (1996)</div>
+                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Dr. Michael Long</div>
+                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">University of Maryland / Hawaii (1996)</div>
                   </div>
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Correção Sem Punição</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Maior Engajamento Oral</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Correção Sem Punição</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Maior Engajamento Oral</div></div>
               </div>
             </div>
           </div>
@@ -1559,20 +1562,20 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: #58f27f; margin-bottom: 8px;">USAGE-BASED ACQUISITION · MICHIGAN</div>
-                <p class="story_card-summary" style="font-size: 14px; color: #e5e9ec; line-height: 1.55;">
+                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">USAGE-BASED ACQUISITION · MICHIGAN</div>
+                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "A mente humana processa linguagem através de blocos prontos de alta frequência (*formulaic chunks*), e não combinando regras abstratas em tempo real na hora da conversa."
                 </p>
                 <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
                   <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: #ffffff;">Dr. Nick Ellis</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: #7f8a93;">University of Michigan (2002, 2012)</div>
+                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Dr. Nick Ellis</div>
+                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">University of Michigan (2002, 2012)</div>
                   </div>
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Blocos Lexicais Prontos</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Acesso Automático à Fala</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Blocos Lexicais Prontos</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Acesso Automático à Fala</div></div>
               </div>
             </div>
           </div>
@@ -1581,20 +1584,20 @@
           <div class="stories_marquee-item" style="min-width: 400px;">
             <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 11px; color: #58f27f; margin-bottom: 8px;">SPACED REPETITION SYSTEM (SRS)</div>
-                <p class="story_card-summary" style="font-size: 14px; color: #e5e9ec; line-height: 1.55;">
+                <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px;">SPACED REPETITION SYSTEM (SRS)</div>
+                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
                   "Sem repetição ativa espaçada, 80% do vocabulário aprendido desaparece em 48 horas. Revisões em intervalos matemáticos crescentes consolidam o conteúdo na memória de longo prazo."
                 </p>
                 <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
                   <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: #ffffff;">Hermann Ebbinghaus & Paul Pimsleur</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: #7f8a93;">Curva do Esquecimento e Algoritmos SRS</div>
+                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Hermann Ebbinghaus & Paul Pimsleur</div>
+                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">Curva do Esquecimento e Algoritmos SRS</div>
                   </div>
                 </div>
               </div>
               <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">SRS</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Esquecimento Revertido</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: #58f27f; font-weight: 700;">Longo Prazo</div><div class="story_card-stat-label" style="font-size: 11px; color: #7f8a93;">Retenção com Revisão Ativa</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">SRS</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Esquecimento Revertido</div></div>
+                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Longo Prazo</div><div class="story_card-stat-label" style="font-size: 11px; color: var(--lq-text-3);">Retenção com Revisão Ativa</div></div>
               </div>
             </div>
           </div>
@@ -1606,15 +1609,15 @@
     <section class="section is-bg-secondary" style="border-top: 1px solid var(--_globals---colors--color-600); border-bottom: 1px solid var(--_globals---colors--color-600);">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="cta_wrapper" style="text-align: center; max-width: 65ch; margin: 0 auto; padding: 40px 20px;">
-          <div class="display-subtitle" style="color: #58f27f;">Piloto Exclusivo</div>
+          <div class="display-subtitle" style="color: var(--lq-brand);">Piloto Exclusivo</div>
           <h2 class="display-6" style="margin-top: 8px; margin-bottom: 16px;">São apenas 15 vagas na Turma Alpha.</h2>
-          <p class="paragraph-small" style="color: #a4b3bf; margin-bottom: 32px; font-size: 16px; line-height: 1.6;">
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-bottom: 32px; font-size: 16px; line-height: 1.6;">
             Para garantir que o Gabe acompanhe de perto cada aluno nas 3 sessões ao vivo por semana, limitamos a turma rigidamente a 15 pessoas.
           </p>
           <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
             <a href="#quiz" class="button is-primary" style="text-decoration: none; padding: 18px 36px;">
               <div class="button_text">Descobrir Meu Nível no Quiz (3 min) &rarr;</div>
-              <div class="button_circle" style="background-color: #58f27f;"></div>
+              <div class="button_circle" style="background-color: var(--lq-brand);"></div>
             </a>
             <a href="#portal0" class="button is-secondary" style="text-decoration: none; padding: 18px 32px;">
               <div class="button_text">Testar no Portal 0 (Sem Cadastro)</div>
@@ -1628,9 +1631,9 @@
     <section id="oferta" class="section">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="inner-container_center max-w-55ch">
-          <div class="display-subtitle" style="color: #58f27f;">Ritmo Semanal & Investimento</div>
+          <div class="display-subtitle" style="color: var(--lq-brand);">Ritmo Semanal & Investimento</div>
           <h2 class="display-6 mg-bottom-large">Como funciona sua semana na Turma Alpha</h2>
-          <p class="paragraph-small" style="color: #a4b3bf; margin-top: -16px; margin-bottom: 40px;">
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 40px;">
             Uma rotina leve desenhada para quem trabalha e não tem horas para gastar com deslocamento ou tarefas maçantes.
           </p>
         </div>
@@ -1638,68 +1641,68 @@
         <!-- Weekly Schedule Grid -->
         <div class="w-layout-grid grid-3 spacing-large" style="margin-bottom: 50px;">
           <div fade-in-200ms="" class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 8px;">DE SEGUNDA A SEXTA · 15 MIN</div>
-            <h3 style="font-size: 18px; color: #ffffff; margin-bottom: 10px;">Prática de Voz com IA (AIDA)</h3>
-            <p style="font-size: 14px; color: #a4b3bf; line-height: 1.55;">
+            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">DE SEGUNDA A SEXTA · 15 MIN</div>
+            <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 10px;">Prática de Voz com IA (AIDA)</h3>
+            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
               Missões curtas de fala no seu ritmo. Você coloca o fone no carro, no banho ou na pausa do almoço e treina diálogos reais com voz.
             </p>
           </div>
 
           <div fade-in-300ms="" class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 8px;">3X POR SEMANA · 60 MIN</div>
-            <h3 style="font-size: 18px; color: #ffffff; margin-bottom: 10px;">Sessões ao Vivo com Gabe</h3>
-            <p style="font-size: 14px; color: #a4b3bf; line-height: 1.55;">
+            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">3X POR SEMANA · 60 MIN</div>
+            <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 10px;">Sessões ao Vivo com Gabe</h3>
+            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
               Encontros práticos via Google Meet com turmas de no máximo 15 pessoas. Foco 100% em speaking, sem slides sonolentos ou teoria chata.
             </p>
           </div>
 
           <div fade-in-400ms="" class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 8px;">FIM DE SEMANA · ASSÍNCRONO</div>
-            <h3 style="font-size: 18px; color: #ffffff; margin-bottom: 10px;">Arena Moodle & Boss Raid</h3>
-            <p style="font-size: 14px; color: #a4b3bf; line-height: 1.55;">
+            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">FIM DE SEMANA · ASSÍNCRONO</div>
+            <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 10px;">Arena Moodle & Boss Raid</h3>
+            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
               Revisão espaçada (SRS), áudios gravados e o desafio final do Portal para testar sua evolução antes de desbloquear o próximo nível.
             </p>
           </div>
         </div>
 
         <!-- The Alpha Offer Bento Box -->
-        <div fade-in-200ms="" class="plans_card" style="border: 2px solid #58f27f; border-radius: 12px; background: #0f1315; padding: 48px 36px; max-width: 780px; margin: 0 auto; box-shadow: 0 0 50px rgba(88,242,127,0.12);">
+        <div fade-in-200ms="" class="plans_card" style="border: 2px solid var(--lq-brand); border-radius: 12px; background: var(--lq-surface-1); padding: 48px 36px; max-width: 780px; margin: 0 auto; box-shadow: 0 0 50px rgba(88,242,127,0.12);">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 16px; margin-bottom: 24px;">
             <div>
-              <div style="display: inline-block; font-family: var(--font-mono); font-size: 11px; padding: 4px 10px; border-radius: 4px; background: rgba(88,242,127,0.15); color: #58f27f; font-weight: 700; margin-bottom: 8px;">
+              <div style="display: inline-block; font-family: var(--font-mono); font-size: 11px; padding: 4px 10px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); font-weight: 700; margin-bottom: 8px;">
                 CONDIÇÃO ESPECIAL DA TURMA ALPHA
               </div>
-              <h3 style="font-size: 32px; color: #ffffff; font-weight: 700;">Acesso Completo LexiQuest</h3>
-              <p style="font-size: 15px; color: #a4b3bf; margin-top: 4px;">Plano Trimestral · Menos que uma pizza por semana</p>
+              <h3 style="font-size: 32px; color: var(--lq-text-1); font-weight: 700;">Acesso Completo LexiQuest</h3>
+              <p style="font-size: 15px; color: var(--lq-text-2); margin-top: 4px;">Plano Trimestral · Menos que uma pizza por semana</p>
             </div>
             
             <div style="text-align: right;">
               <!-- preço riscado removido (decisão B2) -->
-              <div style="font-size: 40px; font-weight: 800; color: #58f27f; font-family: var(--font-mono); line-height: 1;">R$ 197<span style="font-size: 16px; color: #a4b3bf; font-weight: 400;">/mês</span></div>
-              <div style="font-size: 12px; color: #7f8a93; font-family: var(--font-mono); margin-top: 4px;">Cobrança trimestral · 3x R$ 197 = <strong style="color:#e5e9ec;">R$ 591 no total</strong></div>
+              <div style="font-size: 40px; font-weight: 800; color: var(--lq-brand); font-family: var(--font-mono); line-height: 1;">R$ 197<span style="font-size: 16px; color: var(--lq-text-2); font-weight: 400;">/mês</span></div>
+              <div style="font-size: 12px; color: var(--lq-text-3); font-family: var(--font-mono); margin-top: 4px;">Cobrança trimestral · 3x R$ 197 = <strong style="color:var(--lq-text-1);">R$ 591 no total</strong></div>
             </div>
           </div>
 
           <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px; margin-bottom: 32px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 14px;">TUDO O QUE ESTÁ INCLUSO:</div>
+            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 14px;">TUDO O QUE ESTÁ INCLUSO:</div>
             <div class="w-layout-grid grid-2" style="gap: 12px;">
-              <div style="display: flex; gap: 10px; font-size: 14px; color: #e5e9ec; align-items: center;">
-                <span style="color: #58f27f; font-weight: 700;">✓</span> <span>Acesso ilimitado à <strong>AIDA Companion (IA)</strong> 24/7</span>
+              <div style="display: flex; gap: 10px; font-size: 14px; color: var(--lq-text-1); align-items: center;">
+                <span style="color: var(--lq-brand); font-weight: 700;">✓</span> <span>Acesso ilimitado à <strong>AIDA Companion (IA)</strong> 24/7</span>
               </div>
-              <div style="display: flex; gap: 10px; font-size: 14px; color: #e5e9ec; align-items: center;">
-                <span style="color: #58f27f; font-weight: 700;">✓</span> <span><strong>3 sessões ao vivo semanais</strong> com Gabe</span>
+              <div style="display: flex; gap: 10px; font-size: 14px; color: var(--lq-text-1); align-items: center;">
+                <span style="color: var(--lq-brand); font-weight: 700;">✓</span> <span><strong>3 sessões ao vivo semanais</strong> com Gabe</span>
               </div>
-              <div style="display: flex; gap: 10px; font-size: 14px; color: #e5e9ec; align-items: center;">
-                <span style="color: #58f27f; font-weight: 700;">✓</span> <span>Trilha completa dos <strong>4 Portais na Arena Moodle</strong></span>
+              <div style="display: flex; gap: 10px; font-size: 14px; color: var(--lq-text-1); align-items: center;">
+                <span style="color: var(--lq-brand); font-weight: 700;">✓</span> <span>Trilha completa dos <strong>4 Portais na Arena Moodle</strong></span>
               </div>
-              <div style="display: flex; gap: 10px; font-size: 14px; color: #e5e9ec; align-items: center;">
-                <span style="color: #58f27f; font-weight: 700;">✓</span> <span>Gravação de todas as sessões para revisão</span>
+              <div style="display: flex; gap: 10px; font-size: 14px; color: var(--lq-text-1); align-items: center;">
+                <span style="color: var(--lq-brand); font-weight: 700;">✓</span> <span>Gravação de todas as sessões para revisão</span>
               </div>
-              <div style="display: flex; gap: 10px; font-size: 14px; color: #e5e9ec; align-items: center;">
-                <span style="color: #58f27f; font-weight: 700;">✓</span> <span>Decks Anki com repetição espaçada (SRS)</span>
+              <div style="display: flex; gap: 10px; font-size: 14px; color: var(--lq-text-1); align-items: center;">
+                <span style="color: var(--lq-brand); font-weight: 700;">✓</span> <span>Decks Anki com repetição espaçada (SRS)</span>
               </div>
-              <div style="display: flex; gap: 10px; font-size: 14px; color: #e5e9ec; align-items: center;">
-                <span style="color: #58f27f; font-weight: 700;">✓</span> <span>Comunidade exclusiva no WhatsApp</span>
+              <div style="display: flex; gap: 10px; font-size: 14px; color: var(--lq-text-1); align-items: center;">
+                <span style="color: var(--lq-brand); font-weight: 700;">✓</span> <span>Comunidade exclusiva no WhatsApp</span>
               </div>
             </div>
           </div>
@@ -1708,8 +1711,8 @@
           <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(88,242,127,0.3); border-radius: 8px; padding: 20px; display: flex; gap: 16px; align-items: center; margin-bottom: 32px;">
             <div style="font-size: 32px; flex-shrink: 0;">🛡️</div>
             <div>
-              <div style="font-weight: 700; color: #ffffff; font-size: 15px;">Garantia Incondicional de 30 Dias</div>
-              <div style="font-size: 13px; color: #a4b3bf; margin-top: 2px; line-height: 1.5;">
+              <div style="font-weight: 700; color: var(--lq-text-1); font-size: 15px;">Garantia Incondicional de 30 Dias</div>
+              <div style="font-size: 13px; color: var(--lq-text-2); margin-top: 2px; line-height: 1.5;">
                 Nos primeiros 30 dias, se decidir que não é para você, manda uma mensagem e devolvemos 100%. Sem perguntas, sem condições.
               </div>
             </div>
@@ -1718,37 +1721,37 @@
           <div style="text-align: center;">
             <a href="#quiz" class="button is-primary" style="text-decoration: none; padding: 20px 48px; width: 100%; display: block;">
               <div class="button_text" style="font-size: 17px; font-weight: 700;">Descobrir Meu Nível no Quiz e Garantir Minha Vaga &rarr;</div>
-              <div class="button_circle" style="background-color: #58f27f;"></div>
+              <div class="button_circle" style="background-color: var(--lq-brand);"></div>
             </a>
-            <div style="font-family: var(--font-mono); font-size: 12px; color: #7f8a93; margin-top: 12px; margin-bottom: 28px;">
+            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); margin-top: 12px; margin-bottom: 28px;">
               Apenas 15 vagas · Início em 01 de Dezembro de 2026
             </div>
             <!-- Tabela logística §6.9 -->
             <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px; text-align: left;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 14px;">RESUMO DA TURMA</div>
-              <table style="width: 100%; border-collapse: collapse; font-size: 14px; color: #a4b3bf;">
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 14px;">RESUMO DA TURMA</div>
+              <table style="width: 100%; border-collapse: collapse; font-size: 14px; color: var(--lq-text-2);">
                 <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);">
-                  <td style="padding: 10px 0; font-weight: 600; color: #e5e9ec; width: 40%;">Início</td>
+                  <td style="padding: 10px 0; font-weight: 600; color: var(--lq-text-1); width: 40%;">Início</td>
                   <td style="padding: 10px 0;">Terça, 01/12/2026</td>
                 </tr>
                 <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);">
-                  <td style="padding: 10px 0; font-weight: 600; color: #e5e9ec;">Duração</td>
+                  <td style="padding: 10px 0; font-weight: 600; color: var(--lq-text-1);">Duração</td>
                   <td style="padding: 10px 0;">3 meses (~13 semanas)</td>
                 </tr>
                 <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);">
-                  <td style="padding: 10px 0; font-weight: 600; color: #e5e9ec;">Encontros ao vivo</td>
+                  <td style="padding: 10px 0; font-weight: 600; color: var(--lq-text-1);">Encontros ao vivo</td>
                   <td style="padding: 10px 0;">Seg, Qua e Qui · 20h (Brasília) · Google Meet</td>
                 </tr>
                 <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);">
-                  <td style="padding: 10px 0; font-weight: 600; color: #e5e9ec;">Turma</td>
+                  <td style="padding: 10px 0; font-weight: 600; color: var(--lq-text-1);">Turma</td>
                   <td style="padding: 10px 0;">15 pessoas, agrupadas por Portal</td>
                 </tr>
                 <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);">
-                  <td style="padding: 10px 0; font-weight: 600; color: #e5e9ec;">Renovação</td>
+                  <td style="padding: 10px 0; font-weight: 600; color: var(--lq-text-1);">Renovação</td>
                   <td style="padding: 10px 0;">[CONFIRMAR: valor e condições]</td>
                 </tr>
                 <tr>
-                  <td style="padding: 10px 0; font-weight: 600; color: #e5e9ec;">Garantia</td>
+                  <td style="padding: 10px 0; font-weight: 600; color: var(--lq-text-1);">Garantia</td>
                   <td style="padding: 10px 0;">30 dias incondicionais a partir do 1º encontro</td>
                 </tr>
               </table>
@@ -1762,9 +1765,9 @@
     <section class="section is-bg-secondary">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="inner-container_center max-w-55ch">
-          <div class="display-subtitle" style="color: #58f27f;">Passo a Passo</div>
+          <div class="display-subtitle" style="color: var(--lq-brand);">Passo a Passo</div>
           <h2 class="display-6 mg-bottom-large">Como entrar na Turma Alpha em 3 passos</h2>
-          <p class="paragraph-small" style="color: #a4b3bf; margin-top: -16px; margin-bottom: 40px;">
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 40px;">
             Criamos uma barreira consciente para garantir que você esteja no momento certo e não gaste seu dinheiro à toa.
           </p>
         </div>
@@ -1773,9 +1776,9 @@
           <div fade-in-200ms="" class="blog_featured-card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); overflow: hidden;">
             <img src="/synthetic/images/passo1_quiz.jpg" alt="Passo 1 Quiz Diagnóstico" style="width: 100%; height: 200px; object-fit: cover;">
             <div style="padding: 24px;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 6px;">PASSO 1 · 3 MINUTOS</div>
-              <h3 style="font-size: 18px; color: #ffffff; margin-bottom: 8px;">Faça o Quiz Diagnóstico</h3>
-              <p style="font-size: 14px; color: #a4b3bf; line-height: 1.55;">
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 6px;">PASSO 1 · 3 MINUTOS</div>
+              <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 8px;">Faça o Quiz Diagnóstico</h3>
+              <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
                 Responda às 8 perguntas situacionais abaixo para mapear seu nível e saber em qual dos 4 Portais você vai começar.
               </p>
             </div>
@@ -1784,9 +1787,9 @@
           <div fade-in-300ms="" class="blog_featured-card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); overflow: hidden;">
             <img src="/synthetic/images/passo2_mentoria.jpg" alt="Passo 2 Conversa com Gabe" style="width: 100%; height: 200px; object-fit: cover;">
             <div style="padding: 24px;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 6px;">PASSO 2 · WHATSAPP</div>
-              <h3 style="font-size: 18px; color: #ffffff; margin-bottom: 8px;">Converse com o Gabe</h3>
-              <p style="font-size: 14px; color: #a4b3bf; line-height: 1.55;">
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 6px;">PASSO 2 · WHATSAPP</div>
+              <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 8px;">Converse com o Gabe</h3>
+              <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
                 Ao concluir o quiz, seu resultado gera uma mensagem direta no WhatsApp do Gabe para confirmar se a Turma Alpha é para você.
               </p>
             </div>
@@ -1795,9 +1798,9 @@
           <div fade-in-400ms="" class="blog_featured-card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); overflow: hidden;">
             <img src="/synthetic/images/passo3_reuniao.jpg" alt="Passo 3 Acesso à Arena" style="width: 100%; height: 200px; object-fit: cover;">
             <div style="padding: 24px;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 6px;">PASSO 3 · CONFIRMAÇÃO</div>
-              <h3 style="font-size: 18px; color: #ffffff; margin-bottom: 8px;">Receba seu Acesso à Arena</h3>
-              <p style="font-size: 14px; color: #a4b3bf; line-height: 1.55;">
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 6px;">PASSO 3 · CONFIRMAÇÃO</div>
+              <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 8px;">Receba seu Acesso à Arena</h3>
+              <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
                 Com a vaga aprovada pelo Gabe, você recebe o link de acesso à Arena Moodle, configura a AIDA e entra no grupo dos 15 pioneiros.
               </p>
             </div>
@@ -1810,9 +1813,9 @@
     <section id="quiz" class="section">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="inner-container_center max-w-55ch">
-          <div class="display-subtitle" style="color: #58f27f;">Diagnóstico Preciso</div>
+          <div class="display-subtitle" style="color: var(--lq-brand);">Diagnóstico Preciso</div>
           <h2 class="display-6 mg-bottom-large">Descubra em qual Portal você começa</h2>
-          <p class="paragraph-small" style="color: #a4b3bf; margin-top: -16px; margin-bottom: 32px;">
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 32px;">
             8 perguntas situacionais, cerca de 3 minutos. Seus dados só são pedidos no final.
           </p>
         </div>
@@ -1822,17 +1825,17 @@
 
             <!-- Intro Step (novo: começa aqui) -->
             <div id="quiz-step-intro">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 12px;">DIAGNÓSTICO DE NÍVEL · 8 PERGUNTAS · ~3 MIN</div>
-              <h3 style="font-size: 22px; color: #ffffff; margin-bottom: 12px;">Pronto para descobrir seu Portal?</h3>
-              <p style="font-size: 15px; color: #a4b3bf; margin-bottom: 28px; line-height: 1.6;">8 situações reais de quem usa inglês no trabalho e na vida. Responda com sinceridade — não há resposta certa ou errada. No final, você descobre seu ponto de partida.</p>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 12px;">DIAGNÓSTICO DE NÍVEL · 8 PERGUNTAS · ~3 MIN</div>
+              <h3 style="font-size: 22px; color: var(--lq-text-1); margin-bottom: 12px;">Pronto para descobrir seu Portal?</h3>
+              <p style="font-size: 15px; color: var(--lq-text-2); margin-bottom: 28px; line-height: 1.6;">8 situações reais de quem usa inglês no trabalho e na vida. Responda com sinceridade — não há resposta certa ou errada. No final, você descobre seu ponto de partida.</p>
               <button type="button" id="btn-begin-quiz" class="button is-primary" style="width: 100%; border: none; cursor: pointer; padding: 18px;" aria-label="Iniciar quiz diagnóstico">
                 <span class="button_text">Iniciar Diagnóstico &rarr;</span>
-                <span class="button_circle" style="background-color: #58f27f;"></span>
+                <span class="button_circle" style="background-color: var(--lq-brand);"></span>
               </button>
               <noscript>
                 <div style="margin-top: 20px; padding: 16px; background: rgba(88,242,127,0.06); border: 1px solid rgba(88,242,127,0.2); border-radius: 6px;">
-                  <p style="font-size: 14px; color: #a4b3bf; margin-bottom: 12px;">O quiz precisa de JavaScript. Sem JS, fale direto com o Gabe:</p>
-                  <a href="https://wa.me/5511967239791?text=Ol%C3%A1%20Gabe!%20Quero%20saber%20mais%20sobre%20a%20Turma%20Alpha%20da%20LexiQuest." target="_blank" rel="noopener noreferrer" style="color: #58f27f; font-weight: 600;">Falar com o Gabe no WhatsApp →</a>
+                  <p style="font-size: 14px; color: var(--lq-text-2); margin-bottom: 12px;">O quiz precisa de JavaScript. Sem JS, fale direto com o Gabe:</p>
+                  <a href="https://wa.me/5511967239791?text=Ol%C3%A1%20Gabe!%20Quero%20saber%20mais%20sobre%20a%20Turma%20Alpha%20da%20LexiQuest." target="_blank" rel="noopener noreferrer" style="color: var(--lq-brand); font-weight: 600;">Falar com o Gabe no WhatsApp →</a>
                 </div>
               </noscript>
             </div>
@@ -1840,60 +1843,60 @@
             <!-- Questions Step -->
             <div id="quiz-step-questions" style="display: none;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-                <span id="quiz-progress-text" style="font-family: var(--font-mono); font-size: 12px; color: #58f27f;">PERGUNTA 1 DE 8</span>
-                <span id="quiz-block-badge" style="font-family: var(--font-mono); font-size: 11px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: #58f27f;">BLOCO A1 &rarr; A2</span>
+                <span id="quiz-progress-text" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand);">PERGUNTA 1 DE 8</span>
+                <span id="quiz-block-badge" style="font-family: var(--font-mono); font-size: 11px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: var(--lq-brand);">BLOCO A1 &rarr; A2</span>
               </div>
               <div role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="1" aria-label="Progresso do quiz" style="width: 100%; height: 4px; background: rgba(255,255,255,0.06); border-radius: 2px; margin-bottom: 24px; overflow: hidden;">
-                <div id="quiz-progress-bar" style="width: 12.5%; height: 100%; background: #58f27f; transition: width 0.3s ease;"></div>
+                <div id="quiz-progress-bar" style="width: 12.5%; height: 100%; background: var(--lq-brand); transition: width 0.3s ease;"></div>
               </div>
 
               <fieldset style="border: none; padding: 0; margin: 0;">
-                <legend id="quiz-question-title" style="font-size: 19px; color: #ffffff; line-height: 1.4; margin-bottom: 8px; display: block; width: 100%;"><!-- preenchido por JS --></legend>
-                <p id="quiz-question-context" style="font-size: 14px; color: #a4b3bf; margin-bottom: 24px;"><!-- preenchido por JS --></p>
+                <legend id="quiz-question-title" style="font-size: 19px; color: var(--lq-text-1); line-height: 1.4; margin-bottom: 8px; display: block; width: 100%;"><!-- preenchido por JS --></legend>
+                <p id="quiz-question-context" style="font-size: 14px; color: var(--lq-text-2); margin-bottom: 24px;"><!-- preenchido por JS --></p>
                 <div id="quiz-options-container">
                   <!-- Options rendered dynamically as radio buttons -->
                 </div>
               </fieldset>
 
               <div style="display: flex; justify-content: flex-start; margin-top: 8px;">
-                <button type="button" id="btn-quiz-back" style="font-family: var(--font-mono); font-size: 12px; color: #7f8a93; background: none; border: none; cursor: pointer; padding: 8px 0;" aria-label="Voltar à pergunta anterior">← Voltar</button>
+                <button type="button" id="btn-quiz-back" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); background: none; border: none; cursor: pointer; padding: 8px 0;" aria-label="Voltar à pergunta anterior">← Voltar</button>
               </div>
             </div>
 
             <!-- Result Step (mostrado ANTES da captura) -->
             <div id="quiz-step-result" style="display: none; text-align: center;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 8px;">DIAGNÓSTICO CONCLUÍDO</div>
-              <div id="result-badge" style="display: inline-block; padding: 6px 14px; border-radius: 6px; background: rgba(88,242,127,0.15); color: #58f27f; font-family: var(--font-mono); font-size: 13px; font-weight: 700; margin-bottom: 16px;">Portal 1 · O Descongelamento</div>
-              <h3 id="result-title" style="font-size: 28px; color: #ffffff; margin-bottom: 12px;">Seu ponto de partida ideal</h3>
-              <p id="result-plan" style="font-size: 15px; color: #a4b3bf; line-height: 1.6; margin-bottom: 28px; max-width: 50ch; margin-left: auto; margin-right: auto;"><!-- preenchido por JS --></p>
-              <p style="font-size: 14px; color: #e5e9ec; margin-bottom: 24px;">Para confirmar sua vaga e seu Portal, o Gabe precisa de algumas informações:</p>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">DIAGNÓSTICO CONCLUÍDO</div>
+              <div id="result-badge" style="display: inline-block; padding: 6px 14px; border-radius: 6px; background: rgba(88,242,127,0.15); color: var(--lq-brand); font-family: var(--font-mono); font-size: 13px; font-weight: 700; margin-bottom: 16px;">Portal 1 · O Descongelamento</div>
+              <h3 id="result-title" style="font-size: 28px; color: var(--lq-text-1); margin-bottom: 12px;">Seu ponto de partida ideal</h3>
+              <p id="result-plan" style="font-size: 15px; color: var(--lq-text-2); line-height: 1.6; margin-bottom: 28px; max-width: 50ch; margin-left: auto; margin-right: auto;"><!-- preenchido por JS --></p>
+              <p style="font-size: 14px; color: var(--lq-text-1); margin-bottom: 24px;">Para confirmar sua vaga e seu Portal, o Gabe precisa de algumas informações:</p>
             </div>
 
             <!-- Lead Capture Step (movido para DEPOIS do resultado) -->
             <div id="quiz-step-lead" style="display: none;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: #58f27f; margin-bottom: 8px;">ÚLTIMO PASSO</div>
-              <h3 style="font-size: 20px; color: #ffffff; margin-bottom: 8px;">Para onde enviamos seu resultado?</h3>
-              <p style="font-size: 14px; color: #a4b3bf; margin-bottom: 24px; line-height: 1.5;">O Gabe usa essas informações para confirmar sua vaga. Você <strong>não</strong> precisa pagar agora.</p>
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">ÚLTIMO PASSO</div>
+              <h3 style="font-size: 20px; color: var(--lq-text-1); margin-bottom: 8px;">Para onde enviamos seu resultado?</h3>
+              <p style="font-size: 14px; color: var(--lq-text-2); margin-bottom: 24px; line-height: 1.5;">O Gabe usa essas informações para confirmar sua vaga. Você <strong>não</strong> precisa pagar agora.</p>
 
-              <label for="quiz-name" style="font-family: var(--font-mono); font-size: 12px; color: #a4b3bf; display: block; margin-bottom: 4px;">SEU NOME COMPLETO</label>
+              <label for="quiz-name" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-2); display: block; margin-bottom: 4px;">SEU NOME COMPLETO</label>
               <input type="text" id="quiz-name" class="quiz-input" placeholder="Ex: Maria Silva" autocomplete="name" required aria-required="true">
-              <div id="quiz-name-error" style="display:none; color:#f87171; font-size:13px; margin-top:-14px; margin-bottom:10px;" role="alert"></div>
+              <div id="quiz-name-error" style="display:none; color:var(--lq-danger); font-size:13px; margin-top:-14px; margin-bottom:10px;" role="alert"></div>
 
-              <label for="quiz-phone" style="font-family: var(--font-mono); font-size: 12px; color: #a4b3bf; display: block; margin-bottom: 4px;">SEU WHATSAPP COM DDD</label>
+              <label for="quiz-phone" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-2); display: block; margin-bottom: 4px;">SEU WHATSAPP COM DDD</label>
               <input type="tel" id="quiz-phone" class="quiz-input" placeholder="Ex: (11) 98765-4321" autocomplete="tel" inputmode="tel" required aria-required="true">
-              <div id="quiz-phone-error" style="display:none; color:#f87171; font-size:13px; margin-top:-14px; margin-bottom:10px;" role="alert"></div>
+              <div id="quiz-phone-error" style="display:none; color:var(--lq-danger); font-size:13px; margin-top:-14px; margin-bottom:10px;" role="alert"></div>
 
-              <label for="quiz-email" style="font-family: var(--font-mono); font-size: 12px; color: #a4b3bf; display: block; margin-bottom: 4px;">SEU MELHOR E-MAIL</label>
+              <label for="quiz-email" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-2); display: block; margin-bottom: 4px;">SEU MELHOR E-MAIL</label>
               <input type="email" id="quiz-email" class="quiz-input" placeholder="Ex: maria@email.com" autocomplete="email" required aria-required="true">
-              <div id="quiz-email-error" style="display:none; color:#f87171; font-size:13px; margin-top:-14px; margin-bottom:10px;" role="alert"></div>
+              <div id="quiz-email-error" style="display:none; color:var(--lq-danger); font-size:13px; margin-top:-14px; margin-bottom:10px;" role="alert"></div>
 
               <!-- Consentimento LGPD (desmarcado por padrão) -->
               <div style="margin-bottom: 20px;">
-                <label style="display: flex; align-items: flex-start; gap: 12px; cursor: pointer; font-size: 13px; color: #a4b3bf; line-height: 1.5;">
-                  <input type="checkbox" id="quiz-consent" style="margin-top: 3px; accent-color: #58f27f; flex-shrink: 0;" required aria-required="true">
-                  <span>Li a <a href="/privacidade" target="_blank" style="color: #58f27f;">Política de Privacidade</a> e aceito ser contatado pelo Gabe por WhatsApp sobre a Turma Alpha.</span>
+                <label style="display: flex; align-items: flex-start; gap: 12px; cursor: pointer; font-size: 13px; color: var(--lq-text-2); line-height: 1.5;">
+                  <input type="checkbox" id="quiz-consent" style="margin-top: 3px; accent-color: var(--lq-brand); flex-shrink: 0;" required aria-required="true">
+                  <span>Li a <a href="/privacidade" target="_blank" style="color: var(--lq-brand);">Política de Privacidade</a> e aceito ser contatado pelo Gabe por WhatsApp sobre a Turma Alpha.</span>
                 </label>
-                <div id="quiz-consent-error" style="display:none; color:#f87171; font-size:13px; margin-top:6px;" role="alert"></div>
+                <div id="quiz-consent-error" style="display:none; color:var(--lq-danger); font-size:13px; margin-top:6px;" role="alert"></div>
               </div>
 
               <!-- Honeypot (anti-spam, oculto) -->
@@ -1901,29 +1904,29 @@
 
               <button type="button" id="btn-submit-lead" class="button is-primary" style="width: 100%; border: none; cursor: pointer; padding: 16px;" aria-label="Enviar resultado ao Gabe no WhatsApp">
                 <span class="button_text" id="btn-submit-lead-text">Enviar resultado ao Gabe no WhatsApp &rarr;</span>
-                <span class="button_circle" style="background-color: #58f27f;"></span>
+                <span class="button_circle" style="background-color: var(--lq-brand);"></span>
               </button>
 
-              <div id="quiz-submit-error" style="display:none; padding: 12px; background: rgba(248,113,113,0.1); border: 1px solid rgba(248,113,113,0.3); border-radius: 4px; color: #f87171; font-size: 13px; margin-top: 12px; text-align: center;" role="alert"></div>
+              <div id="quiz-submit-error" style="display:none; padding: 12px; background: rgba(248,113,113,0.1); border: 1px solid rgba(248,113,113,0.3); border-radius: 4px; color: var(--lq-danger); font-size: 13px; margin-top: 12px; text-align: center;" role="alert"></div>
             </div>
 
             <!-- Confirmation Step -->
             <div id="quiz-step-confirm" style="display: none; text-align: center; padding: 20px 0;">
               <div style="font-size: 40px; margin-bottom: 16px;">✅</div>
-              <h3 style="font-size: 24px; color: #ffffff; margin-bottom: 12px;">Resultado enviado!</h3>
-              <p id="confirm-msg" style="font-size: 15px; color: #a4b3bf; line-height: 1.6; margin-bottom: 24px;">O Gabe recebeu seu resultado e responde em breve pelo WhatsApp.</p>
+              <h3 style="font-size: 24px; color: var(--lq-text-1); margin-bottom: 12px;">Resultado enviado!</h3>
+              <p id="confirm-msg" style="font-size: 15px; color: var(--lq-text-2); line-height: 1.6; margin-bottom: 24px;">O Gabe recebeu seu resultado e responde em breve pelo WhatsApp.</p>
               <a id="btn-result-whatsapp" href="https://wa.me/5511967239791" target="_blank" rel="noopener noreferrer" class="button is-primary" style="text-decoration: none; padding: 16px 28px; display: inline-block;" aria-label="Abrir WhatsApp do Gabe">
                 <span class="button_text">Abrir WhatsApp do Gabe &rarr;</span>
-                <span class="button_circle" style="background-color: #58f27f;"></span>
+                <span class="button_circle" style="background-color: var(--lq-brand);"></span>
               </a>
-              <p style="font-family: var(--font-mono); font-size: 11px; color: #7f8a93; margin-top: 14px;">Mensagem pré-formatada com seu resultado. Basta enviar.</p>
+              <p style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-text-3); margin-top: 14px;">Mensagem pré-formatada com seu resultado. Basta enviar.</p>
             </div>
 
             <!-- Barrier C1 Step -->
             <div id="quiz-step-barrier" style="display: none; text-align: center;">
               <div style="font-size: 40px; margin-bottom: 12px;">🎯</div>
-              <h3 id="barrier-title" style="font-size: 24px; color: #ffffff; margin-bottom: 12px;">Você já está no nível avançado</h3>
-              <p id="barrier-desc" style="font-size: 15px; color: #a4b3bf; line-height: 1.6; margin-bottom: 24px;">A Turma Alpha é desenhada para destravar a fala entre o A2 e o B2. Seu nível já foi além — a mentoria individual pode ser mais adequada para você.</p>
+              <h3 id="barrier-title" style="font-size: 24px; color: var(--lq-text-1); margin-bottom: 12px;">Você já está no nível avançado</h3>
+              <p id="barrier-desc" style="font-size: 15px; color: var(--lq-text-2); line-height: 1.6; margin-bottom: 24px;">A Turma Alpha é desenhada para destravar a fala entre o A2 e o B2. Seu nível já foi além — a mentoria individual pode ser mais adequada para você.</p>
               <a href="https://wa.me/5511967239791?text=Ol%C3%A1%20Gabe!%20Fiz%20o%20quiz%20da%20LexiQuest%20e%20o%20resultado%20indicou%20n%C3%ADvel%20C1.%20Podemos%20conversar%20sobre%20mentoria%3F" target="_blank" rel="noopener noreferrer" class="button is-secondary" style="text-decoration: none; padding: 16px 28px;">
                 <span class="button_text">Conversar com Gabe sobre Mentoria &rarr;</span>
               </a>
@@ -1934,9 +1937,9 @@
           <!-- Noscript fallback -->
           <noscript>
             <div style="margin-top: 24px; padding: 20px; background: rgba(88,242,127,0.06); border: 1px solid rgba(88,242,127,0.2); border-radius: 8px; text-align: center;">
-              <p style="font-size: 15px; color: #e5e9ec; margin-bottom: 12px;">O quiz diagnóstico precisa de JavaScript habilitado.</p>
-              <p style="font-size: 14px; color: #a4b3bf; margin-bottom: 16px;">Fale diretamente com o Gabe pelo WhatsApp — ele descobre seu Portal em 5 minutos de conversa:</p>
-              <a href="https://wa.me/5511967239791?text=Ol%C3%A1%20Gabe!%20Vi%20a%20LexiQuest%20e%20quero%20descobrir%20meu%20Portal%20e%20garantir%20uma%20vaga%20na%20Turma%20Alpha." target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #58f27f; color: #0b0d0e; padding: 14px 24px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 15px;">Falar com o Gabe no WhatsApp →</a>
+              <p style="font-size: 15px; color: var(--lq-text-1); margin-bottom: 12px;">O quiz diagnóstico precisa de JavaScript habilitado.</p>
+              <p style="font-size: 14px; color: var(--lq-text-2); margin-bottom: 16px;">Fale diretamente com o Gabe pelo WhatsApp — ele descobre seu Portal em 5 minutos de conversa:</p>
+              <a href="https://wa.me/5511967239791?text=Ol%C3%A1%20Gabe!%20Vi%20a%20LexiQuest%20e%20quero%20descobrir%20meu%20Portal%20e%20garantir%20uma%20vaga%20na%20Turma%20Alpha." target="_blank" rel="noopener noreferrer" style="display: inline-block; background: var(--lq-brand); color: var(--lq-bg); padding: 14px 24px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 15px;">Falar com o Gabe no WhatsApp →</a>
             </div>
           </noscript>
         </div>
@@ -1947,25 +1950,25 @@
     <section id="reserva-direta" class="section is-bg-secondary" style="border-top: 1px solid rgba(88,242,127,0.1);">
       <div class="w-layout-blockcontainer container w-container">
         <div class="inner-container_center" style="max-width: 600px; margin: 0 auto; text-align: center;">
-          <div class="display-subtitle" style="color: #f5b955;">Para quem já decidiu</div>
+          <div class="display-subtitle" style="color: var(--lq-xp);">Para quem já decidiu</div>
           <h2 class="display-6" style="margin-top: 8px; margin-bottom: 12px;">Reservar minha vaga direto</h2>
-          <p style="font-size: 16px; color: #a4b3bf; margin-bottom: 28px; line-height: 1.6; max-width: 50ch; margin-left: auto; margin-right: auto;">Sem o quiz. O Gabe descobre seu Portal na conversa e confirma se a Turma Alpha é a melhor opção para você.</p>
+          <p style="font-size: 16px; color: var(--lq-text-2); margin-bottom: 28px; line-height: 1.6; max-width: 50ch; margin-left: auto; margin-right: auto;">Sem o quiz. O Gabe descobre seu Portal na conversa e confirma se a Turma Alpha é a melhor opção para você.</p>
           <div style="max-width: 440px; margin: 0 auto; text-align: left;">
-            <label for="reserva-nome" style="font-family: var(--font-mono); font-size: 12px; color: #a4b3bf; display: block; margin-bottom: 4px;">SEU NOME</label>
+            <label for="reserva-nome" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-2); display: block; margin-bottom: 4px;">SEU NOME</label>
             <input type="text" id="reserva-nome" class="quiz-input" placeholder="Ex: Maria Silva" autocomplete="name">
-            <label for="reserva-phone" style="font-family: var(--font-mono); font-size: 12px; color: #a4b3bf; display: block; margin-bottom: 4px;">SEU WHATSAPP COM DDD</label>
+            <label for="reserva-phone" style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-2); display: block; margin-bottom: 4px;">SEU WHATSAPP COM DDD</label>
             <input type="tel" id="reserva-phone" class="quiz-input" placeholder="Ex: (11) 98765-4321" autocomplete="tel" inputmode="tel">
-            <label style="display: flex; align-items: flex-start; gap: 12px; cursor: pointer; font-size: 13px; color: #a4b3bf; line-height: 1.5; margin-bottom: 20px;">
-              <input type="checkbox" id="reserva-consent" style="margin-top: 3px; accent-color: #58f27f; flex-shrink: 0;">
-              <span>Li a <a href="/privacidade" target="_blank" style="color: #58f27f;">Política de Privacidade</a> e aceito ser contatado pelo Gabe por WhatsApp.</span>
+            <label style="display: flex; align-items: flex-start; gap: 12px; cursor: pointer; font-size: 13px; color: var(--lq-text-2); line-height: 1.5; margin-bottom: 20px;">
+              <input type="checkbox" id="reserva-consent" style="margin-top: 3px; accent-color: var(--lq-brand); flex-shrink: 0;">
+              <span>Li a <a href="/privacidade" target="_blank" style="color: var(--lq-brand);">Política de Privacidade</a> e aceito ser contatado pelo Gabe por WhatsApp.</span>
             </label>
             <!-- Honeypot -->
             <input type="text" name="website2" id="reserva-honeypot" style="display:none;" tabindex="-1" autocomplete="off">
             <button type="button" id="btn-reserva-direta" class="button is-primary" style="width: 100%; border: none; cursor: pointer; padding: 16px;" aria-label="Reservar vaga direto com o Gabe">
               <span class="button_text">Falar com o Gabe e Reservar &rarr;</span>
-              <span class="button_circle" style="background-color: #58f27f;"></span>
+              <span class="button_circle" style="background-color: var(--lq-brand);"></span>
             </button>
-            <p style="font-family: var(--font-mono); font-size: 11px; color: #7f8a93; margin-top: 10px; text-align: center;">Sem pagamento agora. A vaga é confirmada na conversa.</p>
+            <p style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-text-3); margin-top: 10px; text-align: center;">Sem pagamento agora. A vaga é confirmada na conversa.</p>
           </div>
         </div>
       </div>
@@ -1975,9 +1978,9 @@
     <section id="faq" class="section is-bg-secondary">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="inner-container_center max-w-55ch">
-          <div class="display-subtitle" style="color: #58f27f;">Dúvidas Frequentes</div>
+          <div class="display-subtitle" style="color: var(--lq-brand);">Dúvidas Frequentes</div>
           <h2 class="display-6 mg-bottom-large">Tudo o que você precisa saber antes de entrar</h2>
-          <p class="paragraph-small" style="color: #a4b3bf; margin-top: -16px; margin-bottom: 40px;">
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 40px;">
             Respostas diretas e sem enrolação para as perguntas mais comuns sobre a Turma Alpha.
           </p>
         </div>
@@ -1990,7 +1993,7 @@
               <span class="faq-accordion-icon">+</span>
             </summary>
             <div class="faq-accordion-content">
-              Sim. O Portal 0 abre direto no ambiente de estudo, sem login e sem cartão. Não é um nível: é um primeiro contato prático com o método, em cerca de 15 minutos. <a href="https://lexi-moodle-docker-production.up.railway.app/course/view.php?id=7" target="_blank" rel="noopener" style="color: #58f27f;">Acessar o Portal 0 →</a>
+              Sim. O Portal 0 abre direto no ambiente de estudo, sem login e sem cartão. Não é um nível: é um primeiro contato prático com o método, em cerca de 15 minutos. <a href="https://lexi-moodle-docker-production.up.railway.app/course/view.php?id=7" target="_blank" rel="noopener" style="color: var(--lq-brand);">Acessar o Portal 0 →</a>
             </div>
           </details>
 
@@ -2140,45 +2143,45 @@
               <div style="margin-bottom: 12px;">
                 <img src="/synthetic/images/lexiquest_logo_white.png" alt="LexiQuest" style="height: 26px; width: auto; display: block;">
               </div>
-              <div style="font-family: var(--font-mono); font-size: 13px; font-weight: 600; color: #58f27f; margin-bottom: 8px;">TURMA ALPHA // PILOTO 2026</div>
-              <p style="font-size: 13px; color: #a4b3bf; line-height: 1.5;">
+              <div style="font-family: var(--font-mono); font-size: 13px; font-weight: 600; color: var(--lq-brand); margin-bottom: 8px;">TURMA ALPHA // PILOTO 2026</div>
+              <p style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5;">
                 Prática diária de voz com IA + 3 encontros semanais com o Gabe. Método focado em adultos que entendem inglês mas travam na fala.
               </p>
             </div>
 
             <div fade-in-300ms="" class="footer_nav-card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="footer_nav-card-dot"></div>
-              <div style="font-family: var(--font-mono); font-size: 16px; font-weight: 700; color: #ffffff; margin-bottom: 8px;">Degustação Aberta</div>
-              <p style="font-size: 13px; color: #a4b3bf; line-height: 1.5;">
+              <div style="font-family: var(--font-mono); font-size: 16px; font-weight: 700; color: var(--lq-text-1); margin-bottom: 8px;">Degustação Aberta</div>
+              <p style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5;">
                 Experimente o <strong>Portal 0 (O Prólogo)</strong> por 15 minutos no ambiente real do Moodle, sem cadastro e sem cartão de crédito.
               </p>
-              <a href="https://lexi-moodle-docker-production.up.railway.app/course/view.php?id=7" target="_blank" rel="noopener noreferrer" style="color: #58f27f; font-family: var(--font-mono); font-size: 12px; text-decoration: none; margin-top: 8px; display: inline-block;">Abrir Portal 0 &rarr;</a>
+              <a href="https://lexi-moodle-docker-production.up.railway.app/course/view.php?id=7" target="_blank" rel="noopener noreferrer" style="color: var(--lq-brand); font-family: var(--font-mono); font-size: 12px; text-decoration: none; margin-top: 8px; display: inline-block;">Abrir Portal 0 &rarr;</a>
             </div>
 
             <div fade-in-400ms="" class="footer_nav-card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
               <div class="footer_nav-card-dot"></div>
-              <div style="font-family: var(--font-mono); font-size: 16px; font-weight: 700; color: #ffffff; margin-bottom: 8px;">Contato & Suporte</div>
-              <p style="font-size: 13px; color: #a4b3bf; line-height: 1.5;">
+              <div style="font-family: var(--font-mono); font-size: 16px; font-weight: 700; color: var(--lq-text-1); margin-bottom: 8px;">Contato & Suporte</div>
+              <p style="font-size: 13px; color: var(--lq-text-2); line-height: 1.5;">
                 Fale diretamente com o Gabe no WhatsApp para dúvidas sobre vagas e matrícula na Turma Alpha.
               </p>
-              <a href="https://wa.me/5511967239791" target="_blank" rel="noopener noreferrer" style="color: #58f27f; font-family: var(--font-mono); font-size: 12px; text-decoration: none; margin-top: 8px; display: inline-block;">(11) 96723-9791 &rarr;</a>
+              <a href="https://wa.me/5511967239791" target="_blank" rel="noopener noreferrer" style="color: var(--lq-brand); font-family: var(--font-mono); font-size: 12px; text-decoration: none; margin-top: 8px; display: inline-block;">(11) 96723-9791 &rarr;</a>
             </div>
           </div>
         </div>
 
         <div class="footer_bottom-container" style="border-top: 1px solid rgba(255,255,255,0.06); padding-top: 24px; margin-top: 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
-          <div style="font-family: var(--font-mono); font-size: 11px; color: #7f8a93; line-height: 1.6;">
+          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-text-3); line-height: 1.6;">
             &copy; 2026 LexiQuest.<br>
-            [CONFIRMAR: Razão social e CNPJ] · <a href="mailto:[CONFIRMAR: e-mail de contato]" style="color: #7f8a93;">[CONFIRMAR: e-mail]</a>
+            [CONFIRMAR: Razão social e CNPJ] · <a href="mailto:[CONFIRMAR: e-mail de contato]" style="color: var(--lq-text-3);">[CONFIRMAR: e-mail]</a>
           </div>
           <div style="display: flex; gap: 20px; font-family: var(--font-mono); font-size: 12px; flex-wrap: wrap; justify-content: flex-end;">
-            <a href="#portal0" style="color: #58f27f; text-decoration: none;">Portal 0</a>
-            <a href="#quiz" style="color: #a4b3bf; text-decoration: none;">Quiz</a>
-            <a href="#faq" style="color: #a4b3bf; text-decoration: none;">FAQ</a>
-            <a href="#oferta" style="color: #a4b3bf; text-decoration: none;">Turma Alpha</a>
-            <a href="/privacidade" style="color: #7f8a93; text-decoration: none;">Privacidade</a>
-            <a href="/termos" style="color: #7f8a93; text-decoration: none;">Termos</a>
-            <a href="/reembolso" style="color: #7f8a93; text-decoration: none;">Reembolso</a>
+            <a href="#portal0" style="color: var(--lq-brand); text-decoration: none;">Portal 0</a>
+            <a href="#quiz" style="color: var(--lq-text-2); text-decoration: none;">Quiz</a>
+            <a href="#faq" style="color: var(--lq-text-2); text-decoration: none;">FAQ</a>
+            <a href="#oferta" style="color: var(--lq-text-2); text-decoration: none;">Turma Alpha</a>
+            <a href="/privacidade" style="color: var(--lq-text-3); text-decoration: none;">Privacidade</a>
+            <a href="/termos" style="color: var(--lq-text-3); text-decoration: none;">Termos</a>
+            <a href="/reembolso" style="color: var(--lq-text-3); text-decoration: none;">Reembolso</a>
           </div>
         </div>
       </div>
