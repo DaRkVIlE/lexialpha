@@ -100,6 +100,13 @@
   --_globals---overlay--purple-1: rgba(88, 242, 127, 0.05);
   --_globals---overlay--purple-2: rgba(88, 242, 127, 0.12);
   --_globals---colors--color-accent: var(--lq-brand);
+
+  /* ── WP8: Compactação de Espaçamento Vertical Webflow (-30% densidade) ── */
+  --section-spacing--spacing-padding-large: 3.5rem;    /* 56px (era 7.5rem / 120px) */
+  --section-spacing--spacing-padding-regular: 2.75rem;  /* 44px (era 5rem / 80px) */
+  --section-spacing--spacing-padding-small: 2rem;       /* 32px (era 3.5rem) */
+  --spacings--spacing-2xlarge: 2.25rem;                 /* 36px (era 3.5rem / 56px) */
+  --spacings--spacing-large: 1.5rem;                    /* 24px (era 2.5rem / 40px) */
 }
 
 /* ── Classes Utilitárias Globais LexiQuest ────────────────────────────── */

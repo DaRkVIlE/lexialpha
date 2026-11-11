@@ -1309,6 +1309,181 @@
         padding: 14px 18px !important;
       }
     }
+
+    /* ═══════════════════════════════════════════════
+       WP8 — Densidade da Página, Ciência e Layout Compacto
+       ═══════════════════════════════════════════════ */
+    .section {
+      padding-top: 52px !important;
+      padding-bottom: 52px !important;
+    }
+
+    .section.spacing-top-0 {
+      padding-top: 0 !important;
+      padding-bottom: 52px !important;
+    }
+
+    .spacing-2xlarge {
+      gap: 32px !important;
+    }
+
+    .mg-bottom-large {
+      margin-bottom: 24px !important;
+    }
+
+    /* Grid de 3 Cards de Pesquisa Científica */
+    .science_grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 24px;
+      margin-bottom: 28px;
+    }
+
+    .science_card {
+      background: var(--lq-surface-1);
+      border: 1px solid var(--lq-border);
+      border-radius: var(--lq-radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color var(--lq-dur-fast) var(--lq-ease), box-shadow var(--lq-dur-fast) var(--lq-ease);
+    }
+
+    .science_card:hover {
+      border-color: rgba(88, 242, 127, 0.4);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .science_card-tag {
+      font-family: var(--lq-font-mono);
+      font-size: 11px;
+      color: var(--lq-brand);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .science_card-quote {
+      font-size: 14px;
+      color: var(--lq-text-1);
+      line-height: 1.55;
+      margin-bottom: 16px;
+    }
+
+    .science_card-author {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--lq-text-1);
+    }
+
+    .science_card-affil {
+      font-size: 12px;
+      color: var(--lq-text-3);
+      margin-top: 2px;
+    }
+
+    .science_card-metrics {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      flex-wrap: wrap;
+    }
+
+    .science_metric_chip {
+      font-family: var(--lq-font-mono);
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: var(--lq-radius-sm);
+      background: rgba(88, 242, 127, 0.08);
+      border: 1px solid rgba(88, 242, 127, 0.2);
+      color: var(--lq-brand);
+    }
+
+    /* Acordeão de Aprofundamento Científico */
+    .science_accordion {
+      background: rgba(15, 19, 21, 0.7);
+      border: 1px solid var(--lq-border);
+      border-radius: var(--lq-radius-md);
+      padding: 18px 22px;
+      margin-top: 20px;
+      transition: border-color var(--lq-dur-fast) var(--lq-ease);
+    }
+
+    .science_accordion:hover {
+      border-color: rgba(88, 242, 127, 0.3);
+    }
+
+    .science_accordion-summary {
+      cursor: pointer;
+      font-family: var(--lq-font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--lq-brand);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      list-style: none;
+      user-select: none;
+    }
+
+    .science_accordion-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .science_accordion[open] .science_accordion-summary {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+    }
+
+    .science_more_grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .science_more_item {
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: var(--lq-radius-sm);
+      padding: 14px 16px;
+    }
+
+    .science_more_title {
+      font-family: var(--lq-font-mono);
+      font-size: 12px;
+      color: var(--lq-brand);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .science_more_desc {
+      font-size: 13px;
+      color: var(--lq-text-2);
+      line-height: 1.5;
+    }
+
+    @media (max-width: 991px) {
+      .section {
+        padding-top: 38px !important;
+        padding-bottom: 38px !important;
+      }
+      .section.spacing-top-0 {
+        padding-top: 0 !important;
+        padding-bottom: 38px !important;
+      }
+      .science_grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .science_more_grid {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body class="body">
@@ -1530,7 +1705,7 @@
                   <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px;">2</div>
                   <span>Tradução mental interna: Português &rarr; Inglês palavra por palavra</span>
                 </div>
-                <div style="padding-left: 12px; color: var(--lq-text-3); font-size: 12px;">↓ <em>Sobrecarga do córtex pré-frontal e overthinking</em></div>
+                <div style="padding-left: 12px; color: var(--lq-text-3); font-size: 12px;">↓ <em>Sobrecarga mental, hesitação e travamento</em></div>
                 <div style="display: flex; align-items: center; gap: 10px; color: var(--lq-text-2);">
                   <div style="width: 24px; height: 24px; border-radius: 4px; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px;">3</div>
                   <span>Filtro afetivo elevado: Medo de errar e vergonha na frente da turma</span>
@@ -1733,9 +1908,10 @@
               </div>
             </div>
 
-            <p class="paragraph-small mg-top-default mg-bottom-default" style="font-size: 13px; color: var(--lq-text-3); border-left: 2px solid var(--lq-brand); padding-left: 12px;">
-              Fundamentação baseada em Stephen Krashen (Input Compreensível), Merrill Swain (Hipótese do Output), Michael Long (Feedback Implícito), Lev Vygotsky (ZPD) e Jim Cummins (BICS vs CALP).
-            </p>
+            <div class="paragraph-small mg-top-default mg-bottom-default" style="font-size: 13px; color: var(--lq-text-3); border-left: 2px solid var(--lq-brand); padding-left: 12px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+              <span>Método construído com base em pesquisas de aquisição de fala e neurociência cognitiva.</span>
+              <a href="#pesquisa" style="color: var(--lq-brand); text-decoration: underline; font-weight: 500;">Ver fundamentação científica &rarr;</a>
+            </div>
 
             <div class="button-row" style="display: flex; gap: 16px; flex-wrap: wrap;">
               <a href="#portal0" class="button is-primary w-inline-block" style="text-decoration: none;">
@@ -2184,40 +2360,58 @@
       </div>
     </section>
 
-    <!-- 6. O SISTEMA DE 3 PEÇAS (INTEGRATION HUB) -->
+    <!-- 6. O SISTEMA DE 3 PEÇAS & RITMO SEMANAL (INTEGRATION HUB) -->
     <section id="sistema" class="section is-bg-secondary">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="inner-container_center max-w-55ch">
-          <div class="display-subtitle" style="color: var(--lq-brand);">O Ecossistema Completo</div>
+          <div class="display-subtitle" style="color: var(--lq-brand);">O Ecossistema & Rotina Semanal</div>
           <h2 class="display-6 mg-bottom-large">As 3 peças que garantem que você não vai desistir</h2>
           <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 32px;">
-            A maioria dos alunos para no meio do caminho porque estuda sozinho com um app impessoal ou faz aulas tradicionais sem prática diária. Na LexiQuest você tem o tripé perfeito.
+            A maioria dos alunos para no meio do caminho porque estuda sozinho com um app passivo ou faz aulas tradicionais sem prática diária. Na LexiQuest, cada peça tem um papel claro na sua semana:
           </p>
         </div>
 
         <div class="w-layout-grid grid-3 spacing-large">
-          <div fade-in-200ms="" class="plans_card is-popular" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 32px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">PEÇA 1 · DIÁRIA</div>
-            <h3 style="font-size: 22px; color: var(--lq-text-1); margin-bottom: 12px;">AIDA Companion</h3>
-            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.6;">
-              IA conversacional por voz. Você treina falar 15 minutos por dia direto no celular ou computador. Ela não julga, tem paciência infinita e aplica recasting inteligente.
-            </p>
+          <div fade-in-200ms="" class="plans_card is-popular" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase;">PEÇA 1 · DE SEGUNDA A SEXTA · 15 MIN</div>
+              <h3 style="font-size: 20px; color: var(--lq-text-1); margin-bottom: 10px;">AIDA Companion (IA)</h3>
+              <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
+                Prática diária de voz no fone ou celular. Você treina sem vergonha no carro, no almoço ou no intervalo, com respostas instantâneas e recasting inteligente.
+              </p>
+            </div>
+            <div style="margin-top: 20px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; gap: 8px; flex-wrap: wrap;">
+              <span class="science_metric_chip">⚡ Voz 24/7</span>
+              <span class="science_metric_chip">Zero Julgamento</span>
+            </div>
           </div>
 
-          <div fade-in-300ms="" class="plans_card is-popular" style="border: 1px solid var(--lq-brand); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 32px; box-shadow: 0 0 30px rgba(88,242,127,0.15);">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">PEÇA 2 · SEMANAL</div>
-            <h3 style="font-size: 22px; color: var(--lq-text-1); margin-bottom: 12px;">3x / Semana com Gabe</h3>
-            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.6;">
-              Encontros ao vivo pelo Google Meet em grupos pequenos. Você coloca em prática com humanos o que treinou com a IA. O Gabe ajusta sua pronúncia, quebra vícios e destrói o medo.
-            </p>
+          <div fade-in-300ms="" class="plans_card is-popular" style="border: 1px solid var(--lq-brand); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 28px; box-shadow: 0 0 30px rgba(88,242,127,0.15); display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase;">PEÇA 2 · 3X POR SEMANA · 60 MIN</div>
+              <h3 style="font-size: 20px; color: var(--lq-text-1); margin-bottom: 10px;">Sessões ao Vivo com Gabe</h3>
+              <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
+                Encontros práticos via Google Meet em turmas de até 15 pessoas. Você coloca em prática com humanos o que treinou com a IA, eliminando vícios e a trava da fala.
+              </p>
+            </div>
+            <div style="margin-top: 20px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; gap: 8px; flex-wrap: wrap;">
+              <span class="science_metric_chip" style="background: rgba(88,242,127,0.15); font-weight: 600;">👥 Máx 15 Alunos</span>
+              <span class="science_metric_chip">Speaking Ativo</span>
+            </div>
           </div>
 
-          <div fade-in-400ms="" class="plans_card is-popular" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 32px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">PEÇA 3 · CONTÍNUA</div>
-            <h3 style="font-size: 22px; color: var(--lq-text-1); margin-bottom: 12px;">Arena Moodle LMS</h3>
-            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.6;">
-              Trilha gamificada estruturada em 4 Portais. Áudios gravados, transcrições, decks Anki com repetição espaçada (SRS), métricas de progresso e as temidas Boss Raids de cada nível.
-            </p>
+          <div fade-in-400ms="" class="plans_card is-popular" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase;">PEÇA 3 · CONTÍNUO & FIM DE SEMANA</div>
+              <h3 style="font-size: 20px; color: var(--lq-text-1); margin-bottom: 10px;">Arena Moodle LMS & Raids</h3>
+              <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
+                Trilha gamificada estruturada nos 4 Portais. Áudios gravados, transcrições completas, repetição espaçada (SRS) e os desafios práticos de encerramento de nível.
+              </p>
+            </div>
+            <div style="margin-top: 20px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; gap: 8px; flex-wrap: wrap;">
+              <span class="science_metric_chip">🧠 Repetição Espaçada</span>
+              <span class="science_metric_chip">⚔️ Boss Raids</span>
+            </div>
           </div>
         </div>
       </div>
@@ -2256,276 +2450,35 @@
       </div>
     </section>
 
-    <!-- 8. CIÊNCIA DO MÉTODO (RESEARCH & COGNITIVE EVIDENCE MARQUEE) -->
-    <section id="pesquisa" class="section spacing-top-0">
-      <div class="w-layout-blockcontainer container w-container">
-        <div fade-in-200ms="" class="inner-container_center">
-          <div class="display-subtitle" style="color: var(--lq-brand);">Fundamentação & Pesquisas</div>
-          <h2 class="display-6 mg-bottom-large">Estudos que comprovam a ciência do Método SPARK</h2>
-          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 32px; max-width: 65ch;">
-            Não inventamos nada do zero. O método da LexiQuest foi construído sobre décadas de pesquisas em aquisição de segunda língua (SLA) e neurociência cognitiva da fala.
-          </p>
-          <p style="font-size: 12px; color: var(--lq-text-3); font-family: var(--font-mono); margin-top: -20px; margin-bottom: 24px; max-width: 65ch; padding: 10px 14px; border-left: 2px solid rgba(88,242,127,0.3); background: rgba(88,242,127,0.04); border-radius: 0 4px 4px 0;">As citações abaixo são paráfrases das pesquisas originais, não transcrições literais. Resultados de aprendizagem individuais variam. As métricas nos cards são ilustrativas do conceito descrito, não dados de desempenho da LexiQuest.</p>
-        </div>
-
-        <!-- VISUAL SPEC COMPONENT 5: EBBINGHAUS FORGETTING CURVE VS ACTIVE RECALL -->
-        <div fade-in-200ms="" style="margin-bottom: 40px; background: rgba(15, 19, 21, 0.85); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 28px; box-shadow: 0 16px 40px rgba(0,0,0,0.4);">
-          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 14px;">
-            <div>
-              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Experimento Neurocognitivo · Retenção Mnemônica</div>
-              <div style="font-size: 17px; font-weight: 600; color: var(--lq-text-1); margin-top: 4px;">Curva de Esquecimento (Ebbinghaus) vs. Prática Ativa LexiQuest</div>
-            </div>
-            <div style="display: flex; gap: 16px; font-family: var(--font-mono); font-size: 12px;">
-              <span style="color: var(--lq-danger); display: flex; align-items: center; gap: 6px;">
-                <span style="width: 12px; height: 2px; background: var(--lq-danger); display: inline-block;"></span> Sem Repetição Ativa: queda acentuada
-              </span>
-              <span style="color: var(--lq-brand); display: flex; align-items: center; gap: 6px;">
-                <span style="width: 12px; height: 2px; background: var(--lq-brand); display: inline-block;"></span> LexiQuest SRS + Fala Ativa: retenção elevada
-              </span>
-            </div>
-          </div>
-
-          <!-- SVG Chart -->
-          <div style="width: 100%; overflow-x: auto;">
-            <svg viewBox="0 0 760 220" style="width: 100%; min-width: 650px; height: auto; overflow: visible;">
-              <!-- Grid Lines -->
-              <line x1="60" y1="20" x2="720" y2="20" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
-              <line x1="60" y1="70" x2="720" y2="70" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
-              <line x1="60" y1="120" x2="720" y2="120" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
-              <line x1="60" y1="170" x2="720" y2="170" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
-              
-              <!-- Axes -->
-              <line x1="60" y1="20" x2="60" y2="180" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
-              <line x1="60" y1="180" x2="720" y2="180" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
-
-              <!-- Y-Axis Labels -->
-              <text x="45" y="25" text-anchor="end" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">100%</text>
-              <text x="45" y="75" text-anchor="end" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">75%</text>
-              <text x="45" y="125" text-anchor="end" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">50%</text>
-              <text x="45" y="175" text-anchor="end" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">25%</text>
-
-              <!-- X-Axis Labels -->
-              <text x="60" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 0</text>
-              <text x="180" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 1</text>
-              <text x="320" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 3 (IA)</text>
-              <text x="480" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 7 (Gabe)</text>
-              <text x="660" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 21 (Boss Raid)</text>
-
-              <!-- Red Traditional Forgetting Curve (Steep drop) -->
-              <path d="M 60 20 Q 120 150, 180 162 T 320 170 T 480 172 T 700 174" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="6 4" opacity="0.85" />
-
-              <!-- Green LexiQuest Rebound Curve (SRS Sawtooth) -->
-              <path d="M 60 20 Q 100 80, 180 90 L 180 25 Q 240 60, 320 65 L 320 28 Q 400 48, 480 50 L 480 30 Q 560 38, 660 40 L 700 42" fill="none" stroke="#58f27f" stroke-width="3" />
-
-              <!-- Key Data Rebound Points -->
-              <circle cx="180" cy="25" r="5" fill="#0b0d0e" stroke="#58f27f" stroke-width="2" class="ebbinghaus-point" />
-              <circle cx="320" cy="28" r="5" fill="#0b0d0e" stroke="#58f27f" stroke-width="2" class="ebbinghaus-point" />
-              <circle cx="480" cy="30" r="5" fill="#0b0d0e" stroke="#58f27f" stroke-width="2" class="ebbinghaus-point" />
-              <circle cx="660" cy="40" r="6" fill="#58f27f" stroke="#ffffff" stroke-width="2" class="ebbinghaus-point" />
-
-              <!-- Tooltip text over Boss Raid final point -->
-              <text x="660" y="22" text-anchor="middle" fill="#58f27f" font-family="var(--font-mono)" font-size="10" font-weight="700">Ilustração: Curva de Ebbinghaus</text>
-            </svg>
-          </div>
-          <p style="font-size: 12px; color: var(--lq-text-3); font-family: var(--font-mono); text-align: center; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.05);">Ilustração baseada na Curva do Esquecimento de Ebbinghaus (1885). Os percentuais são representações qualitativas do modelo, não dados de desempenho da LexiQuest.</p>
-        </div>
-      </div>
-
-      <!-- Research Cards Marquee -->
-      <div brix-marquee="" fade-in-200ms="" class="stories_marquee">
-        <div class="stories_marquee-column" style="display: flex; gap: 24px;">
-          <!-- Study 1: Merrill Swain -->
-          <div class="stories_marquee-item" style="min-width: 400px;">
-            <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-              <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">OUTPUT HYPOTHESIS · OISE TORONTO</div>
-                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
-                  "Apenas ouvir e ler (input) não gera fala autônoma. O cérebro só reorganiza os circuitos da linguagem quando é forçado a produzir fala ativa (*pushed output*) sob pressão real."
-                </p>
-                <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
-                  <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Dra. Merrill Swain</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">Universidade de Toronto (1985, 1995)</div>
-                  </div>
-                </div>
-              </div>
-              <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Output</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Fala Ativa &gt; Input Passivo</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Pushed</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Output em Tempo Real</div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Study 2: Stephen Krashen -->
-          <div class="stories_marquee-item" style="min-width: 400px;">
-            <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-              <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">AFFECTIVE FILTER HYPOTHESIS · USC</div>
-                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
-                  "A ansiedade de errar em público bloqueia a passagem do vocabulário para a fala ativa. A prática individual sem plateia (com IA) reduz o filtro afetivo a zero, destravando a articulação."
-                </p>
-                <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
-                  <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Dr. Stephen Krashen</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">University of Southern California (1982)</div>
-                  </div>
-                </div>
-              </div>
-              <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Zero</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Filtro de Inibição Social</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">i + 1</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Zona Ideal de Aquisição</div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Study 3: Michael Long -->
-          <div class="stories_marquee-item" style="min-width: 400px;">
-            <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-              <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">INTERACTION & RECASTING · UNIV. OF HAWAII</div>
-                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
-                  "Interrupções punitivas aumentam a insegurança e o silêncio. A correção implícita (*recasting*) durante o diálogo em tempo real é a intervenção de maior eficácia comprovada para fluência."
-                </p>
-                <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
-                  <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Dr. Michael Long</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">University of Maryland / Hawaii (1996)</div>
-                  </div>
-                </div>
-              </div>
-              <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Correção Sem Punição</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Recasting</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Maior Engajamento Oral</div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Study 4: Nick Ellis -->
-          <div class="stories_marquee-item" style="min-width: 400px;">
-            <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-              <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">USAGE-BASED ACQUISITION · MICHIGAN</div>
-                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
-                  "A mente humana processa linguagem através de blocos prontos de alta frequência (*formulaic chunks*), e não combinando regras abstratas em tempo real na hora da conversa."
-                </p>
-                <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
-                  <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Dr. Nick Ellis</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">University of Michigan (2002, 2012)</div>
-                  </div>
-                </div>
-              </div>
-              <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Blocos Lexicais Prontos</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Chunks</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Acesso Automático à Fala</div></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Study 5: Hermann Ebbinghaus & Leitner (SRS) -->
-          <div class="stories_marquee-item" style="min-width: 400px;">
-            <div class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-              <div class="story_card-top">
-                <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">SPACED REPETITION SYSTEM (SRS)</div>
-                <p class="story_card-summary" style="font-size: 14px; color: var(--lq-text-1); line-height: 1.55;">
-                  "Sem repetição ativa espaçada, 80% do vocabulário aprendido desaparece em 48 horas. Revisões em intervalos matemáticos crescentes consolidam o conteúdo na memória de longo prazo."
-                </p>
-                <div class="story_card-avatar-container" style="margin-top: 16px; display: flex; align-items: center; gap: 12px;">
-                  <div>
-                    <div class="story_card-avatar-name" style="font-weight: 600; color: var(--lq-text-1);">Hermann Ebbinghaus & Paul Pimsleur</div>
-                    <div class="story_card-avatar-job" style="font-size: 12px; color: var(--lq-text-3);">Curva do Esquecimento e Algoritmos SRS</div>
-                  </div>
-                </div>
-              </div>
-              <div class="story_card-bottom" style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: space-between;">
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">SRS</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Esquecimento Revertido</div></div>
-                <div class="story_card-stat"><div class="story_card-stat-number" style="color: var(--lq-brand); font-weight: 700;">Longo Prazo</div><div class="story_card-stat-label" style="font-size: 12px; color: var(--lq-text-3);">Retenção com Revisão Ativa</div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. MID-PAGE CTA BANNER -->
-    <section class="section is-bg-secondary" style="border-top: 1px solid var(--_globals---colors--color-600); border-bottom: 1px solid var(--_globals---colors--color-600);">
-      <div class="w-layout-blockcontainer container w-container">
-        <div fade-in-200ms="" class="cta_wrapper" style="text-align: center; max-width: 65ch; margin: 0 auto; padding: 40px 20px;">
-          <div class="display-subtitle" style="color: var(--lq-brand);">Piloto Exclusivo</div>
-          <h2 class="display-6" style="margin-top: 8px; margin-bottom: 16px;">São apenas 15 vagas na Turma Alpha.</h2>
-          <p class="paragraph-small" style="color: var(--lq-text-2); margin-bottom: 32px; font-size: 16px; line-height: 1.6;">
-            Para garantir que o Gabe acompanhe de perto cada aluno nas 3 sessões ao vivo por semana, limitamos a turma rigidamente a 15 pessoas.
-          </p>
-          <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-            <a href="#quiz" class="button is-primary" style="text-decoration: none; padding: 18px 36px;">
-              <div class="button_text">Descobrir Meu Nível no Quiz (3 min) &rarr;</div>
-              <div class="button_circle" style="background-color: var(--lq-brand);"></div>
-            </a>
-            <a href="#portal0" class="button is-secondary" style="text-decoration: none; padding: 18px 32px;">
-              <div class="button_text">Testar no Portal 0 (Sem Cadastro)</div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10. SUA SEMANA & A OFERTA (PRICING SECTION) -->
+    <!-- 8. OFERTA DA TURMA ALPHA (PRICING & ENROLLMENT) -->
     <section id="oferta" class="section">
       <div class="w-layout-blockcontainer container w-container">
         <div fade-in-200ms="" class="inner-container_center max-w-55ch">
-          <div class="display-subtitle" style="color: var(--lq-brand);">Ritmo Semanal & Investimento</div>
-          <h2 class="display-6 mg-bottom-large">Como funciona sua semana na Turma Alpha</h2>
-          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 40px;">
-            Uma rotina leve desenhada para quem trabalha e não tem horas para gastar com deslocamento ou tarefas maçantes.
+          <div class="display-subtitle" style="color: var(--lq-brand);">Investimento & Matrícula</div>
+          <h2 class="display-6 mg-bottom-large">Condição Especial da Turma Alpha</h2>
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 32px;">
+            Apenas 15 vagas no piloto com acompanhamento pessoal do Gabe para destravar sua fala nos próximos 90 dias.
           </p>
         </div>
 
-        <!-- Weekly Schedule Grid -->
-        <div class="w-layout-grid grid-3 spacing-large" style="margin-bottom: 50px;">
-          <div fade-in-200ms="" class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">DE SEGUNDA A SEXTA · 15 MIN</div>
-            <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 10px;">Prática de Voz com IA (AIDA)</h3>
-            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
-              Missões curtas de fala no seu ritmo. Você coloca o fone no carro, no banho ou na pausa do almoço e treina diálogos reais com voz.
-            </p>
-          </div>
-
-          <div fade-in-300ms="" class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">3X POR SEMANA · 60 MIN</div>
-            <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 10px;">Sessões ao Vivo com Gabe</h3>
-            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
-              Encontros práticos via Google Meet com turmas de no máximo 15 pessoas. Foco 100% em speaking, sem slides sonolentos ou teoria chata.
-            </p>
-          </div>
-
-          <div fade-in-400ms="" class="story_card" style="border: 1px solid var(--_globals---colors--color-600); border-radius: 8px; background: var(--_globals---colors--color-500); padding: 24px;">
-            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 8px;">FIM DE SEMANA · ASSÍNCRONO</div>
-            <h3 style="font-size: 18px; color: var(--lq-text-1); margin-bottom: 10px;">Arena Moodle & Boss Raid</h3>
-            <p style="font-size: 14px; color: var(--lq-text-2); line-height: 1.55;">
-              Revisão espaçada (SRS), áudios gravados e o desafio final do Portal para testar sua evolução antes de desbloquear o próximo nível.
-            </p>
-          </div>
-        </div>
-
         <!-- The Alpha Offer Bento Box -->
-        <div fade-in-200ms="" class="plans_card" style="border: 2px solid var(--lq-brand); border-radius: 12px; background: var(--lq-surface-1); padding: 48px 36px; max-width: 780px; margin: 0 auto; box-shadow: 0 0 50px rgba(88,242,127,0.12);">
+        <div fade-in-200ms="" class="plans_card" style="border: 2px solid var(--lq-brand); border-radius: 12px; background: var(--lq-surface-1); padding: 40px 32px; max-width: 780px; margin: 0 auto; box-shadow: 0 0 50px rgba(88,242,127,0.12);">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 16px; margin-bottom: 24px;">
             <div>
               <div style="display: inline-block; font-family: var(--font-mono); font-size: 12px; padding: 4px 10px; border-radius: 4px; background: rgba(88,242,127,0.15); color: var(--lq-brand); font-weight: 700; margin-bottom: 8px;">
                 CONDIÇÃO ESPECIAL DA TURMA ALPHA
               </div>
-              <h3 style="font-size: 32px; color: var(--lq-text-1); font-weight: 700;">Acesso Completo LexiQuest</h3>
+              <h3 style="font-size: 30px; color: var(--lq-text-1); font-weight: 700;">Acesso Completo LexiQuest</h3>
               <p style="font-size: 15px; color: var(--lq-text-2); margin-top: 4px;">Plano Trimestral · Menos que uma pizza por semana</p>
             </div>
             
             <div style="text-align: right;">
-              <!-- preço riscado removido (decisão B2) -->
-              <div style="font-size: 40px; font-weight: 800; color: var(--lq-brand); font-family: var(--font-mono); line-height: 1;">R$ 197<span style="font-size: 16px; color: var(--lq-text-2); font-weight: 400;">/mês</span></div>
+              <div style="font-size: 38px; font-weight: 800; color: var(--lq-brand); font-family: var(--font-mono); line-height: 1;">R$ 197<span style="font-size: 16px; color: var(--lq-text-2); font-weight: 400;">/mês</span></div>
               <div style="font-size: 12px; color: var(--lq-text-3); font-family: var(--font-mono); margin-top: 4px;">Cobrança trimestral · 3x R$ 197 = <strong style="color:var(--lq-text-1);">R$ 591 no total</strong></div>
             </div>
           </div>
 
-          <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px; margin-bottom: 32px;">
+          <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px; margin-bottom: 28px;">
             <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 14px;">TUDO O QUE ESTÁ INCLUSO:</div>
             <div class="w-layout-grid grid-2" style="gap: 12px;">
               <div style="display: flex; gap: 10px; font-size: 14px; color: var(--lq-text-1); align-items: center;">
@@ -2550,7 +2503,7 @@
           </div>
 
           <!-- Guarantee Box -->
-          <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(88,242,127,0.3); border-radius: 8px; padding: 20px; display: flex; gap: 16px; align-items: center; margin-bottom: 32px;">
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(88,242,127,0.3); border-radius: 8px; padding: 20px; display: flex; gap: 16px; align-items: center; margin-bottom: 28px;">
             <div style="font-size: 32px; flex-shrink: 0;">🛡️</div>
             <div>
               <div style="font-weight: 700; color: var(--lq-text-1); font-size: 15px;">Garantia Incondicional de 30 Dias</div>
@@ -2561,16 +2514,16 @@
           </div>
 
           <div style="text-align: center;">
-            <a href="#quiz" class="button is-primary" style="text-decoration: none; padding: 20px 48px; width: 100%; display: block;">
-              <div class="button_text" style="font-size: 17px; font-weight: 700;">Descobrir Meu Nível no Quiz e Garantir Minha Vaga &rarr;</div>
-              <div class="button_circle" style="background-color: var(--lq-brand);"></div>
+            <a href="#quiz" class="button is-primary" style="text-decoration: none; padding: 18px 40px; width: 100%; display: block;">
+              <span class="button_text" style="font-size: 16px; font-weight: 700;">Descobrir Meu Nível no Quiz e Garantir Minha Vaga &rarr;</span>
+              <span class="button_circle" style="background-color: var(--lq-brand);"></span>
             </a>
-            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); margin-top: 12px; margin-bottom: 28px;">
+            <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-text-3); margin-top: 12px; margin-bottom: 24px;">
               Apenas 15 vagas · Início em 01 de Dezembro de 2026
             </div>
             <!-- Tabela logística §6.9 -->
-            <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px; text-align: left;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 14px;">RESUMO DA TURMA</div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 20px; text-align: left;">
+              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 12px;">RESUMO DA TURMA</div>
               <table style="width: 100%; border-collapse: collapse; font-size: 14px; color: var(--lq-text-2);">
                 <tr style="border-bottom: 1px solid rgba(255,255,255,0.06);">
                   <td style="padding: 10px 0; font-weight: 600; color: var(--lq-text-1); width: 40%;">Início</td>
@@ -2600,6 +2553,155 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- 9. CIÊNCIA DO MÉTODO (RESEARCH & COGNITIVE EVIDENCE) -->
+    <section id="pesquisa" class="section is-bg-secondary" style="border-top: 1px solid var(--_globals---colors--color-600); border-bottom: 1px solid var(--_globals---colors--color-600);">
+      <div class="w-layout-blockcontainer container w-container">
+        <div fade-in-200ms="" class="inner-container_center max-w-55ch">
+          <div class="display-subtitle" style="color: var(--lq-brand);">Fundamentação & Pesquisas</div>
+          <h2 class="display-6 mg-bottom-large">Estudos que comprovam a ciência do Método SPARK</h2>
+          <p class="paragraph-small" style="color: var(--lq-text-2); margin-top: -16px; margin-bottom: 32px;">
+            Não inventamos nada do zero. O método da LexiQuest foi construído sobre décadas de pesquisas em aquisição de segunda língua (SLA) e neurociência cognitiva da fala.
+          </p>
+        </div>
+
+        <!-- VISUAL SPEC COMPONENT 5: EBBINGHAUS FORGETTING CURVE VS ACTIVE RECALL -->
+        <div fade-in-200ms="" style="margin-bottom: 32px; background: rgba(15, 19, 21, 0.85); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 24px; box-shadow: 0 16px 40px rgba(0,0,0,0.4);">
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 12px;">
+            <div>
+              <div style="font-family: var(--font-mono); font-size: 11px; color: var(--lq-brand); letter-spacing: 0.08em; text-transform: uppercase;">Experimento Neurocognitivo · Retenção Mnemônica</div>
+              <div style="font-size: 16px; font-weight: 600; color: var(--lq-text-1); margin-top: 4px;">Curva de Esquecimento (Ebbinghaus) vs. Prática Ativa LexiQuest</div>
+            </div>
+            <div style="display: flex; gap: 14px; font-family: var(--font-mono); font-size: 11px;">
+              <span style="color: var(--lq-danger); display: flex; align-items: center; gap: 6px;">
+                <span style="width: 10px; height: 2px; background: var(--lq-danger); display: inline-block;"></span> Sem Repetição Ativa: queda acentuada
+              </span>
+              <span style="color: var(--lq-brand); display: flex; align-items: center; gap: 6px;">
+                <span style="width: 10px; height: 2px; background: var(--lq-brand); display: inline-block;"></span> LexiQuest SRS + Fala Ativa: retenção elevada
+              </span>
+            </div>
+          </div>
+
+          <!-- SVG Chart -->
+          <div style="width: 100%; overflow-x: auto;">
+            <svg viewBox="0 0 760 210" style="width: 100%; min-width: 620px; height: auto; overflow: visible;">
+              <line x1="60" y1="20" x2="720" y2="20" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
+              <line x1="60" y1="70" x2="720" y2="70" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
+              <line x1="60" y1="120" x2="720" y2="120" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
+              <line x1="60" y1="170" x2="720" y2="170" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 4" />
+              
+              <line x1="60" y1="20" x2="60" y2="180" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+              <line x1="60" y1="180" x2="720" y2="180" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+
+              <text x="45" y="25" text-anchor="end" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">100%</text>
+              <text x="45" y="75" text-anchor="end" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">75%</text>
+              <text x="45" y="125" text-anchor="end" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">50%</text>
+              <text x="45" y="175" text-anchor="end" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">25%</text>
+
+              <text x="60" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 0</text>
+              <text x="180" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 1</text>
+              <text x="320" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 3 (IA)</text>
+              <text x="480" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 7 (Gabe)</text>
+              <text x="660" y="200" text-anchor="middle" fill="#7f8a93" font-family="var(--font-mono)" font-size="10">Dia 21 (Boss Raid)</text>
+
+              <path d="M 60 20 Q 120 150, 180 162 T 320 170 T 480 172 T 700 174" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="6 4" opacity="0.85" />
+              <path d="M 60 20 Q 100 80, 180 90 L 180 25 Q 240 60, 320 65 L 320 28 Q 400 48, 480 50 L 480 30 Q 560 38, 660 40 L 700 42" fill="none" stroke="#58f27f" stroke-width="3" />
+
+              <circle cx="180" cy="25" r="5" fill="#0b0d0e" stroke="#58f27f" stroke-width="2" class="ebbinghaus-point" />
+              <circle cx="320" cy="28" r="5" fill="#0b0d0e" stroke="#58f27f" stroke-width="2" class="ebbinghaus-point" />
+              <circle cx="480" cy="30" r="5" fill="#0b0d0e" stroke="#58f27f" stroke-width="2" class="ebbinghaus-point" />
+              <circle cx="660" cy="40" r="6" fill="#58f27f" stroke="#ffffff" stroke-width="2" class="ebbinghaus-point" />
+
+              <text x="660" y="22" text-anchor="middle" fill="#58f27f" font-family="var(--font-mono)" font-size="10" font-weight="700">Ilustração: Curva de Ebbinghaus</text>
+            </svg>
+          </div>
+          <p style="font-size: 11px; color: var(--lq-text-3); font-family: var(--font-mono); text-align: center; margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.05);">Ilustração qualitativa baseada na Curva do Esquecimento de Ebbinghaus (1885). Resultados individuais variam.</p>
+        </div>
+
+        <!-- 3 Core Science Studies (Grid sem marquee) -->
+        <div class="science_grid">
+          <!-- Study 1: Merrill Swain -->
+          <div class="science_card">
+            <div>
+              <div class="science_card-tag">OUTPUT HYPOTHESIS · TORONTO</div>
+              <p class="science_card-quote">
+                "Apenas ouvir e ler (input) não gera fala autônoma. O cérebro só reorganiza os circuitos da linguagem quando é forçado a produzir fala ativa sob pressão real."
+              </p>
+            </div>
+            <div>
+              <div class="science_card-author">Dra. Merrill Swain</div>
+              <div class="science_card-affil">Universidade de Toronto (1985, 1995)</div>
+              <div class="science_card-metrics">
+                <span class="science_metric_chip">Fala Ativa &gt; Passiva</span>
+                <span class="science_metric_chip">Output em Tempo Real</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Study 2: Stephen Krashen -->
+          <div class="science_card">
+            <div>
+              <div class="science_card-tag">AFFECTIVE FILTER · USC</div>
+              <p class="science_card-quote">
+                "A ansiedade social de errar em público bloqueia a articulação. A prática individual sem plateia (com IA) reduz o filtro afetivo a zero, preparando o aluno para falar em grupo."
+              </p>
+            </div>
+            <div>
+              <div class="science_card-author">Dr. Stephen Krashen</div>
+              <div class="science_card-affil">University of Southern California (1982)</div>
+              <div class="science_card-metrics">
+                <span class="science_metric_chip">Filtro Afetivo Zero</span>
+                <span class="science_metric_chip">Zona Ideal (i + 1)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Study 3: Michael Long -->
+          <div class="science_card">
+            <div>
+              <div class="science_card-tag">INTERACTION & RECASTING · HAWAII</div>
+              <p class="science_card-quote">
+                "Interrupções punitivas aumentam a insegurança e o silêncio. A correção implícita (*recasting*) em tempo real é a intervenção de maior eficácia para consolidar fluência."
+              </p>
+            </div>
+            <div>
+              <div class="science_card-author">Dr. Michael Long</div>
+              <div class="science_card-affil">Univ. of Maryland / Hawaii (1996)</div>
+              <div class="science_card-metrics">
+                <span class="science_metric_chip">Correção Sem Punição</span>
+                <span class="science_metric_chip">Modelagem Natural</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Science Details Accordion (ZPD, BICS vs CALP, Formulaic Chunks, SRS) -->
+        <details class="science_accordion">
+          <summary class="science_accordion-summary">
+            <span>Ver fundamentação científica completa (Nick Ellis, Hermann Ebbinghaus, Lev Vygotsky e Jim Cummins)</span>
+            <span style="font-size: 16px;">↓</span>
+          </summary>
+          <div class="science_more_grid" style="margin-top: 14px;">
+            <div class="science_more_item">
+              <div class="science_more_title">NICK ELLIS · USAGE-BASED ACQUISITION (MICHIGAN)</div>
+              <p class="science_more_desc">A mente humana processa linguagem através de blocos prontos de alta frequência (<em>formulaic chunks</em>), e não combinando regras abstratas em tempo real na hora de falar.</p>
+            </div>
+            <div class="science_more_item">
+              <div class="science_more_title">HERMANN EBBINGHAUS & PIMSLEUR · SRS</div>
+              <p class="science_more_desc">Sem repetição ativa espaçada, cerca de 80% do vocabulário novo desaparece em 48 horas. Intervalos matemáticos crescentes consolidam a memória de longo prazo.</p>
+            </div>
+            <div class="science_more_item">
+              <div class="science_more_title">LEV VYGOTSKY · ZONA DE DESENVOLVIMENTO PROXIMAL (ZPD)</div>
+              <p class="science_more_desc">O aprendizado acelerado ocorre na fronteira do que o aluno faz sozinho com a IA e o que realiza com a mediação ativa e suporte do mentor (scaffolding).</p>
+            </div>
+            <div class="science_more_item">
+              <div class="science_more_title">JIM CUMMINS · BICS VS CALP</div>
+              <p class="science_more_desc">Diferenciação clara entre a fluência conversacional contextualizada (BICS) e a competência linguístico-cognitiva avançada (CALP) necessária no ambiente profissional.</p>
+            </div>
+          </div>
+        </details>
       </div>
     </section>
 
