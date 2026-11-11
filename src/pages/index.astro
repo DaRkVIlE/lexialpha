@@ -290,6 +290,327 @@
       border-top: 1px solid rgba(255,255,255,0.05);
       padding-top: 16px;
     }
+
+    /* ═══════════════════════════════════════════════════════════════════════════
+       WP0: VERIFICAÇÃO E CORREÇÃO DO TOPO (PRIMEIRA DOBRA)
+       ═══════════════════════════════════════════════════════════════════════════ */
+
+    /* 1. Navbar Sticky & Header Container */
+    .header_section {
+      position: sticky !important;
+      top: 0 !important;
+      z-index: 1000 !important;
+      background: rgba(11, 13, 14, 0.94) !important;
+      backdrop-filter: blur(14px) !important;
+      -webkit-backdrop-filter: blur(14px) !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
+      width: 100% !important;
+    }
+
+    .header_navbar-container {
+      max-width: 1280px !important;
+      margin: 0 auto !important;
+      padding: 0 24px !important;
+      position: relative !important;
+    }
+
+    .header_navbar {
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+      width: 100% !important;
+      flex-wrap: nowrap !important;
+      padding: 14px 0 !important;
+      gap: 20px !important;
+    }
+
+    .header_nav-menu {
+      display: flex !important;
+      align-items: center !important;
+      gap: 24px !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      list-style: none !important;
+    }
+
+    .header_nav-link {
+      font-family: var(--font-sans) !important;
+      font-size: 14px !important;
+      font-weight: 500 !important;
+      color: #a4b3bf !important;
+      text-decoration: none !important;
+      transition: color 0.2s ease !important;
+      padding: 6px 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .header_nav-link:hover {
+      color: #58f27f !important;
+    }
+
+    .header_right-side {
+      display: flex !important;
+      align-items: center !important;
+      gap: 14px !important;
+      flex-shrink: 0 !important;
+    }
+
+    .header_right-side .button {
+      white-space: nowrap !important;
+      font-family: var(--font-sans) !important;
+      font-size: 13px !important;
+      font-weight: 600 !important;
+    }
+
+    /* Botão Hambúrguer Mobile */
+    .header_menu-button {
+      display: none !important;
+      align-items: center !important;
+      justify-content: center !important;
+      cursor: pointer !important;
+      padding: 8px !important;
+      background: rgba(255, 255, 255, 0.04) !important;
+      border: 1px solid rgba(255, 255, 255, 0.12) !important;
+      border-radius: 6px !important;
+      color: #e5e9ec !important;
+      outline: none !important;
+      transition: border-color 0.2s, background-color 0.2s !important;
+    }
+
+    .header_menu-button:hover,
+    .header_menu-button:focus-visible {
+      border-color: #58f27f !important;
+      background: rgba(88, 242, 127, 0.08) !important;
+    }
+
+    /* 2. Header Stats Bar (Chips do Topo) */
+    .header_stats {
+      border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+      background: rgba(15, 19, 21, 0.75) !important;
+      padding: 8px 0 !important;
+      width: 100% !important;
+    }
+
+    .header_stats-list {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 10px !important;
+      flex-wrap: wrap !important;
+      max-width: 1280px !important;
+      margin: 0 auto !important;
+      padding: 0 20px !important;
+    }
+
+    .header_stats-item {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+      padding: 5px 12px !important;
+      background: rgba(255, 255, 255, 0.03) !important;
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      border-radius: 999px !important;
+      font-family: var(--font-mono) !important;
+      font-size: 11px !important;
+      font-weight: 500 !important;
+      letter-spacing: 0.04em !important;
+      color: #a4b3bf !important;
+      white-space: nowrap !important;
+      transition: border-color 0.2s, background-color 0.2s, color 0.2s !important;
+    }
+
+    .header_stats-item:hover {
+      border-color: rgba(88, 242, 127, 0.35) !important;
+      background: rgba(88, 242, 127, 0.06) !important;
+      color: #e5e9ec !important;
+    }
+
+    .header_stats-dot {
+      width: 6px !important;
+      height: 6px !important;
+      min-width: 6px !important;
+      min-height: 6px !important;
+      border-radius: 50% !important;
+      background-color: #58f27f !important;
+      box-shadow: 0 0 6px rgba(88, 242, 127, 0.8) !important;
+      flex-shrink: 0 !important;
+    }
+
+    /* 3. Hero Section Layout & Anti-Overlap */
+    .hero_section {
+      position: relative !important;
+      overflow: hidden !important;
+      padding-top: 56px !important;
+      padding-bottom: 64px !important;
+    }
+
+    .home_hero-layout {
+      display: grid !important;
+      grid-template-columns: 1.15fr 0.85fr !important;
+      gap: 48px !important;
+      align-items: center !important;
+      position: relative !important;
+    }
+
+    .home_hero-content {
+      position: relative !important;
+      z-index: 2 !important;
+      max-width: 640px !important;
+    }
+
+    .home_hero-image-wrapper {
+      position: relative !important;
+      z-index: 1 !important;
+      width: 100% !important;
+      max-width: 520px !important;
+      margin: 0 auto !important;
+    }
+
+    /* Anulação rigorosa da posição absolute que causava sobreposição do Webflow */
+    .home_hero-image {
+      position: relative !important;
+      inset: auto !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      height: auto !important;
+      display: block !important;
+      object-fit: cover !important;
+      border-radius: 12px !important;
+    }
+
+    /* Stats Grid abaixo dos botões do Hero */
+    .header_card-list {
+      display: grid !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 16px !important;
+      margin-top: 24px !important;
+    }
+
+    /* 4. Breakpoints Responsivos (Tablet & Mobile) */
+    @media (max-width: 991px) {
+      .header_navbar {
+        padding: 12px 0 !important;
+      }
+
+      .header_menu-button {
+        display: flex !important;
+      }
+
+      .header_nav-menu {
+        display: none !important;
+        position: absolute !important;
+        top: 100% !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        background: rgba(11, 13, 14, 0.98) !important;
+        backdrop-filter: blur(16px) !important;
+        -webkit-backdrop-filter: blur(16px) !important;
+        border-bottom: 1px solid rgba(88, 242, 127, 0.25) !important;
+        flex-direction: column !important;
+        padding: 20px 24px !important;
+        gap: 14px !important;
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.7) !important;
+        z-index: 999 !important;
+      }
+
+      .header_nav-menu.is-active {
+        display: flex !important;
+        animation: nav-slide-down 0.25s ease forwards;
+      }
+
+      @keyframes nav-slide-down {
+        from { opacity: 0; transform: translateY(-8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .header_nav-link {
+        font-size: 15px !important;
+        width: 100% !important;
+        padding: 10px 12px !important;
+        border-radius: 6px !important;
+      }
+
+      .header_nav-link:hover {
+        background: rgba(88, 242, 127, 0.06) !important;
+      }
+
+      .hero_section {
+        padding-top: 36px !important;
+        padding-bottom: 48px !important;
+      }
+
+      .home_hero-layout {
+        grid-template-columns: 1fr !important;
+        gap: 36px !important;
+      }
+
+      .home_hero-content {
+        max-width: 100% !important;
+      }
+
+      .home_hero-image-wrapper {
+        max-width: 480px !important;
+        margin: 12px auto 0 !important;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .header_stats-list {
+        justify-content: flex-start !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        scrollbar-width: none !important;
+        padding: 4px 16px !important;
+      }
+
+      .header_stats-list::-webkit-scrollbar {
+        display: none !important;
+      }
+
+      .header_stats-item {
+        flex-shrink: 0 !important;
+      }
+
+      .header_card-list {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero_section {
+        padding-top: 24px !important;
+        padding-bottom: 32px !important;
+      }
+
+      .home_hero-content .display-9 {
+        font-size: 30px !important;
+        line-height: 1.15 !important;
+      }
+
+      .home_hero-summary {
+        font-size: 15px !important;
+        line-height: 1.45 !important;
+        margin-top: 10px !important;
+        margin-bottom: 20px !important;
+      }
+
+      .button-row {
+        flex-direction: column !important;
+        gap: 10px !important;
+        width: 100% !important;
+        margin-bottom: 20px !important;
+      }
+
+      .button-row .button {
+        width: 100% !important;
+        text-align: center !important;
+        justify-content: center !important;
+        padding: 14px 18px !important;
+      }
+    }
   </style>
 </head>
 <body class="body">
@@ -318,9 +639,13 @@
               <div class="button_text">Fazer Quiz de Nível &rarr;</div>
               <div class="button_circle" style="background-color: #58f27f;"></div>
             </a>
-            <div class="header_menu-button w-nav-button">
-              <div class="header_menu-button-icon w-icon-nav-menu"></div>
-            </div>
+            <button class="header_menu-button w-nav-button" aria-label="Abrir Menu de Navegação" aria-expanded="false" type="button">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
           </div>
         </div>
       </div>
@@ -2852,6 +3177,29 @@
       );
       window.open('https://wa.me/5511967239791?text=' + waMsg, '_blank', 'noopener,noreferrer');
     });
+
+    // ── WP0: Mobile Navigation Toggle ──────────────────────────────────────
+    const menuBtn = document.querySelector('.header_menu-button');
+    const navMenu = document.querySelector('.header_nav-menu');
+    if (menuBtn && navMenu) {
+      menuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = navMenu.classList.toggle('is-active');
+        menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+      document.addEventListener('click', (e) => {
+        if (!navMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+          navMenu.classList.remove('is-active');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+      navMenu.querySelectorAll('.header_nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('is-active');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
 
   </script>
 </body>
