@@ -486,6 +486,171 @@
       }
     }
 
+    /* ═══════════════════════════════════════════════
+       WP6 — Componentes C1, C2, C6, C7 (Portal 0 & Simulador)
+       ═══════════════════════════════════════════════ */
+
+    /* C1 · XP Bar */
+    .xp_bar-container {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+      padding: 10px 14px;
+      background: rgba(11, 13, 14, 0.6);
+      border-radius: var(--lq-radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .xp_bar-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--lq-font-mono);
+      font-size: 12px;
+    }
+
+    .xp_bar-label {
+      color: var(--lq-text-2);
+    }
+
+    .xp_bar-value {
+      color: var(--lq-xp);
+      font-weight: 700;
+    }
+
+    .xp_bar-track {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: var(--lq-radius-pill);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .xp_bar-fill {
+      height: 100%;
+      width: 50%;
+      background: linear-gradient(90deg, #f59e0b, var(--lq-xp));
+      border-radius: var(--lq-radius-pill);
+      box-shadow: 0 0 10px rgba(255, 196, 0, 0.5);
+      transition: width 0.4s ease-out;
+    }
+
+    /* C2 · Level Chip */
+    .level_chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--lq-font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: var(--lq-radius-pill);
+      border: 1px solid var(--chip-color, var(--lq-brand));
+      color: var(--chip-color, var(--lq-brand));
+      background: rgba(11, 13, 14, 0.8);
+      line-height: 1;
+    }
+
+    /* C6 · Quest Cards */
+    .quest_cards-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .quest_card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(15, 19, 21, 0.75);
+      border: 1px solid var(--lq-border);
+      border-radius: var(--lq-radius-sm);
+      padding: 12px 14px;
+      transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+
+    .quest_card:hover {
+      border-color: rgba(88, 242, 127, 0.4);
+      background: rgba(15, 19, 21, 0.95);
+      transform: translateX(3px);
+    }
+
+    .quest_card-badge {
+      font-family: var(--lq-font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--lq-brand);
+      background: rgba(88, 242, 127, 0.1);
+      border: 1px solid rgba(88, 242, 127, 0.25);
+      border-radius: 4px;
+      padding: 4px 8px;
+      flex-shrink: 0;
+    }
+
+    .quest_card-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .quest_card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .quest_card-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--lq-text-1);
+    }
+
+    .quest_card-duration {
+      font-family: var(--lq-font-mono);
+      font-size: 12px;
+      color: var(--lq-text-3);
+    }
+
+    .quest_card-desc {
+      font-size: 12px;
+      color: var(--lq-text-2);
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    .quest_card-reward {
+      font-family: var(--lq-font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--lq-xp);
+      background: rgba(255, 196, 0, 0.08);
+      border: 1px solid rgba(255, 196, 0, 0.2);
+      border-radius: 4px;
+      padding: 4px 8px;
+      flex-shrink: 0;
+    }
+
+    /* C7 · Streak Chip */
+    .streak_chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--lq-font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: #fb923c;
+      background: rgba(251, 146, 60, 0.1);
+      border: 1px solid rgba(251, 146, 60, 0.3);
+      border-radius: var(--lq-radius-pill);
+      padding: 3px 10px;
+      line-height: 1;
+    }
+
     /* Ebbinghaus Graph */
     .ebbinghaus-point {
       transition: transform 0.25s ease, filter 0.25s ease;
@@ -1543,7 +1708,7 @@
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 12px;">
               <div style="display: flex; align-items: center; gap: 8px;">
                 <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--lq-brand); box-shadow: 0 0 8px var(--lq-brand);"></div>
-                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--lq-text-1);">SPARK // KINETIC FEEDBACK LOOP</span>
+                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--lq-text-1);">Ciclo SPARK</span>
               </div>
               <span style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand);">LOOP ATIVO</span>
             </div>
@@ -1566,8 +1731,7 @@
                 <!-- Center Core -->
                 <circle cx="180" cy="115" r="32" fill="#0b0d0e" stroke="rgba(88,242,127,0.4)" stroke-width="2" />
                 <circle cx="180" cy="115" r="22" fill="rgba(88,242,127,0.1)" />
-                <text x="180" y="112" text-anchor="middle" fill="#58f27f" font-family="var(--font-mono)" font-size="11" font-weight="700">SPARK</text>
-                <text x="180" y="126" text-anchor="middle" fill="#a4b3bf" font-family="var(--font-mono)" font-size="8">MOTOR</text>
+                <text x="180" y="120" text-anchor="middle" fill="#58f27f" font-family="var(--font-mono)" font-size="13" font-weight="700">SPARK</text>
 
                 <!-- Node S -->
                 <circle cx="180" cy="25" r="16" fill="#0f1315" stroke="#58f27f" stroke-width="2" />
@@ -1631,30 +1795,74 @@
               O <strong>Portal 0, O Prólogo</strong>, é a porta de entrada da LexiQuest. Abre direto no nosso ambiente de estudo, sem login e sem cartão de crédito. Não é um nível: é um primeiro contato prático com o método, aberto a todos.
             </p>
 
-            <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px; margin-bottom: 24px;">
-              <div style="font-family: var(--font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 12px;">CINCO MISSÕES CURTAS DISPONÍVEIS AGORA:</div>
-              <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: var(--lq-text-1);">
-                <li style="display: flex; gap: 8px;">
-                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.1</span>
-                  <span><strong>O chamado:</strong> Por que quem entende inglês trava na hora de falar.</span>
-                </li>
-                <li style="display: flex; gap: 8px;">
-                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.2</span>
-                  <span><strong>Três blocos para usar hoje:</strong> <em>"Can I get a… please?"</em> · <em>"Do you take card?"</em> · <em>"Let me double-check."</em></span>
-                </li>
-                <li style="display: flex; gap: 8px;">
-                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.3</span>
-                  <span><strong>Um jogo curto:</strong> Toque no balão que soa como robô e veja a versão natural.</span>
-                </li>
-                <li style="display: flex; gap: 8px;">
-                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.4</span>
-                  <span><strong>Desafio dos 30 segundos:</strong> Grave uma frase no próprio navegador. Enviar ao Gabe é opcional.</span>
-                </li>
-                <li style="display: flex; gap: 8px;">
-                  <span style="color: var(--lq-brand); font-family: var(--font-mono);">0.5</span>
-                  <span><strong>Os quatro Guardiões:</strong> Jordan, Miles, Zack e Alexandra, personas da AIDA.</span>
-                </li>
-              </ul>
+            <div style="margin-bottom: 24px;">
+              <div style="font-family: var(--lq-font-mono); font-size: 12px; color: var(--lq-brand); margin-bottom: 12px; letter-spacing: 0.05em;">CINCO MISSÕES CURTAS DISPONÍVEIS AGORA:</div>
+              <div class="quest_cards-list">
+                <!-- Missão 0.1 -->
+                <div class="quest_card">
+                  <div class="quest_card-badge">0.1</div>
+                  <div class="quest_card-content">
+                    <div class="quest_card-header">
+                      <span class="quest_card-title">O Chamado</span>
+                      <span class="quest_card-duration">3 min</span>
+                    </div>
+                    <p class="quest_card-desc">Por que quem entende inglês trava na hora de falar.</p>
+                  </div>
+                  <div class="quest_card-reward">+25 XP</div>
+                </div>
+
+                <!-- Missão 0.2 -->
+                <div class="quest_card">
+                  <div class="quest_card-badge">0.2</div>
+                  <div class="quest_card-content">
+                    <div class="quest_card-header">
+                      <span class="quest_card-title">Três Blocos para Usar Hoje</span>
+                      <span class="quest_card-duration">4 min</span>
+                    </div>
+                    <p class="quest_card-desc"><em>"Can I get a… please?"</em> · <em>"Do you take card?"</em> · <em>"Let me double-check."</em></p>
+                  </div>
+                  <div class="quest_card-reward">+25 XP</div>
+                </div>
+
+                <!-- Missão 0.3 -->
+                <div class="quest_card">
+                  <div class="quest_card-badge">0.3</div>
+                  <div class="quest_card-content">
+                    <div class="quest_card-header">
+                      <span class="quest_card-title">Jogo do Robô vs. Natural</span>
+                      <span class="quest_card-duration">2 min</span>
+                    </div>
+                    <p class="quest_card-desc">Toque no balão que soa como robô e veja a versão fluida.</p>
+                  </div>
+                  <div class="quest_card-reward">+25 XP</div>
+                </div>
+
+                <!-- Missão 0.4 -->
+                <div class="quest_card">
+                  <div class="quest_card-badge">0.4</div>
+                  <div class="quest_card-content">
+                    <div class="quest_card-header">
+                      <span class="quest_card-title">Desafio dos 30 Segundos</span>
+                      <span class="quest_card-duration">3 min</span>
+                    </div>
+                    <p class="quest_card-desc">Grave uma frase no próprio navegador. Envio ao Gabe opcional.</p>
+                  </div>
+                  <div class="quest_card-reward">+25 XP</div>
+                </div>
+
+                <!-- Missão 0.5 -->
+                <div class="quest_card">
+                  <div class="quest_card-badge">0.5</div>
+                  <div class="quest_card-content">
+                    <div class="quest_card-header">
+                      <span class="quest_card-title">Os Quatro Guardiões</span>
+                      <span class="quest_card-duration">3 min</span>
+                    </div>
+                    <p class="quest_card-desc">Conheça Jordan, Miles, Zack e Alexandra nas personas da AIDA.</p>
+                  </div>
+                  <div class="quest_card-reward">+25 XP</div>
+                </div>
+              </div>
             </div>
 
             <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
@@ -1670,12 +1878,29 @@
 
           <!-- VISUAL SPEC COMPONENT 3: LIVE AUDIO SIMULATION & VOICE WAVEFORM WIDGET -->
           <div fade-in-300ms="" style="background: var(--lq-surface-1); border: 1px solid var(--_globals---colors--color-600); border-radius: 12px; padding: 24px; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
-            <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 14px; margin-bottom: 18px;">
-              <div style="display: flex; align-items: center; gap: 8px;">
+            <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 14px; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+              <div style="display: flex; align-items: center; gap: 10px;">
                 <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--lq-brand); box-shadow: 0 0 8px var(--lq-brand); animation: pulse-dot 1.5s infinite;"></div>
-                <span style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--lq-text-1);">LEXIQUEST // LIVE AUDIO SIMULATOR</span>
+                <span style="font-family: var(--lq-font-mono); font-size: 12px; font-weight: 600; color: var(--lq-text-1);">SIMULADOR DE VOZ AIDA</span>
+                <span style="font-family: var(--lq-font-mono); font-size: 12px; color: var(--lq-text-3);">· Resposta em menos de 1,2s</span>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 12px; padding: 2px 8px; border-radius: 4px; background: rgba(88,242,127,0.1); color: var(--lq-brand); border: 1px solid rgba(88,242,127,0.3);">PORTAL 0 · PROLOGUE</span>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <!-- C2 · Level Chip -->
+                <span class="level_chip" style="--chip-color: var(--lq-portal-0);">LV 0 · PRÓLOGO</span>
+                <!-- C7 · Streak Chip -->
+                <span class="streak_chip">🔥 Dia 3</span>
+              </div>
+            </div>
+
+            <!-- C1 · XP Bar -->
+            <div class="xp_bar-container">
+              <div class="xp_bar-header">
+                <span class="xp_bar-label">PROGRESSO DO PRÓLOGO</span>
+                <span class="xp_bar-value">XP 250 / 500 (+25 XP)</span>
+              </div>
+              <div class="xp_bar-track">
+                <div class="xp_bar-fill" style="width: 50%;"></div>
+              </div>
             </div>
 
             <!-- Scenario Box -->
