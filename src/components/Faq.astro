@@ -3,16 +3,16 @@
 // Dúvidas Frequentes da Turma Alpha · Respostas Diretas e Transparentes
 ---
 
-<section id="faq" class="py-24 sm:py-28 px-4 sm:px-8 relative border-t border-[#2e224d] overflow-hidden">
+<section id="faq" class="py-24 sm:py-28 px-4 sm:px-8 relative border-t border-[#363640] overflow-hidden">
   <div class="max-w-4xl mx-auto relative z-10 w-full">
     <!-- Header -->
     <div class="mb-14 max-w-2xl" data-anim="fade-up">
-      <p class="text-xs font-sans font-bold text-[#c2ef4e] uppercase tracking-[0.25em] mb-3">Tire Suas Dúvidas</p>
+      <p class="text-xs font-sans font-bold text-[#58f27f] uppercase tracking-[0.25em] mb-3">Tire Suas Dúvidas</p>
       <h2 class="font-sans font-extrabold text-3xl sm:text-5xl md:text-6xl tracking-tight leading-[1.05] text-[#ffffff]">
         Perguntas Frequentes.
       </h2>
-      <p class="text-base sm:text-lg text-[#cfcfdb] leading-relaxed mt-4">
-        Respostas transparentes sobre a metodologia, as 3 sessões semanais e o formato da Turma Alpha.
+      <p class="text-base sm:text-lg text-[#a4b3bf] leading-relaxed mt-4">
+        As dúvidas que mais chegam antes de entrar. Sem rodeios.
       </p>
     </div>
 
@@ -27,12 +27,12 @@
         {
           category: 'Neurociência',
           q: 'Por que as aulas são divididas em 3 encontros por semana?',
-          a: 'A neurociência comprova que a mielinização neural ocorre por repetição espaçada. Aulas longas de 1 hora inteira geram exaustão mental e 80% do conteúdo é esquecido em 48 horas. Três sessões curtas na semana (duas de 15 min de agilidade + uma de 30 min de Boss Raid) mantêm o inglês ativo o tempo todo sem sobrecarregar sua rotina.'
+          a: 'A neurociência mostra que o cérebro consolida idiomas melhor com repetição espaçada do que com blocos longos de estudo. Uma aula de 1 hora seguida tende a gerar cansaço mental e boa parte do conteúdo some em 48h. Três encontros curtos por semana — duas sessões de 15 min de agilidade e uma de 30 min de Boss Raid — mantêm o inglês ativo sem travar sua agenda.'
         },
         {
-          category: 'Garantia Pix',
-          q: 'Como funciona a garantia incondicional de 30 dias?',
-          a: 'Se em 30 dias você praticar e sentir que o método não destravou sua fala, basta me mandar uma mensagem no WhatsApp que devolvo 100% do valor pago via Pix. Sem pegadinhas, sem burocracia e sem ressentimento.'
+          category: 'Garantia',
+          q: 'Como funciona a garantia de 30 dias?',
+          a: 'A garantia existe, mas tem condições honestas. Se dentro de 30 dias você fizer pelo menos 3 sessões ao vivo com o Gabe, completar a Seção 0 e concluir ao menos 2 Speaking Quests — e mesmo assim sentir que o método não está funcionando — pode pedir reembolso via Pix. Sem pegadinhas, sem burocracia e sem ressentimento. As condições existem pra garantir que você deu uma chance real ao processo, não pra criar obstáculos.'
         },
         {
           category: 'Tecnologia',
@@ -45,25 +45,25 @@
           a: 'O valor de R$ 197/mês é exclusivo para os 15 alunos fundadores da Turma Alpha (preço regular futuro de R$ 297/mês). O pagamento é realizado diretamente via Pix manual para Gabriel no WhatsApp. Não há taxa de matrícula nem fidelidade de 1 ano: você estuda mês a mês pelo tempo que precisar.'
         }
       ].map((faq, index) => (
-        <div class="faq-item rounded-2xl bg-[#271d40] border border-[#3b2c60] group transition-all duration-200">
+        <div class="faq-item rounded-2xl bg-[#0f1315] border border-[#363640] group transition-all duration-200">
           <button
             type="button"
             class="faq-trigger w-full text-left p-5 sm:p-6 flex items-start justify-between gap-4 cursor-pointer select-none"
             aria-expanded="false"
           >
             <div class="flex items-start gap-4">
-              <span class="text-xs font-sans font-bold text-[#c2ef4e] mt-1 shrink-0 px-2 py-0.5 rounded bg-[#c2ef4e]/10 border border-[#c2ef4e]/30">
+              <span class="text-xs font-sans font-bold text-[#58f27f] mt-1 shrink-0 px-2 py-0.5 rounded bg-[#58f27f]/10 border border-[#58f27f]/30">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <div>
-                <span class="text-xs font-sans mb-1.5 inline-block text-[#fa7faa] px-2 py-0.5 rounded bg-[#fa7faa]/10 border border-[#fa7faa]/20 font-semibold">{faq.category}</span>
-                <span class="text-base sm:text-lg font-bold text-[#ffffff] group-hover:text-[#c2ef4e] transition-colors leading-snug block">
+                <span class="text-xs font-sans mb-1.5 inline-block text-[#f472b6] px-2 py-0.5 rounded bg-[#f472b6]/10 border border-[#f472b6]/20 font-semibold">{faq.category}</span>
+                <span class="text-base sm:text-lg font-bold text-[#ffffff] group-hover:text-[#58f27f] transition-colors leading-snug block">
                   {faq.q}
                 </span>
               </div>
             </div>
 
-            <div class="w-7 h-7 rounded-lg bg-[#1f1633] border border-[#3b2c60] flex items-center justify-center text-[#cfcfdb] group-hover:text-[#c2ef4e] group-hover:border-[#c2ef4e]/40 shrink-0 mt-1">
+            <div class="w-7 h-7 rounded-lg bg-[#1a1a1e] border border-[#363640] flex items-center justify-center text-[#a4b3bf] group-hover:text-[#58f27f] group-hover:border-[#58f27f]/40 shrink-0 mt-1">
               <svg class="faq-icon w-3.5 h-3.5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4" />
               </svg>
@@ -73,7 +73,7 @@
           <!-- Painel colapsável -->
           <div class="faq-content grid grid-rows-[0fr] transition-all duration-300 ease-out">
             <div class="overflow-hidden">
-              <div class="px-5 sm:px-6 pb-6 text-[#cfcfdb] text-xs sm:text-sm leading-relaxed border-t border-[#3b2c60]/60 pt-4">
+              <div class="px-5 sm:px-6 pb-6 text-[#a4b3bf] text-xs sm:text-sm leading-relaxed border-t border-[#363640]/60 pt-4">
                 {faq.a}
               </div>
             </div>
@@ -104,7 +104,7 @@
               otherBtn.setAttribute('aria-expanded', 'false');
               if (otherContent) otherContent.style.gridTemplateRows = '0fr';
               if (otherIcon) otherIcon.style.transform = 'rotate(0deg)';
-              otherItem.classList.remove('border-[#c2ef4e]/40');
+              otherItem.classList.remove('border-[#58f27f]/40');
             }
           });
 
@@ -113,12 +113,12 @@
             btn.setAttribute('aria-expanded', 'false');
             content.style.gridTemplateRows = '0fr';
             if (icon) icon.style.transform = 'rotate(0deg)';
-            item.classList.remove('border-[#c2ef4e]/40');
+            item.classList.remove('border-[#58f27f]/40');
           } else {
             btn.setAttribute('aria-expanded', 'true');
             content.style.gridTemplateRows = '1fr';
             if (icon) icon.style.transform = 'rotate(45deg)';
-            item.classList.add('border-[#c2ef4e]/40');
+            item.classList.add('border-[#58f27f]/40');
           }
         });
       });

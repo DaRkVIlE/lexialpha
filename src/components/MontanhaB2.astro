@@ -23,7 +23,7 @@ const stages = [
     cy: 310,
     trapBadge: 'Pausas Longas e Hesitação',
     trap: 'Vocabulário solto sem conexão estrutural. Pausas longas e desconfortáveis entre as palavras.',
-    solutionBadge: 'Microdose Diária 15min',
+    solutionBadge: 'Prática Diária 15min',
     solution: '15 minutos por dia de sparring no LibreChat com Spaced Recasting + trilha guiada no Portal do Aluno. Situações reais de aeroporto, hotel e rotina.',
     outcome: 'Descreve tarefas do trabalho, relata viagens e lida com imprevistos cotidianos sem recorrer ao português.'
   },
@@ -78,22 +78,22 @@ const stages = [
 ];
 ---
 
-<section id="montanha-cefr" class="py-24 sm:py-28 px-4 sm:px-8 relative border-t border-[#2e224d] overflow-hidden">
+<section id="montanha-cefr" class="py-24 sm:py-28 px-4 sm:px-8 relative border-t border-[#363640] overflow-hidden">
   <!-- Glow atmosférico Sentry Purple + Lime -->
-  <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[800px] h-[350px] bg-[#6a5fc1]/10 rounded-full blur-[180px] pointer-events-none"></div>
+  <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[800px] h-[350px] bg-[#818cf8]/10 rounded-full blur-[180px] pointer-events-none"></div>
 
   <div class="max-w-6xl mx-auto relative z-10 w-full">
     <!-- Header -->
     <div class="mb-14 max-w-3xl" data-anim="fade-up">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-glow mb-4">
-        <span class="w-1.5 h-1.5 rounded-full bg-[#c2ef4e] micro-pulse"></span>
-        <span class="text-xs font-sans font-semibold text-[#c2ef4e] uppercase tracking-[0.2em]">Mapeamento Quantitativo CEFR</span>
+        <span class="w-1.5 h-1.5 rounded-full bg-[#58f27f] micro-pulse"></span>
+        <span class="text-xs font-sans font-semibold text-[#58f27f] uppercase tracking-[0.2em]">Mapeamento Quantitativo CEFR</span>
       </div>
       <h2 class="font-sans font-extrabold text-3xl sm:text-5xl md:text-6xl tracking-tight leading-[1.05] mt-2 text-[#ffffff]">
         A jornada da fala em 6 etapas.<br />
         <span class="text-gradient-lime">De onde você está ao C2 nativo.</span>
       </h2>
-      <p class="text-base sm:text-lg text-[#cfcfdb] leading-relaxed mt-4">
+      <p class="text-base sm:text-lg text-[#a4b3bf] leading-relaxed mt-4">
         A escala internacional de proficiência (CEFR) cruzada com a média de horas de Cambridge English, e a forma exata como aceleramos cada etapa com blocos sonoros (chunks).
       </p>
     </div>
@@ -102,20 +102,20 @@ const stages = [
     <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start w-full">
 
       <!-- Mountain SVG Visual (visível em lg+) -->
-      <div id="mountain-visual" class="hidden lg:block shrink-0 w-[280px] relative select-none rounded-3xl p-4 bg-[#271d40]/40 border border-[#3b2c60]" aria-hidden="true">
-        <div class="text-xs font-sans text-[#cfcfdb] uppercase tracking-wider mb-2 text-center">Escalada da Fluência</div>
+      <div id="mountain-visual" class="hidden lg:block shrink-0 w-[280px] relative select-none rounded-3xl p-4 bg-[#0f1315]/40 border border-[#363640]" aria-hidden="true">
+        <div class="text-xs font-sans text-[#a4b3bf] uppercase tracking-wider mb-2 text-center">Escalada da Fluência</div>
         
         <svg viewBox="0 0 300 420" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
           <defs>
             <linearGradient id="mt-grad" x1="150" y1="20" x2="150" y2="400" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#c2ef4e" stop-opacity="0.25"/>
-              <stop offset="50%" stop-color="#6a5fc1" stop-opacity="0.15"/>
-              <stop offset="100%" stop-color="#1f1633" stop-opacity="0.05"/>
+              <stop offset="0%" stop-color="#58f27f" stop-opacity="0.25"/>
+              <stop offset="50%" stop-color="#818cf8" stop-opacity="0.15"/>
+              <stop offset="100%" stop-color="#1a1a1e" stop-opacity="0.05"/>
             </linearGradient>
             <linearGradient id="mt-line-grad" x1="150" y1="20" x2="150" y2="400" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#c2ef4e" stop-opacity="0.9"/>
-              <stop offset="60%" stop-color="#6a5fc1" stop-opacity="0.6"/>
-              <stop offset="100%" stop-color="#3b2c60" stop-opacity="0.3"/>
+              <stop offset="0%" stop-color="#58f27f" stop-opacity="0.9"/>
+              <stop offset="60%" stop-color="#818cf8" stop-opacity="0.6"/>
+              <stop offset="100%" stop-color="#363640" stop-opacity="0.3"/>
             </linearGradient>
           </defs>
 
@@ -124,33 +124,33 @@ const stages = [
 
           <!-- Linhas Horizontais de Níveis -->
           <!-- C2 (Topo) -->
-          <line x1="130" y1="56" x2="170" y2="56" stroke="#c2ef4e" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+          <line x1="130" y1="56" x2="170" y2="56" stroke="#58f27f" stroke-opacity="0.4" stroke-dasharray="3 3"/>
           <!-- C1 -->
-          <line x1="110" y1="120" x2="190" y2="120" stroke="#c2ef4e" stroke-opacity="0.35" stroke-dasharray="3 3"/>
+          <line x1="110" y1="120" x2="190" y2="120" stroke="#58f27f" stroke-opacity="0.35" stroke-dasharray="3 3"/>
           <!-- B2 (Meta Alpha) -->
-          <line x1="90" y1="180" x2="210" y2="180" stroke="#c2ef4e" stroke-opacity="0.7" stroke-width="1.5"/>
+          <line x1="90" y1="180" x2="210" y2="180" stroke="#58f27f" stroke-opacity="0.7" stroke-width="1.5"/>
           <!-- B1 -->
-          <line x1="70" y1="244" x2="230" y2="244" stroke="#6a5fc1" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+          <line x1="70" y1="244" x2="230" y2="244" stroke="#818cf8" stroke-opacity="0.4" stroke-dasharray="3 3"/>
           <!-- A2 -->
-          <line x1="50" y1="310" x2="250" y2="310" stroke="#6a5fc1" stroke-opacity="0.35" stroke-dasharray="3 3"/>
+          <line x1="50" y1="310" x2="250" y2="310" stroke="#818cf8" stroke-opacity="0.35" stroke-dasharray="3 3"/>
           <!-- A1 -->
-          <line x1="30" y1="371" x2="270" y2="371" stroke="#3b2c60" stroke-opacity="0.5"/>
+          <line x1="30" y1="371" x2="270" y2="371" stroke="#363640" stroke-opacity="0.5"/>
 
           <!-- Labels dos Níveis CEFR -->
-          <text x="35" y="367" font-size="11" font-family="'Source Code Pro', monospace" fill="#cfcfdb" font-weight="600">A1</text>
-          <text x="55" y="306" font-size="11" font-family="'Source Code Pro', monospace" fill="#cfcfdb" font-weight="600">A2</text>
-          <text x="75" y="240" font-size="11" font-family="'Source Code Pro', monospace" fill="#cfcfdb" font-weight="600">B1</text>
-          <text x="95" y="176" font-size="11" font-family="'Source Code Pro', monospace" fill="#c2ef4e" font-weight="700">B2 (Alpha)</text>
-          <text x="115" y="116" font-size="11" font-family="'Source Code Pro', monospace" fill="#cfcfdb" font-weight="600">C1</text>
-          <text x="135" y="52" font-size="11" font-family="'Source Code Pro', monospace" fill="#cfcfdb" font-weight="600">C2</text>
+          <text x="35" y="367" font-size="11" font-family="'Source Code Pro', monospace" fill="#a4b3bf" font-weight="600">A1</text>
+          <text x="55" y="306" font-size="11" font-family="'Source Code Pro', monospace" fill="#a4b3bf" font-weight="600">A2</text>
+          <text x="75" y="240" font-size="11" font-family="'Source Code Pro', monospace" fill="#a4b3bf" font-weight="600">B1</text>
+          <text x="95" y="176" font-size="11" font-family="'Source Code Pro', monospace" fill="#58f27f" font-weight="700">B2 (Alpha)</text>
+          <text x="115" y="116" font-size="11" font-family="'Source Code Pro', monospace" fill="#a4b3bf" font-weight="600">C1</text>
+          <text x="135" y="52" font-size="11" font-family="'Source Code Pro', monospace" fill="#a4b3bf" font-weight="600">C2</text>
 
           <!-- Active indicator dot (animated by JS) -->
-          <circle id="mt-indicator" cx="150" cy="371" r="5" fill="#c2ef4e" stroke="#1f1633" stroke-width="2" class="pointer-events-none transition-all duration-300" />
-          <circle id="mt-indicator-ring" cx="150" cy="371" r="9" fill="none" stroke="#c2ef4e" stroke-opacity="0.5" stroke-width="1.5" class="pointer-events-none transition-all duration-300" />
+          <circle id="mt-indicator" cx="150" cy="371" r="5" fill="#58f27f" stroke="#1a1a1e" stroke-width="2" class="pointer-events-none transition-all duration-300" />
+          <circle id="mt-indicator-ring" cx="150" cy="371" r="9" fill="none" stroke="#58f27f" stroke-opacity="0.5" stroke-width="1.5" class="pointer-events-none transition-all duration-300" />
 
           <!-- Peak star marker -->
-          <circle cx="150" cy="24" r="3" fill="#c2ef4e" />
-          <circle cx="150" cy="24" r="6" fill="none" stroke="#c2ef4e" stroke-opacity="0.6" stroke-width="1"/>
+          <circle cx="150" cy="24" r="3" fill="#58f27f" />
+          <circle cx="150" cy="24" r="6" fill="none" stroke="#58f27f" stroke-opacity="0.6" stroke-width="1"/>
         </svg>
       </div>
 
@@ -159,7 +159,7 @@ const stages = [
         
         <!-- Barra de Abas (com scroll horizontal limpo no mobile e sem transpassar) -->
         <div class="w-full overflow-x-auto pb-1 scrollbar-none">
-          <div class="inline-flex items-center gap-1.5 sm:gap-2 p-1.5 rounded-2xl bg-[#271d40] border border-[#3b2c60] shadow-lg">
+          <div class="inline-flex items-center gap-1.5 sm:gap-2 p-1.5 rounded-2xl bg-[#0f1315] border border-[#363640] shadow-lg">
             {stages.map((stage, index) => (
               <button
                 type="button"
@@ -167,8 +167,8 @@ const stages = [
                 data-stage-cy={stage.cy}
                 class={`stage-tab-btn px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl text-xs font-sans transition-all duration-200 cursor-pointer whitespace-nowrap flex items-center gap-2 group ${
                   index === 0
-                    ? 'bg-[#c2ef4e] text-[#1f1633] font-bold shadow-md shadow-[#c2ef4e]/20 active-tab'
-                    : 'text-[#cfcfdb] hover:text-[#ffffff] hover:bg-[#3b2c60]'
+                    ? 'bg-[#58f27f] text-[#1a1a1e] font-bold shadow-md shadow-[#58f27f]/20 active-tab'
+                    : 'text-[#a4b3bf] hover:text-[#ffffff] hover:bg-[#363640]'
                 }`}
               >
                 <span class="font-bold tracking-wider px-1.5 py-0.5 rounded bg-black/20 text-inherit">{stage.level}</span>
@@ -185,21 +185,21 @@ const stages = [
               id={stage.id}
               class={`stage-pane ${index === 0 ? 'block' : 'hidden'} transition-all`}
             >
-              <div class="rounded-3xl bg-[#271d40] border border-[#3b2c60] p-6 sm:p-8 md:p-10 relative overflow-hidden backdrop-blur-sm shadow-2xl">
+              <div class="rounded-3xl bg-[#0f1315] border border-[#363640] p-6 sm:p-8 md:p-10 relative overflow-hidden backdrop-blur-sm shadow-2xl">
                 <!-- Topo do Estágio -->
-                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 sm:gap-6 pb-6 sm:pb-8 border-b border-[#3b2c60]">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 sm:gap-6 pb-6 sm:pb-8 border-b border-[#363640]">
                   <div class="flex items-center gap-4 sm:gap-6">
                     <div class="font-sans font-black text-5xl sm:text-6xl md:text-7xl tracking-tighter text-gradient-lime leading-none select-none">
                       {stage.level}
                     </div>
                     <div>
                       <h3 class="text-xl sm:text-2xl md:text-3xl font-extrabold text-[#ffffff] tracking-tight">{stage.name}</h3>
-                      <p class="text-xs font-sans text-[#cfcfdb] uppercase tracking-wider mt-1">{stage.hours}</p>
+                      <p class="text-xs font-sans text-[#a4b3bf] uppercase tracking-wider mt-1">{stage.hours}</p>
                     </div>
                   </div>
 
-                  <div class="flex items-center gap-2 text-xs font-sans text-[#c2ef4e] px-3.5 py-1.5 rounded-full bg-[#c2ef4e]/10 border border-[#c2ef4e]/30 self-start md:self-auto shrink-0">
-                    <span class="w-1.5 h-1.5 rounded-full bg-[#c2ef4e] micro-pulse"></span>
+                  <div class="flex items-center gap-2 text-xs font-sans text-[#58f27f] px-3.5 py-1.5 rounded-full bg-[#58f27f]/10 border border-[#58f27f]/30 self-start md:self-auto shrink-0">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#58f27f] micro-pulse"></span>
                     <span>Referência Oficial Cambridge</span>
                   </div>
                 </div>
@@ -207,48 +207,48 @@ const stages = [
                 <!-- Split Grid: Fricção vs Aceleração -->
                 <div class="grid md:grid-cols-2 gap-5 sm:gap-6 pt-6 sm:pt-8">
                   <!-- Card 1: Ponto de Fricção -->
-                  <div class="p-5 sm:p-6 rounded-2xl bg-[#281a28] border border-[#4a2432]">
+                  <div class="p-5 sm:p-6 rounded-2xl bg-[#1c1418] border border-[#7f1d1d]">
                     <div class="flex items-center justify-between gap-3 mb-3 sm:mb-4">
                       <div class="flex items-center gap-2 sm:gap-3">
-                        <div class="w-7 h-7 rounded-lg bg-[#ffb287]/15 flex items-center justify-center text-[#ffb287] shrink-0">
+                        <div class="w-7 h-7 rounded-lg bg-[#f87171]/15 flex items-center justify-center text-[#f87171] shrink-0">
                           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
                           </svg>
                         </div>
-                        <span class="text-xs font-sans text-[#ffb287] uppercase tracking-wider font-semibold">Ponto de Fricção</span>
+                        <span class="text-xs font-sans text-[#f87171] uppercase tracking-wider font-semibold">Ponto de Fricção</span>
                       </div>
-                      <span class="text-xs sm:text-xs font-sans px-2 py-0.5 rounded-md text-[#ffb287] border border-[#ffb287]/25 bg-[#ffb287]/10">{stage.trapBadge}</span>
+                      <span class="text-xs sm:text-xs font-sans px-2 py-0.5 rounded-md text-[#f87171] border border-[#f87171]/25 bg-[#f87171]/10">{stage.trapBadge}</span>
                     </div>
                     <h4 class="text-xs sm:text-sm font-semibold text-[#ffffff] mb-2">Onde você trava no método comum:</h4>
-                    <p class="text-[#cfcfdb] text-xs sm:text-sm leading-relaxed">
+                    <p class="text-[#a4b3bf] text-xs sm:text-sm leading-relaxed">
                       {stage.trap}
                     </p>
                   </div>
 
                   <!-- Card 2: Aceleração Ativa -->
-                  <div class="p-5 sm:p-6 rounded-2xl bg-[#1f1633] border border-[#3b2c60]">
+                  <div class="p-5 sm:p-6 rounded-2xl bg-[#1a1a1e] border border-[#363640]">
                     <div class="flex items-center justify-between gap-3 mb-3 sm:mb-4">
                       <div class="flex items-center gap-2 sm:gap-3">
-                        <div class="w-7 h-7 rounded-lg bg-[#c2ef4e]/15 flex items-center justify-center text-[#c2ef4e] shrink-0">
+                        <div class="w-7 h-7 rounded-lg bg-[#58f27f]/15 flex items-center justify-center text-[#58f27f] shrink-0">
                           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
                           </svg>
                         </div>
-                        <span class="text-xs font-sans text-[#c2ef4e] uppercase tracking-wider font-semibold">Aceleração Ativa</span>
+                        <span class="text-xs font-sans text-[#58f27f] uppercase tracking-wider font-semibold">Aceleração Ativa</span>
                       </div>
-                      <span class="text-xs sm:text-xs font-sans px-2 py-0.5 rounded-md text-[#c2ef4e] border border-[#c2ef4e]/25 bg-[#c2ef4e]/10">{stage.solutionBadge}</span>
+                      <span class="text-xs sm:text-xs font-sans px-2 py-0.5 rounded-md text-[#58f27f] border border-[#58f27f]/25 bg-[#58f27f]/10">{stage.solutionBadge}</span>
                     </div>
                     <h4 class="text-xs sm:text-sm font-semibold text-[#ffffff] mb-2">Como o método acelera:</h4>
-                    <p class="text-[#cfcfdb] text-xs sm:text-sm leading-relaxed font-medium">
+                    <p class="text-[#a4b3bf] text-xs sm:text-sm leading-relaxed font-medium">
                       {stage.solution}
                     </p>
                   </div>
                 </div>
 
                 <!-- Barra Inferior: Habilidade Consolidada -->
-                <div class="mt-6 pt-5 border-t border-[#3b2c60] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs sm:text-sm text-[#cfcfdb]">
+                <div class="mt-6 pt-5 border-t border-[#363640] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs sm:text-sm text-[#a4b3bf]">
                   <div class="flex items-center gap-3">
-                    <div class="w-6 h-6 rounded-lg bg-[#c2ef4e]/15 flex items-center justify-center shrink-0 text-[#c2ef4e]">
+                    <div class="w-6 h-6 rounded-lg bg-[#58f27f]/15 flex items-center justify-center shrink-0 text-[#58f27f]">
                       <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
                       </svg>
@@ -257,7 +257,7 @@ const stages = [
                       <strong class="text-[#ffffff] font-semibold">Habilidade consolidada:</strong> {stage.outcome}
                     </span>
                   </div>
-                  <span class="text-xs font-sans text-[#fa7faa] uppercase tracking-wider shrink-0">Marco Validado</span>
+                  <span class="text-xs font-sans text-[#f472b6] uppercase tracking-wider shrink-0">Marco Validado</span>
                 </div>
               </div>
             </div>
@@ -286,13 +286,13 @@ const stages = [
 
           // Reset all buttons
           tabBtns.forEach(b => {
-            b.classList.remove('bg-[#c2ef4e]', 'text-[#1f1633]', 'font-bold', 'shadow-md', 'shadow-[#c2ef4e]/20', 'active-tab');
-            b.classList.add('text-[#cfcfdb]', 'hover:text-[#ffffff]', 'hover:bg-[#3b2c60]');
+            b.classList.remove('bg-[#58f27f]', 'text-[#1a1a1e]', 'font-bold', 'shadow-md', 'shadow-[#58f27f]/20', 'active-tab');
+            b.classList.add('text-[#a4b3bf]', 'hover:text-[#ffffff]', 'hover:bg-[#363640]');
           });
 
           // Activate clicked button
-          btn.classList.add('bg-[#c2ef4e]', 'text-[#1f1633]', 'font-bold', 'shadow-md', 'shadow-[#c2ef4e]/20', 'active-tab');
-          btn.classList.remove('text-[#cfcfdb]', 'hover:text-[#ffffff]', 'hover:bg-[#3b2c60]');
+          btn.classList.add('bg-[#58f27f]', 'text-[#1a1a1e]', 'font-bold', 'shadow-md', 'shadow-[#58f27f]/20', 'active-tab');
+          btn.classList.remove('text-[#a4b3bf]', 'hover:text-[#ffffff]', 'hover:bg-[#363640]');
 
           // Hide all panes, show target
           panes.forEach(pane => {
