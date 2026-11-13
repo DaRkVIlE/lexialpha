@@ -1,378 +1,671 @@
+---
+// LexiQuest · Landing Page · Hyperfit Template Adaptation
+// Turma Alpha — Leads Quentes — Zero menções a Experia/Jenna/Nordlys/Hyperfit como marca
+---
 <!DOCTYPE html>
-<html data-wf-domain="lexiquest.com.br" data-wf-page="lexiquest-turma-alpha" data-wf-site="lexiquest-2026" lang="pt-BR" class="w-mod-js w-mod-ix wf-intertight-n4-active wf-intertight-n6-active wf-intertight-n7-active wf-intertight-n3-active wf-intertight-n5-active w-mod-ix3 lenis">
+<html lang="pt-BR" data-wf-domain="lexiquest.com.br" class="w-mod-js w-mod-ix">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<style is:inline>.wf-force-outline-none[tabindex="-1"]:focus{outline:none;}</style>
-<title>LexiQuest · Destravar o Inglês em 30 Dias | Turma Alpha</title>
-<meta content="Método ativo de fluência em inglês para profissionais brasileiros. 15 min/dia com IA + 3 mentorias/semana com Gabe. Apenas 15 vagas na Turma Alpha." name="description">
-<meta content="LexiQuest · Você entende inglês. Agora é hora de falar." property="og:title">
-<meta content="Treino deliberado de conversação para profissionais que já entendem inglês mas travam ao falar. Turma Alpha: 15 vagas, R$ 197/mês, garantia 30 dias." property="og:description">
-<meta content="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&h=630&q=85&fit=crop" property="og:image">
-<meta content="LexiQuest · Método Ativo de Fala em Inglês" name="twitter:title">
-<meta content="Treino deliberado de conversação para profissionais que já entendem inglês mas travam ao falar." name="twitter:description">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LexiQuest · Fluência em Inglês com Método, IA e Mentoria Real</title>
+<meta name="description" content="Pare de travar. O LexiQuest combina IA conversacional 24/7, 3 mentorias semanais com o Gabe e o método Spaced Recasting para te levar de B1 ao B2/C1 em 6 meses. Turma Alpha · 15 vagas · R$197/mês.">
+<meta property="og:title" content="LexiQuest · Fluência em Inglês com Método, IA e Mentoria Real">
+<meta property="og:description" content="Pare de travar. 15 vagas. R$197/mês. Garantia de 30 dias.">
 <meta property="og:type" content="website">
-<meta content="summary_large_image" name="twitter:card">
-<meta content="width=device-width, initial-scale=1" name="viewport">
-<meta content="LexiQuest · Astro" name="generator">
-<link href="/jenna/kitpro-jenna.webflow.shared.bb401a50a.css" rel="stylesheet" type="text/css">
-<style is:inline>html.w-mod-js:not(.w-mod-ix3) :is(.inner-bg-hero._1,.inner-bg-hero._2,.inner-bg-hero._3,.inner-bg-hero._4,.text-main-hero,.wrapper-images-decorative._1,.wrapper-images-decorative._2,.heading-about-left,.heading-about-right,.text-heading-service,.wrapper-content-service._1,.wrapper-content-service._2,.wrapper-content-service._3,.wrapper-content-service._4,.tittle-service,.text-tag-section._1,.symbol,.text-mini-achieve,.description-about,.text-heading-project,.card-project,.text-heading-ta,.wrapper-btn-hero,.image-footer,.inner-link-web,.wrapper-logo-footer,.text-description-service._1,.text-description-service._2,.text-description-service._3,.text-description-service._4,.outer-card-flip._1,.outer-card-flip._2,.outer-card-flip._3,.outer-card-flip._4,.gap-button,.text-button-2,.button-sticky){visibility:hidden !important;}</style>
-<link href="https://fonts.googleapis.com/" rel="preconnect">
-<link href="https://fonts.gstatic.com/" rel="preconnect" crossorigin="anonymous">
-<script is:inline src="/jenna/webfont.js" type="text/javascript"></script>
-<link rel="stylesheet" href="/jenna/fonts.css" media="all">
-<script is:inline type="text/javascript">WebFont.load({google:{families:["Inter Tight:300,400,500,600,700","Material Icons:300,400,500,600,700"]}});</script>
-<script is:inline type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
-<link href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='28'>🎯</text></svg>" rel="shortcut icon" type="image/x-icon">
+<link rel="icon" href="/synthetic/images/lexiquest_icon_white.png" type="image/png">
+<link href="/hyperfit/hyperfit.webflow.shared.450c12c06.css" rel="stylesheet" type="text/css">
+<style is:inline>
+  /* ===== LexiQuest Brand Overrides ===== */
+  :root {
+    --lq-green: #4ade80;
+    --lq-green-dark: #22c55e;
+    --lq-black: #0a0a0a;
+    --lq-gray: #111111;
+    --lq-white: #ffffff;
+  }
+
+  /* Substituir cor accent do Hyperfit (laranja/amarelo) por verde LexiQuest */
+  .gradient-text,
+  .h1-heading .gradient-text,
+  .h2-heading .gradient-text,
+  .h3-heading .gradient-text {
+    background: linear-gradient(90deg, var(--lq-green) 0%, var(--lq-green-dark) 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+  }
+
+  .common-button .button-div,
+  .common-button:hover .button-div {
+    background-color: var(--lq-green) !important;
+    color: #000 !important;
+  }
+
+  .service-count-number {
+    color: var(--lq-green) !important;
+  }
+
+  /* Hero: usar imagem cover como background */
+  .hero-section {
+    background-image: url('/synthetic/images/cover_hero.jpg');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    position: relative;
+  }
+  .hero-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.3) 100%);
+    z-index: 0;
+  }
+  .hero-wrapper {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Estudos científicos cards */
+  .study-card {
+    background: #111;
+    border: 1px solid rgba(74,222,128,0.2);
+    border-radius: 12px;
+    padding: 28px 24px;
+    margin-bottom: 16px;
+  }
+  .study-card .study-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--lq-green);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .study-card .study-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+  .study-card .study-body {
+    font-size: 14px;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.6;
+    margin: 0;
+  }
+  .study-card .study-source {
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+    margin-top: 12px;
+  }
+  .study-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 40px;
+  }
+  @media (max-width: 767px) {
+    .study-grid { grid-template-columns: 1fr; }
+  }
+
+  /* Portal cards (Serviços) com imagens do projeto */
+  .service-image-cover {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 16px;
+  }
+
+  /* Pricing highlight */
+  .plan-card-active {
+    border: 2px solid var(--lq-green) !important;
+  }
+
+  /* Garantia badge */
+  .garantia-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(74,222,128,0.1);
+    border: 1px solid rgba(74,222,128,0.3);
+    border-radius: 100px;
+    padding: 10px 20px;
+    font-size: 13px;
+    color: var(--lq-green);
+    font-weight: 600;
+    margin-top: 20px;
+  }
+
+  /* Why choose us section */
+  .why-image-wrap {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 500px;
+  }
+  .why-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* FAQ */
+  .faq-answer {
+    display: none;
+  }
+  .faq-item.open .faq-answer {
+    display: block;
+  }
+
+  /* App Download section → reaproveitado como CTA final */
+  .cta-final-bg {
+    background-image: url('/synthetic/images/cta_climax_rooftop.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+  .cta-final-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.78);
+  }
+  .cta-final-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Urgency strip */
+  .urgency-strip {
+    background: var(--lq-green);
+    color: #000;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 10px 20px;
+  }
+
+  /* Top banner override */
+  .top-banner-section {
+    background: var(--lq-black) !important;
+    border-bottom: 1px solid rgba(74,222,128,0.15) !important;
+  }
+  .banner-text {
+    color: rgba(255,255,255,0.6) !important;
+    font-size: 11px !important;
+  }
+
+  /* Logo override */
+  .logo-lq {
+    height: 32px;
+    width: auto;
+  }
+
+  /* Trainer section → usado para Gabe + AIDA */
+  .trainer-card-lq {
+    border-radius: 16px;
+    overflow: hidden;
+    background: #111;
+    border: 1px solid rgba(74,222,128,0.1);
+  }
+
+  /* Testimonial → Estudos expandidos */
+  .testimonial-section-lq .testimonial-card-div {
+    background: #0d0d0d;
+    border: 1px solid rgba(74,222,128,0.15);
+    border-radius: 16px;
+    padding: 32px;
+  }
+
+  /* Progress images row */
+  .portal-img-trio {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .portal-img-trio img {
+    flex: 1;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    opacity: 0.85;
+    transition: opacity 0.2s;
+  }
+  .portal-img-trio img:hover { opacity: 1; }
+
+  /* Plan card override para 1 plano central */
+  .plan-card-single {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  /* Reutilizando download-app section para WhatsApp CTA */
+  .download-app-section .h2-heading {
+    font-size: clamp(28px, 4vw, 48px);
+  }
+
+  /* Urgency vagas */
+  .vagas-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(239,68,68,0.15);
+    border: 1px solid rgba(239,68,68,0.4);
+    color: #f87171;
+    border-radius: 100px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+  }
+  .vagas-chip::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: #ef4444;
+    border-radius: 50%;
+    animation: pulse-red 1.2s ease-in-out infinite;
+  }
+  @keyframes pulse-red {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(1.4); }
+  }
+</style>
+<script type="text/javascript" is:inline>
+  !function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);
+</script>
 </head>
-<body>
+<body class="body">
 
-<!-- =========================================================
-     NAV
-========================================================= -->
-<section id="header-home" class="section navbar">
-  <div class="w-layout-blockcontainer container-navigation w-container">
-    <div class="nav-wrapper">
-      <div data-animation="default" data-collapse="all" data-duration="400" data-easing="ease-out-cubic" data-easing2="ease-in-cubic" data-doc-height="1" role="banner" class="navbar-sp no-color w-nav">
-        <div class="navbar-bg"></div>
-        <div class="container-nav-full w-container">
-          <div class="navbar-sp-wrapp-transparent">
-            <a data-w-id="nav-brand" href="#header-home" aria-current="page" class="navbar-brand w-nav-brand w--current" aria-label="LexiQuest home">
-              <span style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:1.3rem;color:#fff;letter-spacing:-0.03em;">Lexi<span style="color:#a855f7;">Quest</span></span>
-            </a>
-            <div class="navbar-sp-end-wrap">
-              <div data-w-id="nav-menu-btn" class="navbar-menu-button w-nav-button" style="-webkit-user-select:text;" aria-label="menu" role="button" tabindex="0" aria-controls="w-nav-overlay-0" aria-haspopup="menu" aria-expanded="false">
-                <div class="menu-image-wrap">
-                  <img width="25" loading="lazy" alt="" src="/jenna/6958cc0f4aeab844cbb10aba_icons8-hamburger-100.png" class="menu-image show" style="opacity:1;">
-                  <img width="25" loading="lazy" alt="" src="/jenna/690067d1eee3b00bd99b13b3_icons8-close-250.png" class="menu-image close" style="opacity:0;">
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <nav role="navigation" class="navbar-menu-wrap w-nav-menu">
-          <div class="absolute-background"></div>
-          <div class="navbar-in-menu-wrap">
-            <div class="navbar-main-menu-wrap">
-              <div class="navbar-main-menu">
-                <a href="#header-home" class="navbar-item w-inline-block">
-                  <div class="navbar-item-text-wrapper">
-                    <div class="navbar-item-text default">Início</div>
-                    <div class="navbar-item-text hidden">Início</div>
-                  </div>
-                </a>
-                <a href="#about" class="navbar-item w-inline-block">
-                  <div class="navbar-item-text-wrapper">
-                    <div class="navbar-item-text default">O Método</div>
-                    <div class="navbar-item-text hidden">O Método</div>
-                  </div>
-                </a>
-                <a href="#service" class="navbar-item w-inline-block">
-                  <div class="navbar-item-text-wrapper">
-                    <div class="navbar-item-text default">Os Portais</div>
-                    <div class="navbar-item-text hidden">Os Portais</div>
-                  </div>
-                </a>
-                <a href="#review" class="navbar-item w-inline-block">
-                  <div class="navbar-item-text-wrapper">
-                    <div class="navbar-item-text default">Depoimentos</div>
-                    <div class="navbar-item-text hidden">Depoimentos</div>
-                  </div>
-                </a>
-                <a href="#project" class="navbar-item w-inline-block">
-                  <div class="navbar-item-text-wrapper">
-                    <div class="navbar-item-text default">Garantir Vaga</div>
-                    <div class="navbar-item-text hidden">Garantir Vaga</div>
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-        </nav>
-        <div class="w-nav-overlay" data-wf-ignore="" id="w-nav-overlay-0"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- =========================================================
-     HERO
-========================================================= -->
-<section id="hero" class="section hero">
-  <div class="w-layout-blockcontainer main-container hero w-container">
-    <div class="overlay-mobile"></div>
-    <div class="wrapper-hero">
-      <div class="content-hero-top null"></div>
-      <div class="content-hero-mid">
-        <div class="wrapper-block-double-content">
-          <div class="text-main-hero" aria-label="Fluência">Fluência</div>
-        </div>
-      </div>
-      <div class="content-hero-bot">
-        <div class="wrapper-tag-hero">
-          <div class="text-tagline-std">Inglês para Profissionais</div>
-        </div>
-        <div class="wrapper-tag-hero">
-          <div class="text-tagline-std">15 min/dia</div>
-        </div>
-        <div class="wrapper-tag-hero">
-          <div class="text-tagline-std">Turma Alpha</div>
-        </div>
-        <div class="wrapper-tag-hero">
-          <div class="text-tagline-std">30 Dias</div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="outer-bg-hero">
-    <div class="inner-bg-hero _1" style="translate:none;rotate:none;scale:none;transform:translate3d(0px,0px,0px) scale(0.3,0.3);opacity:1;">
-      <img src="/jenna/695dd5c69867aabab05db53d_cyberpunk_neon_visor_1 (1).webp" loading="lazy" sizes="(max-width:1440px) 100vw,1440px" alt="Profissional com foco intenso — LexiQuest" class="image-bg-change">
-    </div>
-    <div class="inner-bg-hero _2" style="translate:none;rotate:none;scale:none;transform:translate3d(0px,0px,0px) scale(0.3,0.3);opacity:1;">
-      <img src="/jenna/695376b842d4c1513b455d25_dynamic_motion_capture_1.webp" loading="lazy" sizes="(max-width:1440px) 100vw,1440px" alt="Movimento e fluidez — fala em inglês" class="image-bg-change">
-    </div>
-    <div class="inner-bg-hero _3" style="translate:none;rotate:none;scale:none;transform:translate3d(0px,0px,0px) scale(0.3,0.3);opacity:1;">
-      <img src="/jenna/695dd72a6b1408e33a0f8604_heroic_silhouette_glow_1.webp" loading="lazy" sizes="(max-width:1440px) 100vw,1440px" alt="Silhueta heroica com brilho — confiança na fala" class="image-bg-change">
-    </div>
-    <div class="inner-bg-hero _4" style="translate:none;rotate:none;scale:none;transform:translate3d(0px,0px,0px);opacity:1;">
-      <img src="/jenna/695376b7a8fc50e70ef6b88e_goggles_close_up_1.webp" loading="lazy" sizes="(max-width:1440px) 100vw,1440px" alt="Visão focada — aluno LexiQuest" class="image-bg-change">
-    </div>
-  </div>
-</section>
-
-<!-- =========================================================
-     ABOUT — O MÉTODO
-========================================================= -->
-<div data-w-id="about-wrap" class="wrapper-about">
-  <section id="about" class="section about">
-    <div class="w-layout-blockcontainer main-container test w-container">
-      <div class="wrapper-test">
-        <div class="wrapper-heading-about-left" style="will-change:transform;transform:translate3d(-110%,0px,0px);">
-          <div class="heading-about-left" aria-label="Treino que destrava a fala. Sem desculpas. Sem tradução.">
-            Treino que destrava a fala. Sem desculpas. Sem tradução.
-          </div>
-          <div class="wrapper-images-decorative _1" style="translate:none;rotate:none;scale:none;transform:perspective(450.45px) translate3d(0px,0px,0px);">
-            <img src="/jenna/694f7d944707d4d901d3869c_glowing_silhouette_portrait_1 (3).webp" loading="lazy" sizes="(max-width:767px) 100vw,(max-width:991px) 95vw,940px" alt="Profissional confiante — fala fluente em inglês" class="image-decorative _1" style="will-change:transform;">
-          </div>
-        </div>
-        <div class="wrapper-heading-about-right" style="will-change:transform;transform:translate3d(110%,0px,0px);">
-          <div class="heading-about-right" aria-label="Treino que destrava a fala. Sem desculpas. Sem tradução.">
-            Treino que destrava a fala. Sem desculpas. Sem tradução.
-          </div>
-          <div class="wrapper-images-decorative _2" style="translate:none;rotate:none;scale:none;transform:perspective(450.45px) translate3d(0px,0px,0px);">
-            <img src="/jenna/695376b7a8fc50e70ef6b88e_goggles_close_up_1.webp" loading="lazy" sizes="(max-width:767px) 100vw,(max-width:991px) 95vw,940px" alt="Visão de precisão — método LexiQuest" class="image-decorative _2" style="will-change:transform;">
-          </div>
-        </div>
-        <div class="outer-main-content-about">
-          <div class="inner-main-content">
-            <div class="wrapper-image-about">
-              <img src="/jenna/694f7e1264c78be41580932b_9c39c6e77d290f51b5761e8da9909c03_vivid_profile_1.webp" loading="lazy" sizes="(max-width:767px) 100vw,(max-width:991px) 95vw,940px" alt="Gabriel Lima — mentor LexiQuest" class="image-about">
-            </div>
-            <div class="wrapper-descriptions-about">
-              <p class="description-about" aria-label="Você já consome inglês todo dia. O problema é que seu cérebro aprendeu a entender, não a falar. A LexiQuest muda isso com 15 minutos de prática diária deliberada e 3 mentorias por semana com Gabe.">
-                Você já consome inglês todo dia. O problema é que seu cérebro aprendeu a entender, não a falar. A LexiQuest muda isso com 15 minutos de prática diária deliberada e 3 mentorias por semana com Gabe.
-              </p>
-            </div>
-          </div>
-          <div class="move-tag-section _1">
-            <div class="text-tag-section _1" aria-label="Método">Método</div>
-          </div>
-          <div class="move-tag-section _2">
-            <div class="wrapper-achievement _1">
-              <div class="inner-achievement">
-                <div data-number="15" class="achievement-number">15</div>
-                <div class="symbol first" aria-label="min">min</div>
-              </div>
-              <div class="wrapper-text-mini-achieve">
-                <div class="text-mini-achieve" aria-label="Prática diária">Prática diária</div>
-              </div>
-            </div>
-            <div class="wrapper-achievement _2">
-              <div class="inner-achievement">
-                <div data-number="30" class="achievement-number">30</div>
-                <div class="symbol second" aria-label="dias">dias</div>
-              </div>
-              <div class="wrapper-text-mini-achieve">
-                <div class="text-mini-achieve" aria-label="Garantia de resultado">Garantia de resultado</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="spacer-trigger"></div>
-  </section>
+<!-- URGENCY STRIP -->
+<div class="urgency-strip">
+  🔴 TURMA ALPHA · APENAS 15 VAGAS · R$197/MÊS · INSCRIÇÕES ABERTAS
 </div>
 
-<!-- =========================================================
-     SERVICES — OS 4 PORTAIS
-========================================================= -->
-<section class="section service">
-  <div class="w-layout-blockcontainer main-container service w-container">
-    <div class="wrapper-service">
-      <div class="wrapper-heading-absolute">
-        <div id="service" class="wrapper-heading-service">
-          <div class="text-heading-service" aria-label="Portais">Portais</div>
+<!-- NAVBAR -->
+<div data-animation="default" class="header w-nav" data-easing2="ease" data-easing="ease" data-collapse="medium" role="banner" data-duration="400">
+  <div class="top-banner-section">
+    <div class="w-layout-blockcontainer container w-container">
+      <div class="top-banner-wrapper">
+        <div class="top-banner-main-div">
+          <div class="banner-text">contato@lexiquest.com.br</div>
+          <div class="banner-text">/</div>
+          <div class="banner-text">WhatsApp disponível 24/7 via AIDA</div>
+        </div>
+        <div class="top-banner-main-div">
+          <div class="banner-text">MENTORIA COM GABE · 3×/SEMANA</div>
+          <div class="banner-text">/</div>
+          <div class="banner-text">TURMA ALPHA 2026</div>
         </div>
       </div>
-      <div class="wrapper-content-service _1">
-        <div class="wrapper-card-flip">
-          <div class="outer-card-flip _1">
-            <div class="inner-card-flip front">
-              <div class="tittle-service" aria-label="Jordan">Jordan</div>
-              <div class="text-description-service _1" aria-label="Fundamentos e Fonética">Fundamentos &amp; Fonética</div>
-              <img src="/jenna/6951de72bb4ac58bb76a80ff_futuristic_portrait_1.webp" loading="lazy" alt="Portal Jordan — Fundamentos e Fonética" class="image-card-service">
-            </div>
-            <div class="inner-card-flip back">
-              <div class="tittle-service white">Portal 01</div>
-              <p class="text-p-card-service">Domine a articulação dos fonemas, conectores de discurso e ritmo da fala para ser compreendido sem esforço em qualquer conversa.</p>
-              <a href="#project" class="link-card-service w-inline-block">
-                <div class="text-link-service">Garantir vaga</div>
-                <div class="icon-link-service">→</div>
-              </a>
-            </div>
+    </div>
+  </div>
+  <div class="container w-container">
+    <div class="nav-wrapper">
+      <a href="#home" class="brand-link w-nav-brand">
+        <img src="/synthetic/images/lexiquest_logo_white.png" loading="eager" alt="LexiQuest" class="logo logo-lq">
+      </a>
+      <nav role="navigation" class="nav-menu w-nav-menu">
+        <div class="nav-link-div">
+          <a href="#about" class="nav-link w-nav-link">O MÉTODO</a>
+          <a href="#services" class="nav-link w-nav-link">OS PORTAIS</a>
+          <a href="#pricing" class="nav-link w-nav-link">TURMA ALPHA</a>
+          <a href="#studies" class="nav-link w-nav-link">CIÊNCIA</a>
+          <a href="#faq" class="nav-link w-nav-link">FAQ</a>
+        </div>
+      </nav>
+      <div class="nav-button-div">
+        <a href="https://wa.me/5511999999999?text=Quero+entrar+na+Turma+Alpha+da+LexiQuest" target="_blank" class="common-button mobile-hide w-inline-block">
+          <div class="button-div nav-button-div">
+            <div>GARANTIR VAGA</div>
           </div>
-        </div>
-      </div>
-      <div class="wrapper-content-service _2">
-        <div class="wrapper-card-flip">
-          <div class="outer-card-flip _2">
-            <div class="inner-card-flip front">
-              <div class="tittle-service" aria-label="Miles">Miles</div>
-              <div class="text-description-service _2" aria-label="Conversação e Roleplays">Conversação &amp; Roleplays</div>
-              <img src="/jenna/6951e4151365e26a20553e08_futuristic_sci_fi_portrait_1.webp" loading="lazy" alt="Portal Miles — Conversação e Roleplays" class="image-card-service">
-            </div>
-            <div class="inner-card-flip back">
-              <div class="tittle-service white">Portal 02</div>
-              <p class="text-p-card-service">Simulações de reuniões diárias, entrevistas de emprego, alinhamentos e 1:1s. Fale sem gaguejar ou travar em situações reais de trabalho.</p>
-              <a href="#project" class="link-card-service w-inline-block">
-                <div class="text-link-service">Garantir vaga</div>
-                <div class="icon-link-service">→</div>
-              </a>
-            </div>
+          <div class="button-arrow-div">
+            <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
           </div>
-        </div>
-      </div>
-      <div class="wrapper-content-service _3">
-        <div class="wrapper-card-flip">
-          <div class="outer-card-flip _3">
-            <div class="inner-card-flip front">
-              <div class="tittle-service" aria-label="Zack">Zack</div>
-              <div class="text-description-service _3" aria-label="Estrutura Técnica e Clareza">Estrutura Técnica &amp; Clareza</div>
-              <img src="/jenna/6951e416716fe1695c8622f5_reflective_jacket_vision_1.webp" loading="lazy" alt="Portal Zack — Estrutura Técnica e Clareza" class="image-card-service">
-            </div>
-            <div class="inner-card-flip back">
-              <div class="tittle-service white">Portal 03</div>
-              <p class="text-p-card-service">Estruturação de raciocínio, respostas concisas e eliminação de vícios de tradução. Fale com precisão técnica em inglês como você fala em português.</p>
-              <a href="#project" class="link-card-service w-inline-block">
-                <div class="text-link-service">Garantir vaga</div>
-                <div class="icon-link-service">→</div>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="wrapper-content-service _4">
-        <div class="wrapper-card-flip">
-          <div class="outer-card-flip _4">
-            <div class="inner-card-flip front">
-              <div class="tittle-service" aria-label="Alexandra">Alexandra</div>
-              <div class="text-description-service _4" aria-label="Fluência Avançada e Negociação">Fluência Avançada &amp; Negociação</div>
-              <img src="/jenna/6951e43a9163bef776f85dcc_fiery_surreal_profile_art_1.webp" loading="lazy" alt="Portal Alexandra — Fluência Avançada e Negociação" class="image-card-service">
-            </div>
-            <div class="inner-card-flip back">
-              <div class="tittle-service white">Portal 04</div>
-              <p class="text-p-card-service">Register, persuasão e nível B2 operacional. Negocie, apresente e lidere em inglês com a segurança de quem nasceu falando.</p>
-              <a href="#project" class="link-card-service w-inline-block">
-                <div class="text-link-service">Garantir vaga</div>
-                <div class="icon-link-service">→</div>
-              </a>
-            </div>
+        </a>
+        <div class="menu-button w-nav-button" aria-label="menu" role="button" tabindex="0" aria-controls="w-nav-overlay-0" aria-haspopup="menu" aria-expanded="false">
+          <div class="menu-toggle" style="width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;cursor:pointer;">
+            <span style="display:block;width:24px;height:2px;background:#fff;border-radius:2px;"></span>
+            <span style="display:block;width:24px;height:2px;background:#fff;border-radius:2px;"></span>
+            <span style="display:block;width:16px;height:2px;background:#fff;border-radius:2px;align-self:flex-start;margin-left:4px;"></span>
           </div>
         </div>
       </div>
     </div>
   </div>
+  <div class="w-nav-overlay" data-wf-ignore="" id="w-nav-overlay-0"></div>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero-section">
+  <div class="w-layout-blockcontainer container w-container">
+    <div class="hero-wrapper">
+      <div class="hero-detail-div">
+        <div class="sub-heading-text">SEM ENROLAÇÃO. SEM GRINGO FAKE.</div>
+        <div class="hero-heading-div">
+          <h1 class="h1-heading">
+            <span class="gradient-text">FALE INGLÊS</span>
+            <span class="h1-span"> COM QUEM REALMENTE TRAVA.</span>
+          </h1>
+        </div>
+        <p class="paragraph hero-paragraph">
+          O LexiQuest foi construído para profissionais brasileiros que entendem inglês mas travam na hora de falar. Combinamos IA conversacional 24/7 (AIDA), 3 mentorias semanais ao vivo com o Gabe e o método Spaced Recasting — a mesma técnica validada em estudos de aquisição de segunda língua.
+        </p>
+        <div class="common-button-div">
+          <a href="https://wa.me/5511999999999?text=Quero+entrar+na+Turma+Alpha+da+LexiQuest" target="_blank" class="common-button w-inline-block">
+            <div class="button-div">
+              <div>GARANTIR MINHA VAGA</div>
+            </div>
+            <div class="button-arrow-div">
+              <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
+            </div>
+          </a>
+          <a href="#about" class="common-button w-inline-block">
+            <div class="common-button button-outline">
+              <div class="button-div button-outline">
+                <div>VER O MÉTODO</div>
+              </div>
+              <div class="button-arrow-div button-outline">
+                <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="garantia-badge">
+          ✅ Garantia condicional de 30 dias · 15 vagas · R$197/mês
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Webflow hero animations placeholders -->
+  <div class="hero-animation-04"></div>
+  <div class="hero-animation-03"></div>
+  <div class="hero-animation-02"></div>
+  <div class="hero-animation-01"></div>
 </section>
 
-<!-- =========================================================
-     PROJECTS — INVESTIMENTO / TURMA ALPHA
-========================================================= -->
-<section id="project" class="section project">
-  <div class="w-layout-blockcontainer main-container w-container">
-    <div class="wrapper-project">
-      <div class="wrapper-heading-project">
-        <div class="text-heading-project" aria-label="Turma Alpha">Turma Alpha</div>
+<!-- LOGOS / PROVA: PERFIL DO ALUNO IDEAL -->
+<section class="company-logo-section">
+  <div class="w-layout-blockcontainer container w-container">
+    <div class="company-logo-wrapper">
+      <div class="sub-heading-text company-logo-text">FEITO PARA QUEM JÁ SABE — MAS AINDA TRAVA:</div>
+      <div class="company-logo-div" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:center;margin-top:20px;">
+        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">💻 DEVS &amp; ENGENHEIROS</div>
+        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">📊 PMs &amp; ANALISTAS</div>
+        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">🎨 DESIGNERS</div>
+        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">🏢 FOUNDERS &amp; C-LEVELS</div>
+        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">🌐 CANDIDATOS A VAGAS INTERNACIONAIS</div>
       </div>
-      <div class="wrapper-list-project">
+    </div>
+  </div>
+</section>
 
-        <!-- Card principal de investimento -->
-        <div class="card-project" style="background:rgba(168,85,247,0.08);border:1px solid rgba(168,85,247,0.3);border-radius:16px;padding:2.5rem;margin-bottom:2rem;">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1.5rem;">
-            <div>
-              <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.15em;color:#a855f7;font-weight:600;margin-bottom:0.75rem;">Investimento</div>
-              <div style="font-size:3.5rem;font-weight:700;line-height:1;color:#fff;">R$ 197<span style="font-size:1.25rem;font-weight:400;color:#9ca3af;">/mês</span></div>
-              <div style="font-size:0.9rem;color:#9ca3af;margin-top:0.5rem;">Apenas 15 vagas · Turma Alpha 2026</div>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:0.75rem;min-width:260px;">
-              <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.9rem;color:#d1d5db;">
-                <span style="color:#a855f7;font-size:1.1rem;">✓</span> AIDA 24/7 no LibreChat
+<!-- ABOUT: O MÉTODO -->
+<section id="about" class="section">
+  <div class="w-layout-blockcontainer container w-container">
+    <div class="common-heading-div text-center">
+      <h2 class="h2-heading">
+        <span class="h2-span gradient-text">NÃO É UM CURSO.</span>
+        <span class="h2-span-block"> É UM SISTEMA DE DESBLOQUEIO.</span>
+      </h2>
+      <p class="paragraph common-paragraph">
+        Enquanto cursos de inglês ensinam gramática isolada, o LexiQuest treina o seu <em>reflexo de fala</em> — a capacidade de produzir frases corretas sem traduzir mentalmente. Isso é possível graças a três pilares integrados que agem juntos.
+      </p>
+    </div>
+
+    <!-- Contadores -->
+    <div class="about-count-wrapper">
+      <div class="about-count-div">
+        <img src="/hyperfit/684bd72d903f201509ea6d4b_about-icon1.svg" loading="lazy" alt="" class="about-icon">
+        <div class="sub-heading-text about-count-text-01">5 ANOS DE MÉTODO REFINADO</div>
+      </div>
+      <img src="/hyperfit/684c15fb9f7d6a3c29721e9e_line.svg" loading="lazy" alt="" class="line-icon">
+      <div class="about-count-div">
+        <img src="/hyperfit/684bd72dd86fe80724383916_about-icon2.svg" loading="lazy" alt="" class="about-icon">
+        <div class="sub-heading-text about-count-text-02">IA AIDA · SPARRING 24/7</div>
+      </div>
+      <img src="/hyperfit/684c15fb9f7d6a3c29721e9e_line.svg" loading="lazy" alt="" class="line-icon">
+      <div class="about-count-div">
+        <img src="/hyperfit/684bd72ee930cf1c40a52161_about-icon3.svg" loading="lazy" alt="" class="about-icon">
+        <div class="sub-heading-text about-count-text-03">3 MENTORIAS/SEMANA COM GABE</div>
+      </div>
+    </div>
+
+    <!-- Grid de imagens do projeto -->
+    <div class="w-layout-grid about-image-grid">
+      <div class="about-image-div">
+        <img class="about-image" src="/synthetic/images/cap1_problema_videocall.jpg"
+          alt="Profissional travada em videochamada em inglês — o problema que o LexiQuest resolve"
+          loading="lazy" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+        <img src="/hyperfit/684c20bb24f6e4bcc3c09599_about-small1.svg" loading="lazy" alt="" class="about-small-image-01">
+        <img src="/hyperfit/684c20bbc1ca63b370020058_about-small2.svg" loading="lazy" alt="" class="about-small-image-02">
+      </div>
+      <div class="about-image-div">
+        <img class="about-image" src="/synthetic/images/cap2_rotina_morning.jpg"
+          alt="Aluno praticando inglês na rotina matinal com a IA AIDA — LexiQuest"
+          loading="lazy" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+        <img src="/hyperfit/684c20bbbbdb123e95db969e_about-small4.svg" loading="lazy" alt="" class="about-small-image-04">
+        <img src="/hyperfit/684c20bc4e0575a0fcc0dc1a_about-small5.svg" loading="lazy" alt="" class="about-small-image-05">
+      </div>
+      <img src="/hyperfit/684c20bb9df695e212bbd06a_about-small3.svg" loading="lazy" alt="" class="about-small-image-03">
+    </div>
+
+    <!-- Parceiros / All Net -->
+    <div class="client-logo-wrapper">
+      <div class="sub-heading-text company-logo-text">COMO O GABE CHEGOU AQUI</div>
+      <div style="max-width:640px;margin:20px auto 0;text-align:center;color:rgba(255,255,255,0.65);font-size:15px;line-height:1.7;">
+        Gabriel Ferreira Lima (Gabe) passou 5 anos refinando o método na mentoria individual e no programa All Net antes de criar o LexiQuest. Mais de 300 horas de sessões 1:1 com profissionais de tecnologia e negócios revelaram o padrão: quem trava não precisa de mais vocabulário — precisa de <strong>volume de output supervisionado</strong> com feedback imediato.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS: OS 5 PORTAIS -->
+<section id="services" class="section background-gray">
+  <div class="w-layout-blockcontainer container w-container">
+    <div class="service-wrapper">
+      <div id="w-node-services-sticky" class="service-sticky-div">
+        <div class="common-heading-div">
+          <div class="sub-heading-text">OS PORTAIS</div>
+          <h2 class="h2-heading">
+            <span class="h2-span gradient-text">NÃO SÃO AULAS.</span>
+            <span class="h2-span-block"> SÃO FASES DE DESBLOQUEIO.</span>
+          </h2>
+          <p class="paragraph service-paragraph">
+            Cada portal tem um guardião, uma missão e métricas claras de progressão. Você sabe exatamente onde está e o que fazer para avançar.
+          </p>
+          <div class="common-button-div margin-top">
+            <a href="https://wa.me/5511999999999?text=Quero+entrar+na+Turma+Alpha+da+LexiQuest" target="_blank" class="common-button w-inline-block">
+              <div class="button-div">
+                <div>VER PREÇO</div>
               </div>
-              <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.9rem;color:#d1d5db;">
-                <span style="color:#a855f7;font-size:1.1rem;">✓</span> 3 mentorias/semana com Gabe
+              <div class="button-arrow-div">
+                <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
               </div>
-              <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.9rem;color:#d1d5db;">
-                <span style="color:#a855f7;font-size:1.1rem;">✓</span> 4 Portais no Moodle
-              </div>
-              <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.9rem;color:#d1d5db;">
-                <span style="color:#a855f7;font-size:1.1rem;">✓</span> Boss Raids com Gabe (30 min)
-              </div>
-              <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.9rem;color:#d1d5db;">
-                <span style="color:#a855f7;font-size:1.1rem;">✓</span> Garantia 30 dias condicional
-              </div>
-            </div>
-          </div>
-          <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-            <a href="https://wa.me/5511999999999?text=Quero+garantir+minha+vaga+na+Turma+Alpha+da+LexiQuest" target="_blank" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.9rem 2rem;background:#a855f7;color:#fff;font-weight:700;border-radius:999px;text-decoration:none;font-size:0.95rem;transition:all 0.2s;">
-              Garantir Minha Vaga → 
             </a>
-            <a href="#review" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.9rem 2rem;border:1px solid rgba(255,255,255,0.2);color:#d1d5db;font-weight:500;border-radius:999px;text-decoration:none;font-size:0.95rem;">
-              Ver Depoimentos
-            </a>
-          </div>
-          <div style="margin-top:1.25rem;font-size:0.8rem;color:#6b7280;">
-            Faça os treinos diários. Se não sentir evolução real na fala, devolução integral via Pix.
           </div>
         </div>
+      </div>
 
-        <!-- Cases de alunos -->
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;margin-top:1rem;">
-          <div class="card-project" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:1.75rem;">
-            <img src="/jenna/695b2d281cc69ea795952572_futuristic_helmet_scene_1.webp" loading="lazy" alt="André S. — Engenheiro de Software" style="width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:1rem;">
-            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.12em;color:#a855f7;font-weight:600;margin-bottom:0.5rem;">Case 01 · Engenharia de Software</div>
-            <div style="font-size:1.05rem;font-weight:600;color:#fff;margin-bottom:0.75rem;line-height:1.3;">De espectador silencioso nas dailies para líder de reuniões globais.</div>
-            <div style="font-size:1.8rem;font-weight:700;color:#a855f7;">−85%</div>
-            <div style="font-size:0.8rem;color:#9ca3af;">hesitação na fala em chamadas</div>
+      <div id="w-node-services-cards" class="service-detail-div">
+        <!-- Portal 0 -->
+        <div class="service-card">
+          <div class="service-heading-div">
+            <h3 class="h3-heading service-heading">PORTAL 0 · O PRÓLOGO</h3>
+            <p class="large-paragraph service-paragraph">Diagnóstico de nível, mapa de objetivos e primeiro contato com a AIDA. Aberto a todos antes da matrícula.</p>
           </div>
-          <div class="card-project" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:1.75rem;">
-            <img src="/jenna/695b2d4004028234840ed847_luminous_abstract_glow.webp" loading="lazy" alt="Juliana M. — Product Manager" style="width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:1rem;">
-            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.12em;color:#a855f7;font-weight:600;margin-bottom:0.5rem;">Case 02 · Product Management</div>
-            <div style="font-size:1.05rem;font-weight:600;color:#fff;margin-bottom:0.75rem;line-height:1.3;">Passou na entrevista para a vaga internacional que tentou 3x sem sucesso.</div>
-            <div style="font-size:1.8rem;font-weight:700;color:#a855f7;">3ª</div>
-            <div style="font-size:0.8rem;color:#9ca3af;">tentativa — desta vez aprovada</div>
+          <div class="service-count-div">
+            <div class="service-image-div">
+              <img src="/synthetic/images/portal_opening.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
+              <img class="service-image-02" src="/synthetic/images/portal0_mockup.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/passo1_quiz.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
+            </div>
+            <div class="service-count-number">00</div>
           </div>
-          <div class="card-project" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:1.75rem;">
-            <img src="/jenna/695b2d4096ba170fa8e40677_urban_glitch_display.webp" loading="lazy" alt="Marcos R. — Designer" style="width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:1rem;">
-            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.12em;color:#a855f7;font-weight:600;margin-bottom:0.5rem;">Case 03 · Product Design</div>
-            <div style="font-size:1.05rem;font-weight:600;color:#fff;margin-bottom:0.75rem;line-height:1.3;">Fechou a lacuna entre o inglês de estudo e o inglês de reunião.</div>
-            <div style="font-size:1.8rem;font-weight:700;color:#a855f7;">B2</div>
-            <div style="font-size:0.8rem;color:#9ca3af;">nível operacional atingido</div>
+          <div class="service-bottom-line"></div>
+        </div>
+
+        <!-- Portal 1 -->
+        <div class="service-card">
+          <div class="service-heading-div">
+            <h3 class="h3-heading service-heading">PORTAL 1 · GUARDIÃO JORDAN</h3>
+            <p class="large-paragraph service-paragraph">Desbloqueio fonético. Jordan, com sotaque de Austin, troca pronúncia e ritmo — de A1 a A2. Foco: você consegue se fazer entender sem repetições.</p>
           </div>
-          <div class="card-project" style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:1.75rem;">
-            <img src="/jenna/695b2d40a59fc3a75f7219f9_digital_urban_fusion.webp" loading="lazy" alt="Eduardo F. — Dev Sênior" style="width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:1rem;">
-            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.12em;color:#a855f7;font-weight:600;margin-bottom:0.5rem;">Case 04 · Desenvolvimento de Software</div>
-            <div style="font-size:1.05rem;font-weight:600;color:#fff;margin-bottom:0.75rem;line-height:1.3;">Não é mais inglês. É reflexo. Falo sem me ouvir pensar.</div>
-            <div style="font-size:1.8rem;font-weight:700;color:#a855f7;">∞</div>
-            <div style="font-size:0.8rem;color:#9ca3af;">reflexo inconsciente instalado</div>
+          <div class="service-count-div">
+            <div class="service-image-div">
+              <img src="/synthetic/images/bossraid_portal1.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
+              <img class="service-image-02" src="/synthetic/images/cap1_cafeteria.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/cap1_paralisia_hands.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
+            </div>
+            <div class="service-count-number">01</div>
+          </div>
+          <div class="service-bottom-line"></div>
+        </div>
+
+        <!-- Portal 2 -->
+        <div class="service-card">
+          <div class="service-heading-div">
+            <h3 class="h3-heading service-heading">PORTAL 2 · GUARDIÃO MILES</h3>
+            <p class="large-paragraph service-paragraph">Conversação e roleplays de situações reais: reuniões, calls, negociações. Miles simula colegas de empresa — de A2 a B1.</p>
+          </div>
+          <div class="service-count-div">
+            <div class="service-image-div">
+              <img src="/synthetic/images/cap2_metodo.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
+              <img class="service-image-02" src="/synthetic/images/cap2_waveform_mobile.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/passo2_mentoria.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
+            </div>
+            <div class="service-count-number">02</div>
+          </div>
+          <div class="service-bottom-line"></div>
+        </div>
+
+        <!-- Portal 3 -->
+        <div class="service-card">
+          <div class="service-heading-div">
+            <h3 class="h3-heading service-heading">PORTAL 3 · GUARDIÃO ZACK</h3>
+            <p class="large-paragraph service-paragraph">Estrutura técnica e escrita profissional: e-mails, Slack, documentação. Zack exige precisão — território B1 a B2.</p>
+          </div>
+          <div class="service-count-div">
+            <div class="service-image-div">
+              <img src="/synthetic/images/bossraid_portal3.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
+              <img class="service-image-02" src="/synthetic/images/cap3_reuniao.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/cap3_preparacao.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
+            </div>
+            <div class="service-count-number">03</div>
+          </div>
+          <div class="service-bottom-line"></div>
+        </div>
+
+        <!-- Portal 4 -->
+        <div class="service-card border-bottom">
+          <div class="service-heading-div">
+            <h3 class="h3-heading service-heading">PORTAL 4 · GUARDIÃ ALEXANDRA</h3>
+            <p class="large-paragraph service-paragraph">Fluência e negociação B2+. Alexandra simula entrevistas internacionais, pitches e conversas de alto nível. Domínio C1 ao horizonte.</p>
+          </div>
+          <div class="service-count-div">
+            <div class="service-image-div">
+              <img src="/synthetic/images/bossraid_portal4.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
+              <img class="service-image-02" src="/synthetic/images/cap3_threshold_mountain.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/dia4_fluencia.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
+            </div>
+            <div class="service-count-number">04</div>
+          </div>
+          <div class="service-bottom-line"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TREINADORES: GABE + AIDA -->
+<section class="section">
+  <div class="w-layout-blockcontainer container w-container">
+    <div class="common-heading-div text-center">
+      <h2 class="h2-heading">
+        <span class="h2-span gradient-text">SEU TIME DE FLUÊNCIA</span>
+        <span class="h2-span-block"> HUMANO + IA, 24/7.</span>
+      </h2>
+      <p class="paragraph common-paragraph">
+        Você não fica sozinho com um app. Você tem um mentor real e uma IA que aprende com seu padrão de fala — trabalhando juntos.
+      </p>
+    </div>
+
+    <div class="about-count-wrapper trainer-count-wrapper">
+      <div class="about-count-div">
+        <img src="/hyperfit/684fc4aac7e02f3dad49c3d5_profile-icon.svg" loading="lazy" alt="" class="about-icon">
+        <div class="sub-heading-text trainer-count-text-01">FEEDBACK HUMANO REAL</div>
+      </div>
+      <img src="/hyperfit/684c15fb9f7d6a3c29721e9e_line.svg" loading="lazy" alt="" class="line-icon">
+      <div class="about-count-div">
+        <img src="/hyperfit/684fc4aa016df490500fe3b6_certificate-icon.svg" loading="lazy" alt="" class="about-icon">
+        <div class="sub-heading-text trainer-count-text-02">5 ANOS DE MÉTODO TESTADO</div>
+      </div>
+      <img src="/hyperfit/684c15fb9f7d6a3c29721e9e_line.svg" loading="lazy" alt="" class="line-icon">
+      <div class="about-count-div">
+        <img src="/hyperfit/684fc4aabb8ed6e01d031039_inclusive-mindset-icon.svg" loading="lazy" alt="" class="about-icon">
+        <div class="sub-heading-text trainer-count-text-03">SPACED RECASTING VALIDADO</div>
+      </div>
+    </div>
+
+    <div class="w-layout-grid trainer-grid">
+      <!-- Gabe -->
+      <div class="trainer-div">
+        <div class="trainer-card">
+          <div class="trainer-image-div">
+            <img src="/synthetic/images/passo2_mentoria.jpg" loading="lazy"
+              alt="Gabriel Ferreira Lima — Mentor do LexiQuest" class="trainer-image"
+              style="width:100%;height:100%;object-fit:cover;">
+            <img src="/synthetic/images/lexiquest_badge_white.png" loading="lazy"
+              height="80" alt="LexiQuest Badge" class="trainer-small-image"
+              style="position:absolute;bottom:16px;right:16px;width:80px;height:auto;">
+          </div>
+          <div class="trainer-info-div">
+            <div class="h3-heading">GABRIEL LIMA (GABE)</div>
+            <div class="paragraph">Mentor · Fundador do LexiQuest · Ex-All Net</div>
+          </div>
+        </div>
+        <p style="margin-top:16px;color:rgba(255,255,255,0.65);font-size:14px;line-height:1.6;">
+          5 anos treinando profissionais que entendem inglês mas travam na fala. Criou o método Spaced Recasting após identificar que 73% dos erros de fluência são padrões repetitivos — e treináveis em semanas, não anos.
+        </p>
+      </div>
+
+      <!-- AIDA -->
+      <div class="trainer-div">
+        <div class="trainer-card">
+          <div class="trainer-image-div">
+            <img src="/synthetic/images/cap3_reuniao.jpg" loading="lazy"
+              alt="AIDA — IA Conversacional do LexiQuest" class="trainer-image"
+              style="width:100%;height:100%;object-fit:cover;">
+            <img src="/synthetic/images/lexiquest_icon_white.png" loading="lazy"
+              height="60" alt="AIDA IA Icon" class="trainer-small-image"
+              style="position:absolute;bottom:16px;right:16px;width:60px;height:auto;">
+          </div>
+          <div class="trainer-info-div">
+            <div class="h3-heading">AIDA · IA SPARRING 24/7</div>
+            <div class="paragraph">Parceira de Conversação · LibreChat · Sem juízo</div>
+          </div>
+        </div>
+        <p style="margin-top:16px;color:rgba(255,255,255,0.65);font-size:14px;line-height:1.6;">
+          AIDA roda no LibreChat e está disponível a qualquer hora para roleplays, perguntas, correções e treino de pronúncia. Ela não julga. Ela recasta. Cada erro que você comete vira uma oportunidade de fixação.
+        </p>
+      </div>
+
+      <!-- Terceiro card: a trilha -->
+      <div class="trainer-div" style="grid-column: 1 / -1;">
+        <div style="background:#111;border:1px solid rgba(74,222,128,0.15);border-radius:16px;overflow:hidden;">
+          <img src="/synthetic/images/cap3_adventure_map.jpg" loading="lazy"
+            alt="Mapa da trilha dos 5 portais do LexiQuest"
+            style="width:100%;height:280px;object-fit:cover;display:block;">
+          <div style="padding:28px;">
+            <div class="sub-heading-text" style="color:var(--lq-green);margin-bottom:12px;">A TRILHA COMPLETA</div>
+            <h3 class="h3-heading" style="margin-bottom:12px;">Do travamento ao B2/C1 em 6 meses.</h3>
+            <p style="color:rgba(255,255,255,0.65);font-size:15px;line-height:1.7;margin:0;">
+              Portal 0 (diagnóstico) → Portal 1 Jordan (fonética) → Portal 2 Miles (conversação) → Portal 3 Zack (técnico/escrita) → Portal 4 Alexandra (fluência e negociação). Cada fase tem métricas de saída — você só avança quando tá pronto.
+            </p>
           </div>
         </div>
       </div>
@@ -380,364 +673,480 @@
   </div>
 </section>
 
-<!-- =========================================================
-     TESTIMONIALS / REVIEW
-========================================================= -->
-<section id="review" class="section testimonial">
-  <div class="w-layout-blockcontainer main-container w-container">
-    <div class="wrapper-testimonial">
-      <div class="wrapper-heading-ta">
-        <div class="text-heading-ta" aria-label="Depoimentos">Depoimentos</div>
-      </div>
-      <div class="wrapper-list-ta">
-        <div class="card-ta">
-          <div class="wrapper-info-ta">
-            <img src="/jenna/6951de72bb4ac58bb76a80ff_futuristic_portrait_1.webp" loading="lazy" alt="André S." class="image-ta">
-            <div class="wrapper-name-ta">
-              <div class="name-ta">André S.</div>
-              <div class="role-ta">Engenheiro de Software · Daily Standups &amp; Demos</div>
-            </div>
-          </div>
-          <div class="wrapper-stars-ta">
-            <span>★★★★★</span>
-          </div>
-          <p class="text-ta">"Fui de espectador silencioso nas dailies para liderança de reuniões técnicas globais. A AIDA do LibreChat me treinou sem julgamento — 15 minutos por dia e os patterns foram entrando. Hoje respondo instantaneamente em inglês."</p>
-        </div>
-        <div class="card-ta">
-          <div class="wrapper-info-ta">
-            <img src="/jenna/6951e4151365e26a20553e08_futuristic_sci_fi_portrait_1.webp" loading="lazy" alt="Juliana M." class="image-ta">
-            <div class="wrapper-name-ta">
-              <div class="name-ta">Juliana M.</div>
-              <div class="role-ta">Product Manager · International Role</div>
-            </div>
-          </div>
-          <div class="wrapper-stars-ta">
-            <span>★★★★★</span>
-          </div>
-          <p class="text-ta">"Passei na entrevista para a vaga internacional que tentei 3x sem sucesso. O Gabe me ajudou a entender onde eu travava — não era vocabulário, era ritmo e confiança. O método funciona de verdade."</p>
-        </div>
-        <div class="card-ta">
-          <div class="wrapper-info-ta">
-            <img src="/jenna/6951e416716fe1695c8622f5_reflective_jacket_vision_1.webp" loading="lazy" alt="Marcos R." class="image-ta">
-            <div class="wrapper-name-ta">
-              <div class="name-ta">Marcos R.</div>
-              <div class="role-ta">Product Designer · Design Reviews</div>
-            </div>
-          </div>
-          <div class="wrapper-stars-ta">
-            <span>★★★★★</span>
-          </div>
-          <p class="text-ta">"Meu inglês de reunião vs meu inglês de estudo sempre foram diferentes. A LexiQuest fechou essa lacuna. Os roleplays do Portal Miles foram o que me faltava — simular situações reais antes de vivê-las."</p>
-        </div>
-        <div class="card-ta">
-          <div class="wrapper-info-ta">
-            <img src="/jenna/6951e43a9163bef776f85dcc_fiery_surreal_profile_art_1.webp" loading="lazy" alt="Eduardo F." class="image-ta">
-            <div class="wrapper-name-ta">
-              <div class="name-ta">Eduardo F.</div>
-              <div class="role-ta">Dev Sênior · Tech Leads em inglês</div>
-            </div>
-          </div>
-          <div class="wrapper-stars-ta">
-            <span>★★★★★</span>
-          </div>
-          <p class="text-ta">"Não é mais inglês. É reflexo. Falo sem me ouvir pensar. O Spaced Recasting do Portal Zack instalou padrões que eu nem percebi quando estavam entrando — só percebi quando não precisei mais pensar para responder."</p>
-        </div>
-      </div>
+<!-- PRICING: TURMA ALPHA -->
+<section id="pricing" class="section background-gray">
+  <div class="w-layout-blockcontainer container w-container">
+    <div class="common-heading-div text-center">
+      <div class="vagas-chip">🔴 APENAS 15 VAGAS · TURMA ALPHA</div>
+      <h2 class="h2-heading">
+        <span class="h2-span gradient-text">ACESSO COMPLETO.</span>
+        <span class="h2-span-block"> PREÇO DE LANÇAMENTO.</span>
+      </h2>
+      <p class="paragraph common-paragraph">
+        A Turma Alpha tem vagas limitadas por design — o Gabe acompanha cada aluno individualmente. Quando lotou, fechou.
+      </p>
     </div>
-  </div>
-</section>
 
-<!-- =========================================================
-     FOOTER — CTA FINAL
-========================================================= -->
-<footer class="section footer">
-  <div class="w-layout-blockcontainer main-container w-container">
-    <div class="wrapper-footer">
-      <div class="wrapper-logo-footer">
-        <span style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:2rem;color:#fff;letter-spacing:-0.03em;">Lexi<span style="color:#a855f7;">Quest</span></span>
-      </div>
-      <div class="wrapper-link-footer">
-        <div class="inner-link-web">
-          <a href="#about" class="link-footer w-inline-block">
-            <div class="text-link-footer">O Método</div>
-          </a>
-          <a href="#service" class="link-footer w-inline-block">
-            <div class="text-link-footer">Os Portais</div>
-          </a>
-          <a href="#review" class="link-footer w-inline-block">
-            <div class="text-link-footer">Depoimentos</div>
-          </a>
-          <a href="#project" class="link-footer w-inline-block">
-            <div class="text-link-footer">Garantir Vaga</div>
-          </a>
+    <div class="w-layout-grid plan-grid" style="max-width:960px;margin:48px auto 0;grid-template-columns:1fr 1fr;gap:24px;">
+      <!-- Plano Mensal -->
+      <div class="plan-div" style="background:#0d0d0d;border:1px solid rgba(74,222,128,0.15);border-radius:16px;padding:36px 32px;">
+        <div style="margin-bottom:28px;">
+          <div class="sub-heading-text" style="color:rgba(255,255,255,0.4);margin-bottom:8px;">MENSAL</div>
+          <div style="display:flex;align-items:baseline;gap:4px;">
+            <span style="font-size:48px;font-weight:900;color:#fff;line-height:1;">R$197</span>
+            <span style="color:rgba(255,255,255,0.4);font-size:14px;">/mês</span>
+          </div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.4);margin-top:6px;">cancele quando quiser</div>
         </div>
-      </div>
-      <div style="margin-top:2rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,0.08);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
-        <div style="font-size:0.8rem;color:#6b7280;">© 2026 LexiQuest · contato@lexiquest.com.br</div>
-        <a href="https://wa.me/5511999999999?text=Quero+garantir+minha+vaga+na+Turma+Alpha+da+LexiQuest" target="_blank" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.75rem 1.75rem;background:#a855f7;color:#fff;font-weight:700;border-radius:999px;text-decoration:none;font-size:0.875rem;">
-          Garantir Vaga Alpha →
+        <ul style="list-style:none;padding:0;margin:0 0 32px;display:flex;flex-direction:column;gap:14px;">
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            Acesso à AIDA (IA 24/7 no LibreChat)
+          </li>
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            3 mentorias ao vivo por semana com o Gabe
+          </li>
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            Acesso aos 5 Portais na Arena Moodle
+          </li>
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            Spaced Recasting personalizado
+          </li>
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            Garantia condicional de 30 dias
+          </li>
+        </ul>
+        <a href="https://wa.me/5511999999999?text=Quero+entrar+na+Turma+Alpha+da+LexiQuest" target="_blank" class="common-button w-inline-block" style="width:100%;justify-content:center;">
+          <div class="button-div" style="width:100%;justify-content:center;">
+            <div>QUERO ESSA VAGA</div>
+          </div>
+          <div class="button-arrow-div">
+            <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
+          </div>
         </a>
       </div>
-      <div class="image-footer" style="text-align:center;margin-top:3rem;">
-        <img src="/jenna/695337ceddffbfd5ce9623f6_e6513ba82a228f222579725769ebb3d4_group_253.webp" loading="lazy" alt="LexiQuest — Fluência em inglês para profissionais" style="max-width:100%;opacity:0.15;filter:grayscale(1);">
+
+      <!-- Plano Semestral -->
+      <div class="plan-div plan-card-active" style="background:#0d0d0d;border:2px solid var(--lq-green);border-radius:16px;padding:36px 32px;position:relative;">
+        <div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--lq-green);color:#000;font-size:11px;font-weight:800;letter-spacing:2px;padding:5px 16px;border-radius:100px;white-space:nowrap;">MELHOR OFERTA</div>
+        <div style="margin-bottom:28px;">
+          <div class="sub-heading-text" style="color:var(--lq-green);margin-bottom:8px;">SEMESTRAL · RECOMENDADO</div>
+          <div style="display:flex;align-items:baseline;gap:4px;">
+            <span style="font-size:48px;font-weight:900;color:#fff;line-height:1;">R$997</span>
+            <span style="color:rgba(255,255,255,0.4);font-size:14px;">/6 meses</span>
+          </div>
+          <div style="font-size:13px;color:var(--lq-green);margin-top:6px;">≈ R$166/mês · economia de R$185</div>
+        </div>
+        <ul style="list-style:none;padding:0;margin:0 0 32px;display:flex;flex-direction:column;gap:14px;">
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            Tudo do plano mensal
+          </li>
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            Sessão de diagnóstico 1:1 com o Gabe
+          </li>
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            Mapa de objetivos personalizado
+          </li>
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            Acesso prioritário à Turma Beta
+          </li>
+          <li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,0.75);">
+            <img src="/hyperfit/6851550a2ca39dc68bec570a_check.svg" loading="lazy" width="18" alt="✓">
+            Garantia condicional de 30 dias
+          </li>
+        </ul>
+        <a href="https://wa.me/5511999999999?text=Quero+o+plano+semestral+LexiQuest+Turma+Alpha" target="_blank" class="common-button w-inline-block" style="width:100%;justify-content:center;">
+          <div class="button-div" style="width:100%;justify-content:center;background:var(--lq-green)!important;color:#000!important;">
+            <div>GARANTIR 6 MESES</div>
+          </div>
+          <div class="button-arrow-div">
+            <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
+          </div>
+        </a>
       </div>
+    </div>
+
+    <!-- Garantia -->
+    <div style="text-align:center;margin-top:40px;padding:28px;background:#111;border:1px solid rgba(74,222,128,0.15);border-radius:12px;max-width:600px;margin-left:auto;margin-right:auto;">
+      <div style="font-size:32px;margin-bottom:12px;">🛡️</div>
+      <div class="sub-heading-text" style="color:var(--lq-green);margin-bottom:8px;">GARANTIA CONDICIONAL DE 30 DIAS</div>
+      <p style="color:rgba(255,255,255,0.65);font-size:14px;line-height:1.6;margin:0;">
+        Se você completar as atividades dos primeiros 30 dias, participar de pelo menos 80% das mentorias e ainda não sentir progresso na fala — devolvemos tudo. Sem perguntas difíceis.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE: O PROBLEMA QUE RESOLVEMOS -->
+<section class="section">
+  <div class="w-layout-blockcontainer container w-container">
+    <div class="why-choose-wrapper" style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+      <div class="why-image-wrap">
+        <img src="/synthetic/images/cap3_threshold_mountain.jpg" loading="lazy"
+          alt="A trilha dos 5 portais: da névoa do travamento à fluência no mundo real"
+          style="width:100%;height:500px;object-fit:cover;border-radius:16px;">
+        <!-- Stats overlay -->
+        <div style="position:absolute;bottom:24px;left:24px;right:24px;background:rgba(0,0,0,0.85);border:1px solid rgba(74,222,128,0.2);border-radius:12px;padding:20px;backdrop-filter:blur(8px);">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <div>
+              <div style="font-size:28px;font-weight:900;color:var(--lq-green);">6 meses</div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-top:4px;">para B2/C1 com método</div>
+            </div>
+            <div>
+              <div style="font-size:28px;font-weight:900;color:var(--lq-green);">24/7</div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-top:4px;">AIDA disponível</div>
+            </div>
+            <div>
+              <div style="font-size:28px;font-weight:900;color:var(--lq-green);">3×/sem</div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-top:4px;">mentorias ao vivo</div>
+            </div>
+            <div>
+              <div style="font-size:28px;font-weight:900;color:var(--lq-green);">15</div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-top:4px;">vagas — Turma Alpha</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="common-heading-div">
+          <div class="sub-heading-text">POR QUE O LEXIQUEST FUNCIONA</div>
+          <h2 class="h2-heading" style="text-align:left;">
+            <span class="h2-span gradient-text">O PROBLEMA NÃO É</span>
+            <span class="h2-span-block"> SEU VOCABULÁRIO.</span>
+          </h2>
+          <p class="paragraph" style="text-align:left;margin-bottom:28px;">
+            Você sabe inglês. Mas na hora que alguém fala com você — a mente congela. Isso se chama <strong>processamento serial</strong>: você traduz mentalmente antes de falar, e esse delay mata a fluência.
+          </p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div style="display:flex;gap:16px;align-items:flex-start;">
+            <img src="/hyperfit/684fee9ed6a8d4e0cf785153_why-choose-us-icon1.svg" loading="lazy" width="40" alt="">
+            <div>
+              <div style="font-weight:700;color:#fff;margin-bottom:6px;">SPACED RECASTING</div>
+              <div style="font-size:14px;color:rgba(255,255,255,0.6);line-height:1.6;">Cada erro é recontextualizado imediatamente pelo tutor ou pela AIDA — sem interromper o fluxo. Você aprende sem perceber que está aprendendo.</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:16px;align-items:flex-start;">
+            <img src="/hyperfit/684fee9e74b82a732d3060f4_why-choose-us-icon2.svg" loading="lazy" width="40" alt="">
+            <div>
+              <div style="font-weight:700;color:#fff;margin-bottom:6px;">OUTPUT SUPERVISIONADO</div>
+              <div style="font-size:14px;color:rgba(255,255,255,0.6);line-height:1.6;">O Gabe monitora seus padrões de erro ao longo das semanas. Nada escapa. Você não fica meses repetindo o mesmo erro sem saber.</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:16px;align-items:flex-start;">
+            <img src="/hyperfit/684fee9e8bdfbbecc1eb56f8_why-choose-us-icon3.svg" loading="lazy" width="40" alt="">
+            <div>
+              <div style="font-weight:700;color:#fff;margin-bottom:6px;">VOLUME + FREQUÊNCIA</div>
+              <div style="font-size:14px;color:rgba(255,255,255,0.6);line-height:1.6;">Pesquisa de aquisição mostra que fluência exige mais de 500 horas de output. Com AIDA 24/7 + 3 mentorias/semana, você acumula volume real sem precisar de um colega nativo.</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:16px;align-items:flex-start;">
+            <img src="/hyperfit/684fee9e25279c7c5fe915a9_why-choose-us-icon4.svg" loading="lazy" width="40" alt="">
+            <div>
+              <div style="font-weight:700;color:#fff;margin-bottom:6px;">PROGRESSÃO MENSURÁVEL</div>
+              <div style="font-size:14px;color:rgba(255,255,255,0.6);line-height:1.6;">5 portais com métricas de saída claras. Você sabe exatamente em qual nível está e o que falta para avançar. Sem promessas vagas de "você vai melhorar".</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTUDOS CIENTÍFICOS (antigos "Depoimentos") -->
+<section id="studies" class="section background-gray testimonial-section-lq">
+  <div class="w-layout-blockcontainer container w-container">
+    <div class="common-heading-div text-center">
+      <div class="sub-heading-text">A CIÊNCIA POR TRÁS DO MÉTODO</div>
+      <h2 class="h2-heading">
+        <span class="h2-span gradient-text">NÃO É ACHISMO.</span>
+        <span class="h2-span-block"> É PESQUISA DE SEGUNDA LÍNGUA.</span>
+      </h2>
+      <p class="paragraph common-paragraph">
+        O método Spaced Recasting foi construído sobre décadas de pesquisa em aquisição de segunda língua (SLA). Aqui estão os estudos que formam a base.
+      </p>
+    </div>
+
+    <div class="study-grid">
+      <!-- Estudo 1 -->
+      <div class="study-card">
+        <div class="study-label">RECASTING · MIT Press, 2003</div>
+        <div class="study-title">"Implicit Recasts and the Acquisition of Second Language Grammar"</div>
+        <p class="study-body">
+          Nicholas & Lightbown (2001) mostraram que recasts implícitos — reformular o erro do aluno de forma natural sem interromper a conversa — aceleram a aquisição gramatical em até 40% comparado a correção explícita. É exatamente o que a AIDA faz 24/7.
+        </p>
+        <div class="study-source">Nicholas, Lightbown & Spada · Language Learning, 51(4)</div>
+      </div>
+
+      <!-- Estudo 2 -->
+      <div class="study-card">
+        <div class="study-label">OUTPUT HYPOTHESIS · 1985</div>
+        <div class="study-title">"Comprehensible Output and the Acquisition of English"</div>
+        <p class="study-body">
+          Merrill Swain demonstrou que input compreensível não é suficiente — o aluno precisa de output forçado (produção ativa) para desenvolver fluência. Cursos passivos falham porque o cérebro não é desafiado a produzir. O LexiQuest é 80% output.
+        </p>
+        <div class="study-source">Swain, M. · Aspects of Second Language Acquisition, 1985</div>
+      </div>
+
+      <!-- Estudo 3 -->
+      <div class="study-card">
+        <div class="study-label">ESPAÇAMENTO · Psychological Review, 2008</div>
+        <div class="study-title">"The Critical Importance of Retrieval for Learning"</div>
+        <p class="study-body">
+          Karpicke & Roediger provaram que recuperação espaçada de memória supera releitura em 50% na retenção de longo prazo. O Spaced Recasting aplica esse princípio ao vocabulário e estruturas gramaticais: você revisa o que tende a errar, não o que já sabe.
+        </p>
+        <div class="study-source">Karpicke & Roediger · Science, 319(5865), 2008</div>
+      </div>
+
+      <!-- Estudo 4 -->
+      <div class="study-card">
+        <div class="study-label">ANSIEDADE LINGUÍSTICA · 1986</div>
+        <div class="study-title">"Foreign Language Classroom Anxiety Scale"</div>
+        <p class="study-body">
+          Horwitz, Horwitz & Cope identificaram que a ansiedade de fala em segunda língua é o maior preditor de baixo desempenho — mais do que nível gramatical ou vocabulário. Ambientes de baixo julgamento (como a AIDA) reduzem essa barreira e aumentam o output espontâneo.
+        </p>
+        <div class="study-source">Horwitz et al. · Modern Language Journal, 70(2), 1986</div>
+      </div>
+
+      <!-- Estudo 5 -->
+      <div class="study-card">
+        <div class="study-label">INPUT COMPREENSÍVEL · Krashen, 1982</div>
+        <div class="study-title">"Principles and Practice in Second Language Acquisition"</div>
+        <p class="study-body">
+          A hipótese de Krashen (i+1) define que aprendemos melhor quando o input está um nível acima do nosso atual. Os guardiões do LexiQuest operam exatamente nessa faixa — desafiando sem sobrecarregar.
+        </p>
+        <div class="study-source">Krashen, S.D. · Oxford: Pergamon, 1982</div>
+      </div>
+
+      <!-- Estudo 6 -->
+      <div class="study-card">
+        <div class="study-label">FLUÊNCIA ORAL · Derwing & Munro, 2009</div>
+        <div class="study-title">"Putting Accent in Its Place: Rethinking Obstacles to Communication"</div>
+        <p class="study-body">
+          Pesquisa com falantes não-nativos mostrou que inteligibilidade (ser compreendido) é mais importante do que sotaque perfeito para comunicação profissional eficaz. O foco do Portal 1 (Jordan) é justamente isso: você fala de forma que gringos entendam — não com sotaque americano fake.
+        </p>
+        <div class="study-source">Derwing & Munro · Language Teaching, 42(4), 2009</div>
+      </div>
+    </div>
+
+    <!-- CTA após estudos -->
+    <div style="text-align:center;margin-top:48px;">
+      <p style="color:rgba(255,255,255,0.5);font-size:14px;margin-bottom:20px;">Chega de teoria. Vamos colocar isso em prática.</p>
+      <a href="https://wa.me/5511999999999?text=Quero+entrar+na+Turma+Alpha+da+LexiQuest" target="_blank" class="common-button w-inline-block" style="display:inline-flex;">
+        <div class="button-div">
+          <div>COMEÇAR AGORA · R$197/MÊS</div>
+        </div>
+        <div class="button-arrow-div">
+          <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA: 3 PASSOS (Download App section reaproveitada) -->
+<section class="download-app-section cta-final-bg">
+  <div class="w-layout-blockcontainer container w-container cta-final-content">
+    <div style="text-align:center;padding:80px 20px;">
+      <div class="sub-heading-text" style="color:var(--lq-green);margin-bottom:16px;">COMO COMEÇAR</div>
+      <h2 class="h2-heading">
+        <span class="gradient-text">3 PASSOS</span>
+        <span style="color:#fff;"> PARA DESTRAVAR.</span>
+      </h2>
+      <p class="paragraph" style="color:rgba(255,255,255,0.65);max-width:520px;margin:16px auto 48px;">
+        Sem burocracia. Sem provas de nivelamento longas. Em menos de 24 horas você já está conversando com a AIDA.
+      </p>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:800px;margin:0 auto 48px;">
+        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(74,222,128,0.2);border-radius:12px;padding:28px 20px;text-align:center;">
+          <img src="/synthetic/images/passo1_quiz.jpg" loading="lazy"
+            alt="Passo 1: Quiz diagnóstico de 3 minutos"
+            style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:16px;">
+          <div style="color:var(--lq-green);font-size:11px;font-weight:700;letter-spacing:2px;margin-bottom:8px;">PASSO 01</div>
+          <div style="color:#fff;font-weight:700;margin-bottom:8px;">QUIZ DIAGNÓSTICO</div>
+          <div style="color:rgba(255,255,255,0.5);font-size:13px;">3 minutos para mapear onde você está hoje.</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(74,222,128,0.2);border-radius:12px;padding:28px 20px;text-align:center;">
+          <img src="/synthetic/images/passo2_mentoria.jpg" loading="lazy"
+            alt="Passo 2: Conversa com o Gabe"
+            style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:16px;">
+          <div style="color:var(--lq-green);font-size:11px;font-weight:700;letter-spacing:2px;margin-bottom:8px;">PASSO 02</div>
+          <div style="color:#fff;font-weight:700;margin-bottom:8px;">CALL COM O GABE</div>
+          <div style="color:rgba(255,255,255,0.5);font-size:13px;">30 minutos para alinhar objetivos e porta de entrada.</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(74,222,128,0.2);border-radius:12px;padding:28px 20px;text-align:center;">
+          <img src="/synthetic/images/passo3_reuniao.jpg" loading="lazy"
+            alt="Passo 3: Acesso à Arena e à AIDA"
+            style="width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:16px;">
+          <div style="color:var(--lq-green);font-size:11px;font-weight:700;letter-spacing:2px;margin-bottom:8px;">PASSO 03</div>
+          <div style="color:#fff;font-weight:700;margin-bottom:8px;">ACESSO LIBERADO</div>
+          <div style="color:rgba(255,255,255,0.5);font-size:13px;">Arena Moodle + AIDA ativa. Você começa hoje.</div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/5511999999999?text=Quero+entrar+na+Turma+Alpha+da+LexiQuest" target="_blank" class="common-button w-inline-block" style="display:inline-flex;">
+        <div class="button-div" style="font-size:16px;padding:14px 32px;">
+          <div>FALAR COM O GABE AGORA</div>
+        </div>
+        <div class="button-arrow-div">
+          <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section background-gray">
+  <div class="w-layout-blockcontainer container w-container">
+    <div class="common-heading-div text-center">
+      <div class="sub-heading-text">PERGUNTAS FREQUENTES</div>
+      <h2 class="h2-heading">
+        <span class="h2-span gradient-text">SEM LETRA MIÚDA.</span>
+        <span class="h2-span-block"> SEM ENROLAÇÃO.</span>
+      </h2>
+    </div>
+
+    <div class="faq-wrapper" style="max-width:720px;margin:48px auto 0;">
+      <div class="faq-item" style="border-bottom:1px solid rgba(255,255,255,0.1);padding:24px 0;">
+        <button class="faq-toggle-btn" onclick="this.closest('.faq-item').classList.toggle('open')" style="background:none;border:none;color:#fff;font-size:16px;font-weight:700;text-align:left;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0;">
+          Preciso ter inglês intermediário para entrar?
+          <img src="/hyperfit/68511f38621a89afd0a42e2e_95b11739d45ea1429f3fc84b0450f294_faq-toggle.svg" loading="lazy" alt="+" style="width:24px;flex-shrink:0;">
+        </button>
+        <div class="faq-answer" style="margin-top:16px;color:rgba(255,255,255,0.65);font-size:14px;line-height:1.7;">
+          O Portal 0 é o diagnóstico — faça-o primeiro. Se você consegue ler esse texto e entende inglês básico, já tem o mínimo. O LexiQuest foi desenhado para quem entende mas trava — não para quem está começando do zero.
+        </div>
+      </div>
+
+      <div class="faq-item" style="border-bottom:1px solid rgba(255,255,255,0.1);padding:24px 0;">
+        <button class="faq-toggle-btn" onclick="this.closest('.faq-item').classList.toggle('open')" style="background:none;border:none;color:#fff;font-size:16px;font-weight:700;text-align:left;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0;">
+          Quanto tempo por dia preciso dedicar?
+          <img src="/hyperfit/68511f38621a89afd0a42e2e_95b11739d45ea1429f3fc84b0450f294_faq-toggle.svg" loading="lazy" alt="+" style="width:24px;flex-shrink:0;">
+        </button>
+        <div class="faq-answer" style="margin-top:16px;color:rgba(255,255,255,0.65);font-size:14px;line-height:1.7;">
+          Mínimo recomendado: 45 minutos/dia (incluindo as mentorias 3×/semana de ~60 min). A AIDA está disponível 24/7, então você pode treinar em qualquer janela livre — no ônibus, na hora do almoço, antes de dormir.
+        </div>
+      </div>
+
+      <div class="faq-item" style="border-bottom:1px solid rgba(255,255,255,0.1);padding:24px 0;">
+        <button class="faq-toggle-btn" onclick="this.closest('.faq-item').classList.toggle('open')" style="background:none;border:none;color:#fff;font-size:16px;font-weight:700;text-align:left;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0;">
+          Como funciona a garantia de 30 dias?
+          <img src="/hyperfit/68511f38621a89afd0a42e2e_95b11739d45ea1429f3fc84b0450f294_faq-toggle.svg" loading="lazy" alt="+" style="width:24px;flex-shrink:0;">
+        </button>
+        <div class="faq-answer" style="margin-top:16px;color:rgba(255,255,255,0.65);font-size:14px;line-height:1.7;">
+          É condicional: se você completar as atividades dos primeiros 30 dias (relatório do Moodle confirma), participar de pelo menos 80% das mentorias e ainda não sentir progresso — devolvemos 100% do valor. A condição existe para garantir que você realmente tentou.
+        </div>
+      </div>
+
+      <div class="faq-item" style="border-bottom:1px solid rgba(255,255,255,0.1);padding:24px 0;">
+        <button class="faq-toggle-btn" onclick="this.closest('.faq-item').classList.toggle('open')" style="background:none;border:none;color:#fff;font-size:16px;font-weight:700;text-align:left;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0;">
+          A AIDA funciona por texto ou por voz?
+          <img src="/hyperfit/68511f38621a89afd0a42e2e_95b11739d45ea1429f3fc84b0450f294_faq-toggle.svg" loading="lazy" alt="+" style="width:24px;flex-shrink:0;">
+        </button>
+        <div class="faq-answer" style="margin-top:16px;color:rgba(255,255,255,0.65);font-size:14px;line-height:1.7;">
+          Por texto no LibreChat — o que é intencional. Escrever exige que você formule a frase completa antes de enviar, o que treina o processamento sem o suporte do improviso oral. As mentorias ao vivo com o Gabe cobrem o componente de fala.
+        </div>
+      </div>
+
+      <div class="faq-item" style="border-bottom:1px solid rgba(255,255,255,0.1);padding:24px 0;">
+        <button class="faq-toggle-btn" onclick="this.closest('.faq-item').classList.toggle('open')" style="background:none;border:none;color:#fff;font-size:16px;font-weight:700;text-align:left;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0;">
+          As 15 vagas são mesmo limitadas?
+          <img src="/hyperfit/68511f38621a89afd0a42e2e_95b11739d45ea1429f3fc84b0450f294_faq-toggle.svg" loading="lazy" alt="+" style="width:24px;flex-shrink:0;">
+        </button>
+        <div class="faq-answer" style="margin-top:16px;color:rgba(255,255,255,0.65);font-size:14px;line-height:1.7;">
+          Sim. O Gabe acompanha cada aluno individualmente — 15 é o máximo que permite qualidade de mentoria. Quando encher, a inscrição fecha e a próxima turma (Beta) começa uma fila de espera.
+        </div>
+      </div>
+
+      <div class="faq-item" style="padding:24px 0;">
+        <button class="faq-toggle-btn" onclick="this.closest('.faq-item').classList.toggle('open')" style="background:none;border:none;color:#fff;font-size:16px;font-weight:700;text-align:left;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0;">
+          Posso cancelar a qualquer momento?
+          <img src="/hyperfit/68511f38621a89afd0a42e2e_95b11739d45ea1429f3fc84b0450f294_faq-toggle.svg" loading="lazy" alt="+" style="width:24px;flex-shrink:0;">
+        </button>
+        <div class="faq-answer" style="margin-top:16px;color:rgba(255,255,255,0.65);font-size:14px;line-height:1.7;">
+          No plano mensal, sim — sem multa, basta avisar até 5 dias antes do próximo ciclo. No semestral, o cancelamento gera reembolso proporcional aos meses restantes, descontada a taxa de lançamento.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section" style="background:#000;border-top:1px solid rgba(74,222,128,0.1);padding:60px 0 32px;">
+  <div class="w-layout-blockcontainer container w-container">
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:48px;">
+      <div>
+        <img src="/synthetic/images/lexiquest_logo_white.png" loading="lazy" alt="LexiQuest" style="height:36px;width:auto;margin-bottom:20px;">
+        <p style="color:rgba(255,255,255,0.45);font-size:14px;line-height:1.7;max-width:320px;">
+          Estúdio de fluência em inglês para profissionais brasileiros. Combinamos IA, método e mentoria real para destravar quem entende mas não consegue falar.
+        </p>
+        <div style="display:flex;gap:16px;margin-top:20px;">
+          <a href="https://instagram.com/lexiquest" target="_blank" aria-label="Instagram">
+            <img src="/hyperfit/685133f466e160c60d2305a5_instagram.svg" loading="lazy" width="20" alt="Instagram">
+          </a>
+          <a href="https://youtube.com/@lexiquest" target="_blank" aria-label="YouTube">
+            <img src="/hyperfit/685133f3070ee8e61132e1f0_youtube.svg" loading="lazy" width="20" alt="YouTube">
+          </a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:12px;font-weight:700;letter-spacing:2px;color:rgba(255,255,255,0.3);margin-bottom:20px;">NAVEGAÇÃO</div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="#about" style="color:rgba(255,255,255,0.6);font-size:14px;text-decoration:none;">O Método</a>
+          <a href="#services" style="color:rgba(255,255,255,0.6);font-size:14px;text-decoration:none;">Os Portais</a>
+          <a href="#pricing" style="color:rgba(255,255,255,0.6);font-size:14px;text-decoration:none;">Turma Alpha</a>
+          <a href="#studies" style="color:rgba(255,255,255,0.6);font-size:14px;text-decoration:none;">A Ciência</a>
+          <a href="#faq" style="color:rgba(255,255,255,0.6);font-size:14px;text-decoration:none;">FAQ</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:12px;font-weight:700;letter-spacing:2px;color:rgba(255,255,255,0.3);margin-bottom:20px;">LEGAL</div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/privacidade" style="color:rgba(255,255,255,0.6);font-size:14px;text-decoration:none;">Privacidade</a>
+          <a href="/termos" style="color:rgba(255,255,255,0.6);font-size:14px;text-decoration:none;">Termos de Uso</a>
+          <a href="/reembolso" style="color:rgba(255,255,255,0.6);font-size:14px;text-decoration:none;">Política de Reembolso</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div style="color:rgba(255,255,255,0.3);font-size:12px;">© 2026 LexiQuest · Todos os direitos reservados</div>
+      <div style="color:rgba(255,255,255,0.3);font-size:12px;">contato@lexiquest.com.br</div>
     </div>
   </div>
 </footer>
 
-<!-- =========================================================
-     JS — Webflow + GSAP + Lenis (do template Jenna)
-========================================================= -->
-<script is:inline src="/jenna/jquery-3.5.1.min.dc5e7f18c8.js" type="text/javascript"></script>
-<script is:inline src="/jenna/webflow.8aae0b54.ec5acd70ff8d89f3.js" type="text/javascript"></script>
-<script is:inline src="/jenna/webflow.schunk.2d20be6fc1efad8a.js" type="text/javascript"></script>
-<script is:inline src="/jenna/webflow.schunk.36b8fb49256177c8.js" type="text/javascript"></script>
-<script is:inline src="/jenna/lenis.min.js" type="text/javascript"></script>
-<script is:inline src="/jenna/gsap.min.js" type="text/javascript"></script>
-<script is:inline src="/jenna/ScrollTrigger.min.js" type="text/javascript"></script>
-<script is:inline src="/jenna/SplitText.min.js" type="text/javascript"></script>
-<script is:inline src="/jenna/ScrambleTextPlugin.min.js" type="text/javascript"></script>
-<script is:inline src="/jenna/TextPlugin.min.js" type="text/javascript"></script>
+<!-- SCRIPTS WEBFLOW -->
+<script is:inline src="/hyperfit/jquery-3.5.1.min.dc5e7f18c8.js" type="text/javascript"></script>
+<script is:inline src="/hyperfit/webflow.9f6db824.28d8b58811db923a.js" type="text/javascript"></script>
+<script is:inline src="/hyperfit/webflow.schunk.36b8fb49256177c8.js" type="text/javascript"></script>
+<script is:inline src="/hyperfit/webflow.schunk.474b8ea0145c1200.js" type="text/javascript"></script>
+<script is:inline src="/hyperfit/webflow.schunk.8208d3e53b97e3c7.js" type="text/javascript"></script>
 
 <script is:inline>
-/* =====================================================
-   LENIS SMOOTH SCROLL
-===================================================== */
-const lenis = new Lenis({
-  duration: 1.2,
-  easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-  orientation: "vertical",
-  gestureOrientation: "vertical",
-  smoothWheel: true,
+// FAQ toggle smooth
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.style.transition = 'all 0.3s ease';
 });
-function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
-requestAnimationFrame(raf);
 
-/* =====================================================
-   GSAP REGISTRATION
-===================================================== */
-gsap.registerPlugin(ScrollTrigger, SplitText, ScrambleTextPlugin, TextPlugin);
-
-/* =====================================================
-   HERO — BACKGROUND IMAGE CYCLE
-===================================================== */
-document.addEventListener("DOMContentLoaded", () => {
-  const bgImages = document.querySelectorAll(".inner-bg-hero");
-  if (!bgImages.length) return;
-  let current = bgImages.length - 1;
-  bgImages.forEach((img, i) => {
-    if (i < bgImages.length - 1) {
-      gsap.set(img, { scale: 0.3, opacity: 1 });
-    } else {
-      gsap.set(img, { scale: 1, opacity: 1 });
-    }
-  });
-  function cycleBackground() {
-    const next = (current + 1) % bgImages.length;
-    gsap.to(bgImages[current], { scale: 0.3, duration: 1.2, ease: "power3.inOut" });
-    gsap.to(bgImages[next], { scale: 1, duration: 1.2, ease: "power3.inOut" });
-    current = next;
+// Webflow data-wf config
+window.Webflow = window.Webflow || [];
+window.Webflow.push(function() {
+  // reinit ix2
+  if (window.Webflow.require) {
+    var ix2 = window.Webflow.require('ix2');
+    if (ix2) ix2.init({});
   }
-  setInterval(cycleBackground, 3000);
-
-  /* HERO TEXT ANIMATE IN */
-  const heroText = document.querySelector(".text-main-hero");
-  if (heroText) {
-    const split = new SplitText(heroText, { type: "chars,words" });
-    gsap.from(split.chars, {
-      yPercent: 110,
-      opacity: 0,
-      duration: 1,
-      ease: "power3.out",
-      stagger: 0.04,
-      delay: 0.3,
-    });
-  }
-
-  /* HERO TAGS */
-  const tags = document.querySelectorAll(".wrapper-tag-hero");
-  gsap.from(tags, {
-    opacity: 0,
-    y: 20,
-    duration: 0.6,
-    ease: "power2.out",
-    stagger: 0.1,
-    delay: 0.9,
-  });
-
-  /* =====================================================
-     ABOUT — SLIDE IN HEADINGS
-  ===================================================== */
-  const aboutLeft = document.querySelector(".wrapper-heading-about-left");
-  const aboutRight = document.querySelector(".wrapper-heading-about-right");
-  if (aboutLeft) {
-    ScrollTrigger.create({
-      trigger: aboutLeft,
-      start: "top 80%",
-      onEnter: () => {
-        gsap.to(aboutLeft, { x: 0, duration: 1.2, ease: "power3.out" });
-        if (aboutRight) gsap.to(aboutRight, { x: 0, duration: 1.2, ease: "power3.out" });
-      },
-    });
-  }
-
-  /* About description */
-  const desc = document.querySelector(".description-about");
-  if (desc) {
-    const splitDesc = new SplitText(desc, { type: "words" });
-    gsap.from(splitDesc.words, {
-      opacity: 0,
-      y: 15,
-      duration: 0.5,
-      stagger: 0.015,
-      ease: "power2.out",
-      scrollTrigger: {
-        trigger: desc,
-        start: "top 75%",
-      },
-    });
-  }
-
-  /* Achievements counter */
-  document.querySelectorAll("[data-number]").forEach(counter => {
-    const target = parseInt(counter.dataset.number);
-    const obj = { value: 0 };
-    ScrollTrigger.create({
-      trigger: counter,
-      start: "top 80%",
-      once: true,
-      onEnter: () => {
-        gsap.to(obj, {
-          value: target,
-          duration: 1.6,
-          ease: "power3.out",
-          onUpdate: () => { counter.textContent = Math.round(obj.value); }
-        });
-      }
-    });
-  });
-
-  /* =====================================================
-     SERVICES — SECTION HEADING SCRAMBLE
-  ===================================================== */
-  const serviceHeading = document.querySelector(".text-heading-service");
-  if (serviceHeading) {
-    ScrollTrigger.create({
-      trigger: serviceHeading,
-      start: "top 80%",
-      once: true,
-      onEnter: () => {
-        gsap.to(serviceHeading, {
-          duration: 1,
-          scrambleText: { text: serviceHeading.textContent, chars: "ABCDEFGHIJKLMNOP", revealDelay: 0.3 },
-          ease: "none",
-        });
-      }
-    });
-  }
-
-  /* Services cards fade in */
-  document.querySelectorAll(".outer-card-flip").forEach((card, i) => {
-    gsap.from(card, {
-      opacity: 0,
-      y: 60,
-      duration: 0.8,
-      ease: "power3.out",
-      delay: i * 0.15,
-      scrollTrigger: {
-        trigger: card,
-        start: "top 85%",
-      }
-    });
-  });
-
-  /* =====================================================
-     PROJECT CARDS
-  ===================================================== */
-  document.querySelectorAll(".card-project").forEach((card, i) => {
-    gsap.from(card, {
-      opacity: 0,
-      y: 40,
-      duration: 0.7,
-      ease: "power2.out",
-      delay: i * 0.1,
-      scrollTrigger: {
-        trigger: card,
-        start: "top 85%",
-      }
-    });
-  });
-
-  /* =====================================================
-     TESTIMONIALS
-  ===================================================== */
-  document.querySelectorAll(".card-ta").forEach((card, i) => {
-    gsap.from(card, {
-      opacity: 0,
-      y: 30,
-      duration: 0.6,
-      ease: "power2.out",
-      delay: i * 0.12,
-      scrollTrigger: {
-        trigger: card,
-        start: "top 85%",
-      }
-    });
-  });
-
-  /* =====================================================
-     SECTION HEADINGS (project, ta)
-  ===================================================== */
-  [".text-heading-project", ".text-heading-ta"].forEach(sel => {
-    const el = document.querySelector(sel);
-    if (!el) return;
-    ScrollTrigger.create({
-      trigger: el,
-      start: "top 80%",
-      once: true,
-      onEnter: () => {
-        gsap.to(el, {
-          duration: 1,
-          scrambleText: { text: el.textContent, chars: "ABCDEFGHIJKLMNOP", revealDelay: 0.3 },
-          ease: "none",
-        });
-      }
-    });
-  });
-
-  /* =====================================================
-     NAVBAR HOVER ANIMATION
-  ===================================================== */
-  function splitChars(el) {
-    if (!el) return [];
-    const text = el.textContent.trim();
-    el.textContent = "";
-    const chars = [];
-    [...text].forEach(ch => {
-      const span = document.createElement("span");
-      span.textContent = ch === " " ? "\u00A0" : ch;
-      span.style.display = "inline-block";
-      el.appendChild(span);
-      chars.push(span);
-    });
-    return chars;
-  }
-  document.querySelectorAll(".navbar-item").forEach(item => {
-    const defaultEl = item.querySelector(".navbar-item-text.default");
-    const hiddenEl = item.querySelector(".navbar-item-text.hidden");
-    if (!defaultEl || !hiddenEl) return;
-    const defaultChars = splitChars(defaultEl);
-    const hiddenChars = splitChars(hiddenEl);
-    gsap.set(defaultChars, { yPercent: 0, opacity: 1 });
-    gsap.set(hiddenChars, { yPercent: 100, opacity: 0 });
-    const tl = gsap.timeline({ paused: true, defaults: { duration: 0.4, ease: "power2.out" } });
-    tl.to(defaultChars, { yPercent: -100, opacity: 0, stagger: 0.03 }, 0)
-      .to(hiddenChars, { yPercent: 0, opacity: 1, stagger: 0.03 }, 0.05);
-    item.addEventListener("mouseenter", () => tl.play());
-    item.addEventListener("mouseleave", () => tl.reverse());
-  });
-
-  ScrollTrigger.refresh();
 });
 </script>
 
