@@ -13,7 +13,13 @@
 <meta property="og:description" content="Método SPARK para quem trava. 15 vagas · R$197/mês de lançamento · Garantia 30 dias com critérios honestos.">
 <meta property="og:type" content="website">
 <link rel="icon" href="/synthetic/images/lexiquest_icon_white.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link href="/hyperfit/hyperfit.webflow.shared.450c12c06.css" rel="stylesheet" type="text/css">
+<meta property="og:image" content="https://landing-pi-jade-44.vercel.app/synthetic/images/cover_hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://landing-pi-jade-44.vercel.app/synthetic/images/cover_hero.jpg">
 <style is:inline>
   /* ===== LexiQuest Brand Overrides ===== */
   :root {
@@ -179,14 +185,16 @@
 
   /* Urgency strip */
   .urgency-strip {
-    background: var(--lq-green);
-    color: #000;
+    background: #0a0a0a;
+    border-bottom: 1px solid rgba(74,222,128,0.4);
+    color: var(--lq-green);
     text-align: center;
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 1px;
     padding: 10px 20px;
   }
+  .urgency-strip a { color: var(--lq-green); font-weight: 900; text-decoration: underline; }
 
   /* Top banner override */
   .top-banner-section {
@@ -247,6 +255,35 @@
     font-size: clamp(28px, 4vw, 48px);
   }
 
+  /* Scroll reveal */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.65s ease, transform 0.65s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* prefers-reduced-motion */
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+
+  /* cursor-pointer on interactive elements */
+  .faq-toggle-btn { cursor: pointer; }
+  .common-button { cursor: pointer; }
+
+  /* Trainer card hover reveal */
+  .trainer-paragraph { display: none; }
+  .trainer-small-image { display: none !important; opacity: 0; }
+  .trainer-link-block { display: none; }
+  .trainer-card:hover .trainer-paragraph { display: block; animation: fadeIn 0.25s ease; }
+  .trainer-card:hover .trainer-small-image { display: block !important; opacity: 1; }
+  .trainer-card:hover .trainer-link-block { display: flex; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+  /* Hamburguer morph animation */
+  .menu-toggle span { transition: all 0.3s ease; }
+  .w-nav-button[aria-expanded="true"] .menu-toggle span:nth-child(1) { transform: rotate(45deg) translate(5px, 6px); }
+  .w-nav-button[aria-expanded="true"] .menu-toggle span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .w-nav-button[aria-expanded="true"] .menu-toggle span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); width: 24px; margin-left: 0; }
+
   /* Urgency vagas */
   .vagas-chip {
     display: inline-flex;
@@ -283,7 +320,7 @@
 
 <!-- URGENCY STRIP -->
 <div class="urgency-strip">
-  Preço de lançamento: R$ 197/mês · Vai para R$ 297/mês em ~6 meses · Apenas 15 alunos na turma · <a href="https://wa.me/5511993049137?text=Quero+garantir+minha+vaga+na+Turma+Alpha+LexiQuest" target="_blank" style="color:#000;font-weight:900;text-decoration:underline;">Garantir minha vaga →</a>
+  Preço de lançamento: R$ 197/mês · Vai para R$ 297/mês em ~6 meses · Apenas 15 alunos na turma · <a href="https://wa.me/5511993049137?text=Quero+garantir+minha+vaga+na+Turma+Alpha+LexiQuest" target="_blank">Garantir minha vaga →</a>
 </div>
 
 <!-- NAVBAR -->
@@ -377,8 +414,16 @@
           </a>
         </div>
         <div style="margin-top:12px;font-size:12px;color:rgba(255,255,255,0.45);">Sem cadastro. 20 perguntas. Descobre seu nível em 2 minutos.</div>
-        <div class="garantia-badge">
-          ✅ Sparring com AIDA · 3 Sessões Individuais/Semana · Garantia 30 dias com critérios honestos
+        <!-- Feature-div dual-chip (padrão Hyperfit) -->
+        <div class="feature-div" style="display:flex;gap:24px;margin-top:28px;flex-wrap:wrap;">
+          <div class="feature-detail-div" style="display:flex;align-items:center;gap:10px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--lq-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <div class="sub-heading-text">AIDA 24/7 NO LIBRECHAT · SPACED RECASTING</div>
+          </div>
+          <div class="feature-detail-div" style="display:flex;align-items:center;gap:10px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--lq-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <div class="sub-heading-text">GARANTIA 30 DIAS · CRITÉRIOS HONESTOS</div>
+          </div>
         </div>
       </div>
     </div>
@@ -395,21 +440,43 @@
   <div class="w-layout-blockcontainer container w-container">
     <div class="company-logo-wrapper">
       <div class="sub-heading-text company-logo-text">FEITO PARA QUEM ESTUDOU INGLÊS POR ANOS — E AINDA TRAVA:</div>
-      <div class="company-logo-div" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:center;margin-top:20px;">
-        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">💻 PROFISSIONAL QUE TRAVA EM CALLS</div>
-        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">🌐 TECH WORKER EM EMPRESA INTERNACIONAL</div>
-        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">✈️ VIAJANTE / NÔMADE EM FORMAÇÃO</div>
-        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">📊 ESTUDOU INGLÊS POR ANOS E AINDA NÃO FALA</div>
-        <div style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;">🎯 FUTURO INTERCAMBISTA OU MORADOR NO EXTERIOR</div>
-        <div style="background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#f87171;letter-spacing:1px;">✗ C1+ (você não precisa de nós)</div>
-        <div style="background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:700;color:#f87171;letter-spacing:1px;">✗ Menores de 18 anos</div>
+      <div class="company-logo-div" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center;margin-top:20px;">
+        <div class="profile-chip" style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 18px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;display:flex;align-items:center;gap:8px;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--lq-green)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+          PROFISSIONAL QUE TRAVA EM CALLS
+        </div>
+        <div class="profile-chip" style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 18px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;display:flex;align-items:center;gap:8px;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--lq-green)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          TECH WORKER EM EMPRESA INTERNACIONAL
+        </div>
+        <div class="profile-chip" style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 18px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;display:flex;align-items:center;gap:8px;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--lq-green)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21 4 19 4c-1 0-2 .5-3 1.5L12 9 3.8 7.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L6 11l-2 3H1l-1 1 3 2 2 3 1-1v-3l3-2 3.5 3.5c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+          VIAJANTE / NÔMADE EM FORMAÇÃO
+        </div>
+        <div class="profile-chip" style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 18px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;display:flex;align-items:center;gap:8px;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--lq-green)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          ESTUDOU INGLÊS POR ANOS E AINDA NÃO FALA
+        </div>
+        <div class="profile-chip" style="background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:8px;padding:12px 18px;font-size:13px;font-weight:700;color:#fff;letter-spacing:1px;display:flex;align-items:center;gap:8px;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--lq-green)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          FUTURO INTERCAMBISTA OU MORADOR NO EXTERIOR
+        </div>
+        <div style="background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);border-radius:8px;padding:12px 18px;font-size:13px;font-weight:700;color:#f87171;letter-spacing:1px;display:flex;align-items:center;gap:8px;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"/><line x1="6" x2="18" y1="6" y2="18"/></svg>
+          C1+ (você não precisa de nós)
+        </div>
+        <div style="background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.2);border-radius:8px;padding:12px 18px;font-size:13px;font-weight:700;color:#f87171;letter-spacing:1px;display:flex;align-items:center;gap:8px;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="6" y1="6" y2="18"/><line x1="6" x2="18" y1="6" y2="18"/></svg>
+          Menores de 18 anos
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ABOUT: O MÉTODO -->
-<section id="about" class="section">
+<section id="about" class="section" style="scroll-margin-top:80px;">
+  <div id="metodo" style="position:relative;top:-80px;visibility:hidden;"></div>
   <div class="w-layout-blockcontainer container w-container">
     <div class="common-heading-div text-center">
       <h2 class="h2-heading">
@@ -468,8 +535,9 @@
   </div>
 </section>
 
-<!-- SERVIÇOS: OS 5 PORTAIS -->
-<section id="services" class="section background-gray">
+<!-- SERVIÇOS: OS 4 PORTAIS -->
+<section id="services" class="section background-gray" style="scroll-margin-top:80px;">
+  <div id="portais" style="position:relative;top:-80px;visibility:hidden;"></div>
   <div class="w-layout-blockcontainer container w-container">
     <div class="service-wrapper">
       <div id="w-node-services-sticky" class="service-sticky-div">
@@ -491,39 +559,30 @@
                 <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
               </div>
             </a>
+            <a href="#metodo" class="common-button w-inline-block" style="margin-top:12px;">
+              <div class="common-button button-outline">
+                <div class="button-div button-outline"><div>VER COMO FUNCIONA →</div></div>
+                <div class="button-arrow-div button-outline">
+                  <img src="/hyperfit/684bd72d9064731ba17ea52b_button-arrow.svg" loading="lazy" alt="" class="button-arrow">
+                </div>
+              </div>
+            </a>
           </div>
         </div>
       </div>
 
       <div id="w-node-services-cards" class="service-detail-div">
-        <!-- Portal 0 -->
+        <!-- Portal 1 -->
         <div class="service-card">
           <div class="service-heading-div">
             <h3 class="h3-heading service-heading">PORTAL 1 · "O DESCONGELAMENTO" · A1 → A2</h3>
-            <p class="large-paragraph service-paragraph">Guardião Jordan — paciente, social, Austin. Situações de sobrevivência que todo iniciante vai encontrar. Sem vergonha, sem pressão de soar perfeito, sem tabela de conjugação. <strong>Boss Raid: Imigração no JFK</strong> — você sustenta a conversa com o agente, responde as perguntas, não trava. Passa: vira <em>Street Pathfinder</em>.</p>
+            <p class="large-paragraph service-paragraph">Guardião Jordan — paciente, social, Austin. Situações de sobrevivência que todo iniciante vai encontrar. Sem vergonha, sem pressão de soar perfeito, sem tabela de conjugação. <strong>Boss Raid: Imigração no JFK</strong> — você sustenta a conversa com o agente, responde as perguntas, não trava. Passa: vira <em>Novice Babbler</em>.</p>
           </div>
           <div class="service-count-div">
             <div class="service-image-div">
               <img src="/synthetic/images/portal_opening.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
-              <img class="service-image-02" src="/synthetic/images/portal0_mockup.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
-              <img src="/synthetic/images/passo1_quiz.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
-            </div>
-            <div class="service-count-number">00</div>
-          </div>
-          <div class="service-bottom-line"></div>
-        </div>
-
-        <!-- Portal 1 -->
-        <div class="service-card">
-          <div class="service-heading-div">
-            <h3 class="h3-heading service-heading">PORTAL 2 · "O MOTOR DO BICS" · A2 → B1</h3>
-            <p class="large-paragraph service-paragraph">Guardião Miles — nômade digital, dinâmico, pressiona seu tempo de resposta. Compras, restaurantes, hotéis, trabalho básico. É aqui que a tradução mental precisa começar a cair. <strong>Boss Raid: Check-in de hotel em Nova York com reserva errada</strong> — você reclama, explica, negocia. Passa: vira <em>Conversational Player</em>.</p>
-          </div>
-          <div class="service-count-div">
-            <div class="service-image-div">
-              <img src="/synthetic/images/bossraid_portal1.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
-              <img class="service-image-02" src="/synthetic/images/cap1_cafeteria.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
-              <img src="/synthetic/images/cap1_paralisia_hands.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
+              <img class="service-image-02" src="/synthetic/images/passo1_quiz.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/bossraid_portal1.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
             </div>
             <div class="service-count-number">01</div>
           </div>
@@ -533,14 +592,14 @@
         <!-- Portal 2 -->
         <div class="service-card">
           <div class="service-heading-div">
-            <h3 class="h3-heading service-heading">PORTAL 3 · "A TRAÇÃO CONVERSACIONAL" · B1 → B2</h3>
-            <p class="large-paragraph service-paragraph">Guardião Zack — coloquial, veloz, não repete. Você aprende a acompanhar o ritmo de um nativo de verdade, sustentar conversa informal e não paralisar quando não entender algo. <strong>Boss Raid: Pub no Brooklyn</strong> — conversa com um grupo de americanos, sem script. Passa: vira <em>Corporate Vanguard</em>.</p>
+            <h3 class="h3-heading service-heading">PORTAL 2 · "O MOTOR DO BICS" · A2 → B1</h3>
+            <p class="large-paragraph service-paragraph">Guardião Miles — nômade digital, dinâmico, pressiona seu tempo de resposta. Compras, restaurantes, hotéis, trabalho básico. É aqui que a tradução mental precisa começar a cair. <strong>Boss Raid: Check-in de hotel em Nova York com reserva errada</strong> — você reclama, explica, negocia. Passa: vira <em>Street Pathfinder</em>.</p>
           </div>
           <div class="service-count-div">
             <div class="service-image-div">
-              <img src="/synthetic/images/cap2_metodo.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
-              <img class="service-image-02" src="/synthetic/images/cap2_waveform_mobile.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
-              <img src="/synthetic/images/passo2_mentoria.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/cap1_cafeteria.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
+              <img class="service-image-02" src="/synthetic/images/cap1_paralisia_hands.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/cap2_rotina_morning.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
             </div>
             <div class="service-count-number">02</div>
           </div>
@@ -550,14 +609,14 @@
         <!-- Portal 3 -->
         <div class="service-card">
           <div class="service-heading-div">
-            <h3 class="h3-heading service-heading">PORTAL 4 · "A FRONTEIRA EXECUTIVA" · B2</h3>
-            <p class="large-paragraph service-paragraph">Guardiã Alexandra — exigente, formal, não aceita hesitação. Reuniões, negociações, apresentações, chamadas internacionais. Se você chegou até aqui, o reflexo já funciona. O que falta é autoridade. <strong>Boss Raid: Pitch para investidores</strong> — você apresenta uma ideia em inglês, responde perguntas difíceis, sustenta pressão. Passa: vira <em>Articulate Sovereign</em>.</p>
+            <h3 class="h3-heading service-heading">PORTAL 3 · "A TRAÇÃO CONVERSACIONAL" · B1 → B2</h3>
+            <p class="large-paragraph service-paragraph">Guardião Zack — coloquial, veloz, não repete. Você aprende a acompanhar o ritmo de um nativo de verdade, sustentar conversa informal e não paralisar quando não entender algo. <strong>Boss Raid: Pub no Brooklyn</strong> — conversa com um grupo de americanos, sem script. Passa: vira <em>Conversational Player</em>.</p>
           </div>
           <div class="service-count-div">
             <div class="service-image-div">
-              <img src="/synthetic/images/bossraid_portal3.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
-              <img class="service-image-02" src="/synthetic/images/cap3_reuniao.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
-              <img src="/synthetic/images/cap3_preparacao.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/cap2_metodo.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
+              <img class="service-image-02" src="/synthetic/images/cap2_waveform_mobile.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/passo2_mentoria.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
             </div>
             <div class="service-count-number">03</div>
           </div>
@@ -567,14 +626,14 @@
         <!-- Portal 4 -->
         <div class="service-card border-bottom">
           <div class="service-heading-div">
-            <h3 class="h3-heading service-heading">PORTAL 0 · DIAGNÓSTICO</h3>
-            <p class="large-paragraph service-paragraph">Teste de nivelamento de 20 perguntas antes da matrícula. Define seu Portal inicial (1 a 4), barra C1+ e menores de 18. Gratuito, sem cadastro, resultado em 2 minutos.</p>
+            <h3 class="h3-heading service-heading">PORTAL 4 · "A FRONTEIRA EXECUTIVA" · B2</h3>
+            <p class="large-paragraph service-paragraph">Guardiã Alexandra — exigente, formal, não aceita hesitação. Reuniões, negociações, apresentações, chamadas internacionais. Se você chegou até aqui, o reflexo já funciona. O que falta é autoridade. <strong>Boss Raid: Pitch para investidores</strong> — você apresenta uma ideia em inglês, responde perguntas difíceis, sustenta pressão. Passa: vira <em>Articulate Sovereign</em>.</p>
           </div>
           <div class="service-count-div">
             <div class="service-image-div">
-              <img src="/synthetic/images/bossraid_portal4.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
-              <img class="service-image-02" src="/synthetic/images/cap3_threshold_mountain.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
-              <img src="/synthetic/images/dia4_fluencia.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/bossraid_portal3.jpg" loading="lazy" width="60" height="Auto" alt="" class="service-image-01" style="object-fit:cover;border-radius:4px;">
+              <img class="service-image-02" src="/synthetic/images/cap3_reuniao.jpg" width="130" height="Auto" alt="" loading="lazy" style="object-fit:cover;border-radius:4px;">
+              <img src="/synthetic/images/cap3_preparacao.jpg" loading="lazy" width="80" height="Auto" alt="" class="service-image-03" style="object-fit:cover;border-radius:4px;">
             </div>
             <div class="service-count-number">04</div>
           </div>
@@ -658,21 +717,6 @@
         </p>
       </div>
 
-      <!-- Terceiro card: a trilha -->
-      <div class="trainer-div" style="grid-column: 1 / -1;">
-        <div style="background:#111;border:1px solid rgba(74,222,128,0.15);border-radius:16px;overflow:hidden;">
-          <img src="/synthetic/images/cap3_adventure_map.jpg" loading="lazy"
-            alt="Mapa da trilha dos 5 portais do LexiQuest"
-            style="width:100%;height:280px;object-fit:cover;display:block;">
-          <div style="padding:28px;">
-            <div class="sub-heading-text" style="color:var(--lq-green);margin-bottom:12px;">A TRILHA COMPLETA</div>
-            <h3 class="h3-heading" style="margin-bottom:12px;">Do travamento ao B2/C1 em 6 meses.</h3>
-            <p style="color:rgba(255,255,255,0.65);font-size:15px;line-height:1.7;margin:0;">
-              Portal 0 (diagnóstico) → Portal 1 Jordan (fonética) → Portal 2 Miles (conversação) → Portal 3 Zack (técnico/escrita) → Portal 4 Alexandra (fluência e negociação). Cada fase tem métricas de saída — você só avança quando tá pronto.
-            </p>
-          </div>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -691,7 +735,7 @@
       </p>
     </div>
 
-    <div class="w-layout-grid plan-grid" style="max-width:520px;margin:48px auto 0;">
+    <div class="w-layout-grid plan-grid" style="max-width:640px;margin:48px auto 0;">
       <!-- Plano único: Turma Alpha Fundadora -->
       <div class="plan-div" style="background:#0d0d0d;border:1px solid rgba(74,222,128,0.15);border-radius:16px;padding:36px 32px;">
         <div style="margin-bottom:28px;">
@@ -1095,12 +1139,18 @@
         <p style="color:rgba(255,255,255,0.45);font-size:14px;line-height:1.7;max-width:320px;">
           Estúdio de fluência em inglês para profissionais brasileiros. Combinamos IA, método e mentoria real para destravar quem entende mas não consegue falar.
         </p>
-        <div style="display:flex;gap:16px;margin-top:20px;">
-          <a href="https://instagram.com/lexiquest" target="_blank" aria-label="Instagram">
+        <div style="display:flex;gap:16px;margin-top:20px;align-items:center;">
+          <a href="https://instagram.com/lexiquest.br" target="_blank" aria-label="Instagram" title="@lexiquest.br no Instagram">
             <img src="/hyperfit/685133f466e160c60d2305a5_instagram.svg" loading="lazy" width="20" alt="Instagram">
           </a>
-          <a href="https://youtube.com/@lexiquest" target="_blank" aria-label="YouTube">
+          <a href="https://youtube.com/@lexiquest" target="_blank" aria-label="YouTube" title="LexiQuest no YouTube">
             <img src="/hyperfit/685133f3070ee8e61132e1f0_youtube.svg" loading="lazy" width="20" alt="YouTube">
+          </a>
+          <a href="https://wa.me/5511993049137" target="_blank" aria-label="WhatsApp do Gabe" title="WhatsApp do Gabe" style="display:flex;align-items:center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="rgba(255,255,255,0.6)"/>
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.533 5.857L.057 23.882a.5.5 0 0 0 .613.613l6.057-1.47A11.942 11.942 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 0 1-5.032-1.385l-.36-.214-3.733.906.924-3.666-.235-.376A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z" fill="rgba(255,255,255,0.6)"/>
+            </svg>
           </a>
         </div>
       </div>
@@ -1144,6 +1194,23 @@
 document.querySelectorAll('.faq-item').forEach(item => {
   item.style.transition = 'all 0.3s ease';
 });
+
+// Scroll reveal via IntersectionObserver
+(function(){
+  var targets = document.querySelectorAll(
+    '.section > .w-container, .company-logo-section > .w-container, .download-app-section .cta-final-content > div, .study-card, .service-card, .trainer-div, .plan-div, .faq-item'
+  );
+  if (!window.IntersectionObserver) return;
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.10 });
+  targets.forEach(function(el){ el.classList.add('reveal'); obs.observe(el); });
+})();
 
 // Webflow data-wf config
 window.Webflow = window.Webflow || [];
