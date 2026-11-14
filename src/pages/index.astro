@@ -30,6 +30,95 @@
     --lq-white: #ffffff;
   }
 
+  /* ===== TYPOGRAPHY PRECISION SYSTEM (Modern Dark Cinema / Inter) ===== */
+  body, .body, html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  /* Headings: Proporção áurea de legibilidade e impacto sem gigantismo */
+  .h1-heading {
+    font-family: 'Inter', sans-serif !important;
+    font-size: clamp(32px, 4.2vw, 48px) !important;
+    font-weight: 800 !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.025em !important;
+  }
+
+  .h2-heading {
+    font-family: 'Inter', sans-serif !important;
+    font-size: clamp(24px, 3.2vw, 34px) !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  .h3-heading {
+    font-family: 'Inter', sans-serif !important;
+    font-size: clamp(18px, 2.2vw, 22px) !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    letter-spacing: -0.015em !important;
+  }
+
+  /* Subheadings / Eyebrows: Elegantes, precisos, com tracking */
+  .sub-heading-text {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.14em !important;
+    line-height: 1.4 !important;
+    text-transform: uppercase !important;
+    color: var(--lq-green) !important;
+  }
+
+  /* Parágrafos: Medida confortável (45-75ch) e respiro vertical (1.6) */
+  .paragraph {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.65 !important;
+    color: rgba(255, 255, 255, 0.72) !important;
+  }
+
+  .paragraph.hero-paragraph {
+    max-width: 580px !important;
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+  }
+
+  .paragraph.common-paragraph {
+    max-width: 620px !important;
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+    color: rgba(255, 255, 255, 0.72) !important;
+  }
+
+  .large-paragraph {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+    color: rgba(255, 255, 255, 0.75) !important;
+  }
+
+  .h1-span {
+    font-weight: 800 !important;
+    display: inline !important;
+  }
+
+  .h2-span {
+    font-weight: 800 !important;
+  }
+  
+  .h2-span-block {
+    font-weight: 700 !important;
+    opacity: 0.92;
+  }
+
   /* Substituir cor accent do Hyperfit (laranja/amarelo) por verde LexiQuest */
   .gradient-text,
   .h1-heading .gradient-text,
@@ -382,16 +471,16 @@
   <div class="w-layout-blockcontainer container w-container">
     <div class="hero-wrapper">
       <div class="hero-detail-div">
-        <div class="sub-heading-text">TURMA ALPHA · 15 VAGAS FUNDADORAS · ABERTURA IMEDIATA</div>
+        <div class="sub-heading-text">TURMA ALPHA · PILOTO EXCLUSIVO · 15 VAGAS FUNDADORAS</div>
         <div class="hero-heading-div">
           <h1 class="h1-heading">
             <span class="gradient-text">VOCÊ ENTENDE TUDO.</span>
-            <span class="h1-span"> MAS NA HORA DE FALAR,</span>
-            <span class="gradient-text" style="display:block;margin-top:4px;">O PORTUGUÊS SAI NA FRENTE.</span>
+            <span class="h1-span" style="color:#ffffff;"> MAS NA HORA DE FALAR,</span>
+            <span class="gradient-text" style="display:block;margin-top:6px;">O PORTUGUÊS SAI NA FRENTE.</span>
           </h1>
         </div>
         <p class="paragraph hero-paragraph">
-          Método SPARK: 15 minutos por dia com a AIDA no LibreChat + 3 sessões individuais por semana com o Gabe. Prática real. Correção sem caneta vermelha. Accountability de verdade — zero tradução mental, zero vergonha de errar.
+          O sistema diário de prática, feedback e accountability para destravar a fala de adultos que já estudaram inglês por anos. A partir de 15 min/dia com a IA AIDA no LibreChat + 3 sessões individuais por semana com o Gabe. Zero tradução mental, zero vergonha de errar e sem caneta vermelha.
         </p>
         <div class="common-button-div">
           <a href="https://wa.me/5511993049137?text=Quero+fazer+o+teste+de+nivelamento+LexiQuest" target="_blank" class="common-button w-inline-block">
@@ -786,37 +875,37 @@
       </div>
     </div>
 
-    <!-- Nota R$297 migração -->
-    <div style="text-align:center;margin-top:20px;max-width:520px;margin-left:auto;margin-right:auto;">
-      <p style="font-size:13px;color:rgba(255,255,255,0.4);line-height:1.7;">
-        Este é o preço de fundador da Turma Alpha. Você entra pagando R$ 197/mês e mantém esse valor enquanto permanecer ativo na turma. Quando o piloto encerrar e novas turmas forem abertas — o que esperamos que aconteça em aproximadamente 6 meses — o preço passa para R$ 297/mês para novos entrantes. Os membros Alpha não pagam a diferença.
+    <!-- Nota R$297 migração conforme PRD 5.2 -->
+    <div style="text-align:center;margin-top:20px;max-width:580px;margin-left:auto;margin-right:auto;">
+      <p style="font-size:13px;color:rgba(255,255,255,0.48);line-height:1.7;">
+        <strong>Transparência do Piloto Alpha:</strong> O valor de R$ 197/mês é exclusivo para os 15 alunos pioneiros durante todo o período do piloto (~6 meses). Ao encerrar o piloto e validar a operação, todos os alunos migram para o plano regular de R$ 297/mês (avisado com no mínimo 30 dias de antecedência), mantendo as 3 sessões individuais por semana com o Gabe. Sem contrato de fidelidade: continue enquanto fizer sentido para você.
       </p>
     </div>
 
-    <!-- Garantia 30 dias — 3 Condições Objetivas -->
+    <!-- Garantia 30 dias — 3 Condições Objetivas conforme PRD 5.3 -->
     <div style="text-align:center;margin-top:40px;padding:36px;background:#111;border:1px solid rgba(74,222,128,0.2);border-radius:16px;max-width:600px;margin-left:auto;margin-right:auto;">
       <div style="font-size:40px;margin-bottom:16px;">🛡️</div>
       <div class="sub-heading-text" style="color:var(--lq-green);margin-bottom:12px;">GARANTIA COM CONDIÇÕES HONESTAS</div>
-      <div style="font-size:17px;font-weight:700;color:#fff;margin-bottom:16px;line-height:1.4;">Não é incondicional — é melhor do que isso.</div>
+      <div style="font-size:17px;font-weight:700;color:#fff;margin-bottom:16px;line-height:1.4;">Não é promessa vazia — é compromisso com a sua prática.</div>
       <p style="color:rgba(255,255,255,0.65);font-size:14px;line-height:1.7;margin:0 0 24px;">
-        Se dentro de 30 dias você cumprir as três condições abaixo e ainda sentir que o método não está funcionando para você, devolvemos 100% do seu investimento via Pix. Sem enrolação, sem burocracia, sem ressentimento.
+        Se dentro de 30 dias você cumprir as três condições abaixo e ainda sentir que o método não está funcionando para você, devolvemos 100% da sua mensalidade via Pix. Sem enrolação e sem constrangimento.
       </p>
       <div style="display:flex;flex-direction:column;gap:14px;text-align:left;">
         <div style="display:flex;gap:12px;align-items:flex-start;background:rgba(74,222,128,0.07);border:1px solid rgba(74,222,128,0.15);border-radius:10px;padding:14px 18px;">
           <span style="color:var(--lq-green);font-weight:900;font-size:18px;line-height:1;flex-shrink:0;">1</span>
-          <div style="font-size:14px;color:rgba(255,255,255,0.75);line-height:1.5;"><strong style="color:#fff;">≥ 3 sessões ao vivo com o Gabe</strong> realizadas dentro dos primeiros 30 dias</div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.75);line-height:1.5;"><strong style="color:#fff;">≥ 3 sessões ao vivo com o Gabe</strong> realizadas dentro dos primeiros 30 dias (1h total)</div>
         </div>
         <div style="display:flex;gap:12px;align-items:flex-start;background:rgba(74,222,128,0.07);border:1px solid rgba(74,222,128,0.15);border-radius:10px;padding:14px 18px;">
           <span style="color:var(--lq-green);font-weight:900;font-size:18px;line-height:1;flex-shrink:0;">2</span>
-          <div style="font-size:14px;color:rgba(255,255,255,0.75);line-height:1.5;"><strong style="color:#fff;">Seção 0 completa</strong> no Portal do Aluno (Moodle)</div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.75);line-height:1.5;"><strong style="color:#fff;">Seção 0 completa</strong> no Portal do Aluno Moodle (3 missões orais)</div>
         </div>
         <div style="display:flex;gap:12px;align-items:flex-start;background:rgba(74,222,128,0.07);border:1px solid rgba(74,222,128,0.15);border-radius:10px;padding:14px 18px;">
           <span style="color:var(--lq-green);font-weight:900;font-size:18px;line-height:1;flex-shrink:0;">3</span>
-          <div style="font-size:14px;color:rgba(255,255,255,0.75);line-height:1.5;"><strong style="color:#fff;">≥ 2 Speaking Quests</strong> enviadas pela AIDA</div>
+          <div style="font-size:14px;color:rgba(255,255,255,0.75);line-height:1.5;"><strong style="color:#fff;">≥ 2 Speaking Quests</strong> gravadas e enviadas pela AIDA</div>
         </div>
       </div>
       <p style="color:rgba(255,255,255,0.35);font-size:12px;margin-top:20px;margin-bottom:0;line-height:1.6;">
-        As condições existem para garantir que você deu uma chance real ao processo — não para criar obstáculos. Quem cumpre as três e ainda quer sair, sai com 100% de volta.
+        As condições existem para garantir que você deu uma chance real ao processo. Quem cumpre as três e quer sair, sai com 100% de volta via Pix. O direito legal de arrependimento em até 7 dias do CDC permanece integralmente garantido.
       </p>
     </div>
   </div>
@@ -915,64 +1004,64 @@
     </div>
 
     <div class="study-grid">
-      <!-- Estudo 1 -->
+      <!-- S: Spaced Recasting -->
       <div class="study-card">
-        <div class="study-label">RECASTING · MIT Press, 2003</div>
-        <div class="study-title">"Implicit Recasts and the Acquisition of Second Language Grammar"</div>
+        <div class="study-label">S · SPACED RECASTING · NICHOLAS & LIGHTBOWN, 2001</div>
+        <div class="study-title">"Implicit Recasts in Second Language Grammar"</div>
         <p class="study-body">
-          Nicholas & Lightbown (2001) mostraram que recasts implícitos — reformular o erro do aluno de forma natural sem interromper a conversa — aceleram a aquisição gramatical em até 40% comparado a correção explícita. É exatamente o que a AIDA faz 24/7.
+          Reformular o erro do aluno de forma natural sem interromper a conversa acelera a aquisição em até 40% em relação à correção explícita. A AIDA modela o padrão correto na resposta seguinte — zero caneta vermelha, zero constrangimento.
         </p>
-        <div class="study-source">Nicholas, Lightbown & Spada · Language Learning, 51(4)</div>
+        <div class="study-source">Nicholas, Lightbown & Spada · Language Learning, 51(4) / MIT Press</div>
       </div>
 
-      <!-- Estudo 2 -->
+      <!-- P: Pure Output -->
       <div class="study-card">
-        <div class="study-label">OUTPUT HYPOTHESIS · 1985</div>
-        <div class="study-title">"Comprehensible Output and the Acquisition of English"</div>
+        <div class="study-label">P · PURE OUTPUT (ATTEMPT-FIRST) · SWAIN, 1985</div>
+        <div class="study-title">"Comprehensible Output Hypothesis"</div>
         <p class="study-body">
-          Merrill Swain demonstrou que input compreensível não é suficiente — o aluno precisa de output forçado (produção ativa) para desenvolver fluência. Cursos passivos falham porque o cérebro não é desafiado a produzir. O LexiQuest é 80% output.
+          Merrill Swain provou que apenas ouvir e ler não gera fluência. O cérebro só automatiza caminhos neurais de fala quando é forçado a produzir. Na LexiQuest, 80% do tempo é fala ativa antes de qualquer explicação teórica.
         </p>
         <div class="study-source">Swain, M. · Aspects of Second Language Acquisition, 1985</div>
       </div>
 
-      <!-- Estudo 3 -->
+      <!-- A: Adaptive Input -->
       <div class="study-card">
-        <div class="study-label">ESPAÇAMENTO · Psychological Review, 2008</div>
+        <div class="study-label">A · ADAPTIVE INPUT (i+1) · KRASHEN, 1982</div>
+        <div class="study-title">"The Input Hypothesis & Affective Filter"</div>
+        <p class="study-body">
+          Aprendemos melhor quando o vocabulário está exatamente um nível acima do nosso (i+1). Cada um dos 4 Guardiões adapta a velocidade e o repertório ao seu estágio CEFR (A1 a B2), mantendo o desafio alto e a ansiedade baixa.
+        </p>
+        <div class="study-source">Krashen, Stephen D. · Oxford: Pergamon, 1982</div>
+      </div>
+
+      <!-- R: Real Stakes -->
+      <div class="study-card">
+        <div class="study-label">R · REAL STAKES (BOSS RAIDS) · HORWITZ, 1986</div>
+        <div class="study-title">"Foreign Language Anxiety Scale & Simulation"</div>
+        <p class="study-body">
+          A ansiedade de falar é o maior preditor de travamento. Ao treinar em simulações de alto impacto (imigração no JFK, mesa de pub em NY, pitch executivo), o filtro afetivo diminui e a mente aprende a não travar sob pressão.
+        </p>
+        <div class="study-source">Horwitz, Horwitz & Cope · Modern Language Journal, 70(2)</div>
+      </div>
+
+      <!-- K: Key Human Validation -->
+      <div class="study-card">
+        <div class="study-label">K · KEY HUMAN VALIDATION · GABRIEL LIMA</div>
+        <div class="study-title">"Validação Humana dos Momentos Críticos"</div>
+        <p class="study-body">
+          A IA dá consistência e volume diário. O humano valida a evolução real: nas 3 sessões semanais individuais (1h total), Gabe audita a sua Boss Raid ao vivo, refina a pronúncia fina e destrava os bloqueios que nenhum algoritmo resolve sozinho.
+        </p>
+        <div class="study-source">Método SPARK · 5 anos de sala de aula e mentoria adulta</div>
+      </div>
+
+      <!-- Ativo Central: Memória de Aquisição -->
+      <div class="study-card">
+        <div class="study-label">ATIVO CENTRAL · RETENÇÃO ESPAÇADA · SCIENCE, 2008</div>
         <div class="study-title">"The Critical Importance of Retrieval for Learning"</div>
         <p class="study-body">
-          Karpicke & Roediger provaram que recuperação espaçada de memória supera releitura em 50% na retenção de longo prazo. O Spaced Recasting aplica esse princípio ao vocabulário e estruturas gramaticais: você revisa o que tende a errar, não o que já sabe.
+          Karpicke & Roediger demonstraram que a recuperação espaçada ativa supera a releitura passiva em 50%. A Memória de Aquisição do LexiQuest rastreia cada chunk falado: você revisa o que tende a hesitar, não o que já domina.
         </p>
         <div class="study-source">Karpicke & Roediger · Science, 319(5865), 2008</div>
-      </div>
-
-      <!-- Estudo 4 -->
-      <div class="study-card">
-        <div class="study-label">ANSIEDADE LINGUÍSTICA · 1986</div>
-        <div class="study-title">"Foreign Language Classroom Anxiety Scale"</div>
-        <p class="study-body">
-          Horwitz, Horwitz & Cope identificaram que a ansiedade de fala em segunda língua é o maior preditor de baixo desempenho — mais do que nível gramatical ou vocabulário. Ambientes de baixo julgamento (como a AIDA) reduzem essa barreira e aumentam o output espontâneo.
-        </p>
-        <div class="study-source">Horwitz et al. · Modern Language Journal, 70(2), 1986</div>
-      </div>
-
-      <!-- Estudo 5 -->
-      <div class="study-card">
-        <div class="study-label">INPUT COMPREENSÍVEL · Krashen, 1982</div>
-        <div class="study-title">"Principles and Practice in Second Language Acquisition"</div>
-        <p class="study-body">
-          A hipótese de Krashen (i+1) define que aprendemos melhor quando o input está um nível acima do nosso atual. Os guardiões do LexiQuest operam exatamente nessa faixa — desafiando sem sobrecarregar.
-        </p>
-        <div class="study-source">Krashen, S.D. · Oxford: Pergamon, 1982</div>
-      </div>
-
-      <!-- Estudo 6 -->
-      <div class="study-card">
-        <div class="study-label">FLUÊNCIA ORAL · Derwing & Munro, 2009</div>
-        <div class="study-title">"Putting Accent in Its Place: Rethinking Obstacles to Communication"</div>
-        <p class="study-body">
-          Pesquisa com falantes não-nativos mostrou que inteligibilidade (ser compreendido) é mais importante do que sotaque perfeito para comunicação profissional eficaz. O foco do Portal 1 (Jordan) é justamente isso: você fala de forma que gringos entendam — não com sotaque americano fake.
-        </p>
-        <div class="study-source">Derwing & Munro · Language Teaching, 42(4), 2009</div>
       </div>
     </div>
 
