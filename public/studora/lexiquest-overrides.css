@@ -2,59 +2,65 @@
 /* NUNCA modifique studora-wbs.webflow.shared.5b435d289.css */
 /* Apenas especificidade aumentada aqui */
 
-/* Portal dark palette — contraste em texto */
-.split-program-title,
-.split-program-description {
-  text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+/* Eliminar 100% o badge 'Made in Webflow' */
+.w-webflow-badge,
+a.w-webflow-badge,
+[class*="w-webflow-badge"],
+a[href*="webflow.com?utm_campaign=brandjs"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  position: absolute !important;
+  left: -9999px !important;
+  width: 0 !important;
+  height: 0 !important;
 }
 
-/* Gabe card — grid fix para 1 card centralizado */
-.grid-team.w-dyn-items {
-  display: grid !important;
-  grid-template-columns: 1fr !important;
-  max-width: 420px !important;
-  margin: 0 auto !important;
+/* Tipografia global e legibilidade */
+body, .body, html {
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+  text-rendering: optimizeLegibility !important;
 }
 
-/* Scientific cards — rotacao suavizada para legibilidade */
-.testimonial-item-one {
-  transform: rotate(-3deg) !important;
-}
-.testimonial-item-three {
-  transform: rotate(3deg) !important;
-}
-
-/* CTA background — imagem LexiQuest */
-.cta-section {
-  background-image: url('/synthetic/images/cta_climax_rooftop.jpg') !important;
-  background-size: cover !important;
-  background-position: center top !important;
-}
-
-/* Esconder elementos decorativos CTA originais */
-.cta-bg-item {
-  opacity: 0.12;
-  pointer-events: none;
-}
-
-/* Nav button CTA — cor verde LexiQuest */
+/* Nav button CTA */
 .nav-button {
   background-color: #4ade80 !important;
   color: #0a0a0a !important;
   font-weight: 700 !important;
+  border-radius: 8px !important;
 }
 .nav-button:hover {
   background-color: #22c55e !important;
 }
 
-/* Imagens de portais — cobertura correta */
+/* Portal dark palette — reforço de contraste */
+.split-program-item {
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+.split-program-item:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3) !important;
+}
+.split-program-title {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+.split-program-description {
+  color: #d1d5db !important;
+  line-height: 1.55 !important;
+  font-size: 0.9rem !important;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
 .split-program-image {
   object-fit: cover;
   width: 100%;
   height: 100%;
 }
 
-/* Imagens hero — cobertura */
+/* Imagens hero */
 .hero-left-image,
 .hero-middle-image,
 .hero-right-image {
@@ -63,18 +69,174 @@
   height: 100%;
 }
 
-/* Texto dos testimonial/ciencia — legibilidade */
-.testimonial-description {
-  font-size: 0.88rem !important;
-  line-height: 1.65 !important;
+/* Gabe card — centralizado */
+.grid-team.w-dyn-items {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  max-width: 440px !important;
+  margin: 0 auto !important;
+}
+.team-item {
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
 }
 
-/* Pricing CDC note */
-.pricing-content > p {
+/* Level Section — cartões com contraste e clique visual */
+.level-item {
+  background-color: #ffffff !important;
+  border: 1px solid rgba(20,38,29,0.1) !important;
+  border-radius: 12px !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+.level-item:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 8px 24px rgba(20,38,29,0.08) !important;
+}
+.level-title {
+  color: #14261d !important;
+  font-weight: 700 !important;
+}
+.level-description {
+  color: #45564b !important;
+  font-size: 0.9rem !important;
+  line-height: 1.5 !important;
+}
+
+/* 5 Pilares SPARK — Grid equilibrado */
+.grid-key-benefits {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)) !important;
+  gap: 1.25rem !important;
+  align-items: stretch !important;
+}
+.key-benefits-item {
+  background-color: rgba(255,255,255,0.85) !important;
+  border: 1px solid rgba(20,38,29,0.08) !important;
+  border-radius: 12px !important;
+  padding: 1.25rem !important;
+}
+.key-benefits-title {
+  color: #14261d !important;
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 0.5rem !important;
+}
+.key-benefits-description {
+  color: #45564b !important;
+  font-size: 0.88rem !important;
+  line-height: 1.55 !important;
+}
+
+/* Scientific cards — legibilidade em português */
+.testimonial-item-one,
+.testimonial-item-two,
+.testimonial-item-three {
+  border-radius: 16px !important;
+  padding: 2rem !important;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06) !important;
+}
+.testimonial-item-one {
+  transform: rotate(-1.5deg) !important;
+}
+.testimonial-item-three {
+  transform: rotate(1.5deg) !important;
+}
+.testimonial-description {
+  font-size: 0.95rem !important;
+  line-height: 1.65 !important;
+  color: #14261d !important;
+  font-weight: 500 !important;
+}
+.testimonial-name {
+  color: #14261d !important;
+  font-weight: 800 !important;
+  font-size: 1.1rem !important;
+}
+.testimonial-position {
+  color: #45564b !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+}
+
+/* Pricing Card 2 (Turma Alpha) — FIX CRÍTICO DE CONTRASTE */
+.pricing-card.bg-primary-2 {
+  background-color: #163022 !important;
+  border: 2px solid #4ade80 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 12px 36px rgba(22,48,34,0.3) !important;
+}
+.pricing-card.bg-primary-2 .pricing-title,
+.pricing-card.bg-primary-2 .pricing-price {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+}
+.pricing-card.bg-primary-2 .pricing-unit {
+  color: rgba(255,255,255,0.75) !important;
+}
+.pricing-card.bg-primary-2 .pricing-price-text {
+  color: rgba(255,255,255,0.85) !important;
+}
+.pricing-card.bg-primary-2 .list-text {
+  color: rgba(255,255,255,0.92) !important;
+}
+
+/* Pricing Card 1 (Plano Regular) */
+.pricing-card.bg-gray-2 {
+  background-color: #f7f5f0 !important;
+  border: 1px solid rgba(20,38,29,0.12) !important;
+  border-radius: 16px !important;
+}
+.pricing-card.bg-gray-2 .pricing-title,
+.pricing-card.bg-gray-2 .pricing-price {
+  color: #14261d !important;
+  font-weight: 800 !important;
+}
+.pricing-card.bg-gray-2 .pricing-unit,
+.pricing-card.bg-gray-2 .pricing-price-text {
+  color: #45564b !important;
+}
+.pricing-card.bg-gray-2 .list-text {
+  color: #14261d !important;
+}
+
+/* Pricing CDC note — legibilidade total */
+.pricing-cdc-note {
   text-align: center;
-  font-size: 0.82rem;
-  opacity: 0.65;
-  max-width: 580px;
+  font-size: 0.88rem !important;
+  color: #45564b !important;
+  opacity: 1 !important;
+  margin-top: 1.5rem;
+  max-width: 640px;
   margin-left: auto;
   margin-right: auto;
+  line-height: 1.6;
+}
+
+/* CTA Final — contraste cinemático escuro com texto branco */
+.cta-section {
+  position: relative !important;
+  background-image: linear-gradient(180deg, rgba(14,24,19,0.90) 0%, rgba(10,18,14,0.96) 100%), url('/synthetic/images/cta_climax_rooftop.jpg') !important;
+  background-size: cover !important;
+  background-position: center top !important;
+  color: #ffffff !important;
+}
+.cta-section .cta-section-title {
+  color: #ffffff !important;
+}
+.cta-section .cta-highlight-title {
+  color: #4ade80 !important;
+}
+.cta-section .pre-title {
+  color: #4ade80 !important;
+}
+.cta-section p,
+.cta-section .no-margin-bottom {
+  color: rgba(255, 255, 255, 0.92) !important;
+  font-size: 1.15rem !important;
+  line-height: 1.65 !important;
+}
+.cta-bg-item {
+  opacity: 0.08 !important;
+  pointer-events: none !important;
 }
