@@ -24,6 +24,27 @@ body, .body, html {
   text-rendering: optimizeLegibility !important;
 }
 
+/* Acessibilidade: foco visível para navegação por teclado (WCAG AA) */
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible,
+.faqs-heading:focus-visible,
+.faqs-active-heading:focus-visible {
+  outline: 2px solid #4ade80 !important;
+  outline-offset: 3px !important;
+  border-radius: 6px;
+}
+
+/* Acessibilidade: respeitar preferência de movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  [scroll-item="show"],
+  [load-item="show"] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
 /* Nav button CTA */
 .nav-button {
   background-color: #4ade80 !important;
@@ -103,12 +124,18 @@ body, .body, html {
   line-height: 1.5 !important;
 }
 
-/* 5 Pilares SPARK — Grid equilibrado */
+/* 5 Pilares SPARK — Grid equilibrado (5 colunas no desktop sem órfão) */
 .grid-key-benefits {
   display: grid !important;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)) !important;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
   gap: 1.25rem !important;
   align-items: stretch !important;
+}
+@media (min-width: 1024px) {
+  .grid-key-benefits {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    padding: 1.875rem 2rem !important;
+  }
 }
 .key-benefits-item {
   background-color: rgba(255,255,255,0.85) !important;
@@ -128,19 +155,22 @@ body, .body, html {
   line-height: 1.55 !important;
 }
 
-/* Scientific cards — legibilidade em português */
+/* Scientific cards — legibilidade em português (rotação apenas no desktop) */
 .testimonial-item-one,
 .testimonial-item-two,
 .testimonial-item-three {
   border-radius: 16px !important;
   padding: 2rem !important;
   box-shadow: 0 6px 20px rgba(0,0,0,0.06) !important;
+  transform: none !important;
 }
-.testimonial-item-one {
-  transform: rotate(-1.5deg) !important;
-}
-.testimonial-item-three {
-  transform: rotate(1.5deg) !important;
+@media (min-width: 992px) {
+  .testimonial-item-one {
+    transform: rotate(-1.5deg) !important;
+  }
+  .testimonial-item-three {
+    transform: rotate(1.5deg) !important;
+  }
 }
 .testimonial-description {
   font-size: 0.95rem !important;
